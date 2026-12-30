@@ -104,7 +104,7 @@ describe('SessionManager, 1200ms Debounce, ProactiveGate & ControlBridge :6711 (
   });
 
   it('ProactiveGate enforces cooldown, daily quota, and quiet hours without real sends', () => {
-    let fakeTime = new Date('2026-12-29T10:00:00+08:00').getTime();
+    let fakeTime = new Date(2026, 11, 29, 10, 0, 0).getTime();
     const gate = new ProactiveGate({
       cooldownMs: 600_000,
       dailyQuota: 2,

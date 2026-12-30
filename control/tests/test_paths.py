@@ -31,7 +31,7 @@ class WorkspaceKeyName(unittest.TestCase):
 
 class LayoutTests(unittest.TestCase):
     def setUp(self):
-        self.tmp = Path(tempfile.mkdtemp())
+        self.tmp = Path(tempfile.mkdtemp()).resolve()
         self.env = {"APPDATA": str(self.tmp / "roaming"), "USERPROFILE": str(self.tmp / "home"), "TEMP": str(self.tmp / "t")}
 
     def test_data_defaults_to_root_when_unspecified(self):
@@ -82,7 +82,7 @@ class LayoutTests(unittest.TestCase):
 
 class BootstrapTests(unittest.TestCase):
     def setUp(self):
-        self.tmp = Path(tempfile.mkdtemp())
+        self.tmp = Path(tempfile.mkdtemp()).resolve()
         self.control = self.tmp / "control"
         self.control.mkdir()
         self.env = {"APPDATA": str(self.tmp / "roaming"), "USERPROFILE": str(self.tmp / "home")}
