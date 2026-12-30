@@ -1,0 +1,8 @@
+{
+  "default_unit": {
+    "description": "Default temperature unit for fictional weather reports.",
+    "type": "string",
+    "default": "C",
+    "options": ["C", "F"]
+  }
+}

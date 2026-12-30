@@ -1,0 +1,11 @@
+{
+  "name": "@companionbot/plugin-voice",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Native RFC-0001 v2 TTS plugin (official.voice) with external backend delegation",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}

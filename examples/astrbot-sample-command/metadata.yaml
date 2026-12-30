@@ -1,0 +1,9 @@
+name: sample_command
+display_name: Sample Command Plugin
+author: companionbot-example
+desc: Fictional AstrBot command plugin with ping, echo, and safety/fault probes.
+version: 0.1.0
+license: MIT
+tags:
+  - example
+  - command

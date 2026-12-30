@@ -1,0 +1,28 @@
+{
+  "panel": {
+    "host": "127.0.0.1",
+    "port": 8123,
+    "version": "1.0.0"
+  },
+  "python": "python.exe",
+  "node": "node.exe",
+  "powershell": "powershell.exe",
+  "dshCommand": "dsh.cmd",
+  "dshProfile": "companion",
+  "ports": {
+    "breeze": 8080,
+    "speaker": 8090,
+    "pet": 6710,
+    "petGui": 1120,
+    "search": 6720,
+    "snowluma": 5099,
+    "onebot": 3000,
+    "stardewMcp": 8096,
+    "ollama": 11434
+  },
+  "gameDir": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Stardew Valley",
+  "adoptExisting": true,
+  "adoptGame": true,
+  "stopServicesOnExit": true,
+  "watchdog": true
+}

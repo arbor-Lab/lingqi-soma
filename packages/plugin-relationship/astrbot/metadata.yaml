@@ -1,0 +1,7 @@
+name: astrbot_plugin_official_relationship
+display_name: Relationship
+author: official
+desc: "0-100 relationship score (L1-L5), mood, daily decay, turns, shared experiences, and prompt context injection."
+version: 0.1.0
+repo: ""
+license: MIT

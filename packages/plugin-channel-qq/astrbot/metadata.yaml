@@ -1,0 +1,7 @@
+name: astrbot_plugin_official_channel_qq
+display_name: QQ Channel (OneBot Interface)
+author: official
+desc: Interface-only QQ channel plugin speaking OneBot v11 HTTP/WebSocket to a user-configured endpoint. No bundled login state or SnowLuma.
+version: 0.1.0
+repo: ""
+license: MIT

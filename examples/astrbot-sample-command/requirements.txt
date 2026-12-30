@@ -1,0 +1,2 @@
+# Fictional dependency declared to verify read-only missing-dep reporting (never auto-installed).
+fictional-astrbot-dep>=1.0.0

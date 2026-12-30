@@ -1,0 +1,7 @@
+name: sample_llm_tool
+display_name: Sample LLM Tool Plugin
+author: companionbot-example
+desc: Fictional AstrBot LLM tool plugin (fictional weather, calculator, and guardrail probes).
+version: 0.1.0
+license: MIT
+tags: [example, llm-tool]

@@ -1,0 +1,30 @@
+{
+  "farm": {
+    "name": "Starlight Farm",
+    "type": "standard",
+    "animals": 2
+  },
+  "date": {
+    "season": "Spring",
+    "day": 14,
+    "year": 1,
+    "time": "10:30"
+  },
+  "weather": "Sunny",
+  "player": {
+    "name": "Rowan",
+    "location": "Pelican Town Square",
+    "energy": 210,
+    "maxEnergy": 270,
+    "gold": 1450
+  },
+  "crops": [
+    { "name": "Parsnip", "count": 12, "ready": true },
+    { "name": "Strawberry", "count": 8, "ready": false, "daysToHarvest": 3 },
+    { "name": "Potato", "count": 6, "ready": false, "daysToHarvest": 2 }
+  ],
+  "quests": [
+    { "id": "q-101", "title": "Introductions", "progress": "18/28" },
+    { "id": "q-102", "title": "Deliver Copper Ore", "progress": "3/5" }
+  ]
+}

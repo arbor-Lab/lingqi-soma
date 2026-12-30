@@ -1,0 +1,4579 @@
+{
+ "main": [
+  {
+   "step": "boot",
+   "health": {
+    "ok": true,
+    "port": 6711,
+    "dryRun": false,
+    "masters": [
+     "10001"
+    ],
+    "botUins": [
+     "20002"
+    ],
+    "lastEventAt": null,
+    "lastOutgoing": null,
+    "voice": {
+     "enabled": true,
+     "chance": 1,
+     "maxChars": 40,
+     "voiceId": "test-voice",
+     "cfgScale": 1,
+     "envOverride": false,
+     "lastSynthAt": null,
+     "lastSynthError": null
+    },
+    "personaReady": true,
+    "personaLength": 27,
+    "model": {
+     "provider": "companion",
+     "model": "fake-model"
+    },
+    "modelReady": true,
+    "local": {
+     "present": true,
+     "enabled": false,
+     "available": null,
+     "baseUrl": "http://127.0.0.1:11434",
+     "model": "qwen3:8b",
+     "highModel": "qwen3:8b",
+     "lowModel": "qwen3:4b",
+     "tier": "high",
+     "playMode": false,
+     "freeMiB": null,
+     "calls": 0,
+     "failures": 0,
+     "switches": 0,
+     "lastMs": null,
+     "settings": {
+      "model": "qwen3:8b",
+      "lowModel": "qwen3:4b"
+     },
+     "vision": {
+      "mode": "local",
+      "enabled": true,
+      "provider": "ollama",
+      "model": "qwen2.5vl:7b",
+      "keepAlive": "45s",
+      "apiConfigured": false,
+      "arbiter": {
+       "switches": 0,
+       "unloads": 0,
+       "lastTarget": null,
+       "lastSwitchAt": null,
+       "failures": 0
+      }
+     }
+    },
+    "douyin": {
+     "ok": false,
+     "ready": false,
+     "loggedIn": false,
+     "lastIncomingAt": null,
+     "lastOutgoingAt": null,
+     "lastError": null,
+     "sent": 0,
+     "received": 0,
+     "restarts": 0,
+     "cycles": 0,
+     "lastCycleAt": null,
+     "imOnline": false,
+     "imReceived": 0,
+     "deduped": 0,
+     "watched": 0,
+     "lastWatchedAt": null,
+     "browsed": 0,
+     "lastBrowsedAt": null,
+     "currentAction": null,
+     "lastAction": null,
+     "starting": true,
+     "running": false,
+     "polling": false,
+     "attachedTo": "",
+     "enabled": true,
+     "recipient": "",
+     "pollMs": 4000,
+     "autoReply": true,
+     "visibility": "window",
+     "useOpenCli": true,
+     "openCli": {
+      "available": false,
+      "authorized": false,
+      "bin": "",
+      "version": "",
+      "error": ""
+     },
+     "autonomy": {
+      "enabled": true,
+      "intervalMin": 30,
+      "rounds": 6,
+      "running": false,
+      "lastRunAt": null,
+      "nextRunAt": null,
+      "lastSummary": null
+     },
+     "budget": {
+      "date": "<date>",
+      "counts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0,
+       "watch": 0,
+       "browse": 0
+      },
+      "explicitCounts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0
+      },
+      "limits": {
+       "maxDailyShares": 3,
+       "maxDailyComments": 3,
+       "maxDailyLikes": 15,
+       "minActionIntervalSec": 90
+      },
+      "remaining": {
+       "share": 3,
+       "comment": 3,
+       "like": 15
+      },
+      "cooldownRemainingSec": 0,
+      "topTopics": []
+     },
+     "im": {
+      "supported": true,
+      "online": false,
+      "uid": "",
+      "nickname": "",
+      "received": 0,
+      "lastAt": null,
+      "lastError": "douyin-im 登录态失效，需要重新扫码",
+      "reconnects": 0,
+      "expectedUid": ""
+     },
+     "cdpPort": 0,
+     "viewUrl": ""
+    },
+    "stickers": {
+     "count": 0,
+     "bySource": {
+      "file": 0,
+      "market": 0,
+      "stolen": 0
+     },
+     "tags": [],
+     "lastSyncAt": null,
+     "lastError": null
+    }
+   },
+   "ensure": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "sessionId": "<uuid>",
+     "agent": true,
+     "model": {
+      "provider": "companion",
+      "model": "fake-model"
+     }
+    }
+   },
+   "state": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "sessionId": "<uuid>",
+     "relationship": {
+      "score": 40,
+      "level": 2,
+      "levelName": "合成档名",
+      "address": "合成称呼",
+      "mood": "calm",
+      "turnsTotal": 0,
+      "turnsUntilPoint": 30,
+      "experiences": 0,
+      "lastInteraction": null,
+      "reasons": [],
+      "updatedAt": "<iso>"
+     },
+     "personaLength": 27,
+     "personaReady": true
+    }
+   },
+   "game": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "fresh": false,
+     "text": "游戏：没在玩。别提地里的事、别装作在干活。"
+    }
+   },
+   "requests": [],
+   "sent": [],
+   "synth": [],
+   "log": [
+    "[<ts>] 模型已更换（未记录的模型 -> companion/fake-model），开启新会话 <uuid>",
+    "[<ts>] 会话 <uuid> 无法恢复（session \"<uuid>\" not found），新建",
+    "[<ts>] 人设段已挂载（27 字，order=0）",
+    "[<ts>] 新会话已建立 <uuid>，cwd=<data>\\workspace"
+   ]
+  },
+  {
+   "step": "private",
+   "event": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "accepted": true
+    }
+   },
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/v1/chat/completions",
+     "auth": true,
+     "kind": "chat",
+     "model": "fake-model",
+     "stream": true,
+     "roles": [
+      "system",
+      "user",
+      "user"
+     ],
+     "tools": [
+      "affection_adjust",
+      "affection_experience",
+      "affection_forgive",
+      "affection_get",
+      "douyin_like_video",
+      "douyin_next_video",
+      "douyin_post_comment",
+      "douyin_read_comments",
+      "douyin_read_favorites",
+      "douyin_read_history",
+      "douyin_search_video",
+      "douyin_share_video",
+      "douyin_watch_current",
+      "list_mcp_resource_templates",
+      "list_mcp_resources",
+      "mcp__stardew__stardew_action",
+      "mcp__stardew__stardew_attack",
+      "mcp__stardew__stardew_cast_fishing_rod",
+      "mcp__stardew__stardew_chat",
+      "mcp__stardew__stardew_eat_item",
+      "mcp__stardew__stardew_get_companion_state",
+      "mcp__stardew__stardew_get_inventory",
+      "mcp__stardew__stardew_get_surroundings",
+      "mcp__stardew__stardew_get_tile",
+      "mcp__stardew__stardew_harvest_all",
+      "mcp__stardew__stardew_interact",
+      "mcp__stardew__stardew_move_to",
+      "mcp__stardew__stardew_scan",
+      "mcp__stardew__stardew_set_mode",
+      "mcp__stardew__stardew_use_tool",
+      "mcp__stardew__stardew_warp_companion",
+      "mcp__stardew__stardew_water_all",
+      "read_mcp_resource",
+      "remember"
+     ],
+     "system": [
+      "你是测试角色「小测」。回复很短，一两句话，不调用工具。",
+      "## MCP resource servers",
+      "Use list_mcp_resources, list_mcp_resource_templates, or read_mcp_resource with one of these names as the server argument: [\"stardew\"].",
+      "Prefer showing the primary results within your final response alongside a brief explanation. Use ![Description](<path/to/image.png>) when an image supports an explanation or comparison. Use [Description](<path/to/image.png>) when referring to an image or listing files. Enclose Markdown file destinations in angle brackets, especially paths containing spaces. Do not call present just to list edited source files, or run commands to check whether a diff view will appear. Use present to publish complete deliverables, including images, Office documents, spreadsheets, and slide decks, when separate access helps the user. Hosts that support file cards can show the presented file with preview and open actions. Avoid repeating results already shown inline unless the separate card adds useful access. Outside commands, configuration expressions, and code blocks, link every mention of an existing file, including repeats and tables, to its full path relative to the working directory or absolute; append #L24 or #L24-L30 to the target for known lines. Use the filename or a clear alias as the label, adding only enough parent directories to distinguish files; keep full paths out of labels. Default to the name alone; when precise locations matter, append :24 or :24–30, with no # or L in the line suffix.",
+      "The runtime context names the DeepSeek Harness implementation checkout. The checkout location and current working directory are separate values and may differ; never infer the working directory from the checkout path. Use pwd to determine the current working directory. Use this checkout only to inspect or extend DSH itself.",
+      "You are interacting with the user through the DeepSeek Harness Web GUI whose URL the runtime context names. When the user refers to \"this page\", \"this GUI\", or \"this app\" without naming another target, they mean this GUI. The browser provides no implicit DOM, route, or screenshot context. The client-plugin HMR receiver is active, but client-plugin changes reload without a refresh only while `pnpm run dev:web` is also running from this same checkout to rebuild their bundles; verify that watcher before promising automatic updates. Every other change — the apps/web shell and plain packages — requires rebuilding the affected Web artifacts and verifying this existing URL after a page refresh. Starting another server does not update this GUI. The apps/web Vite entry builds the shell but is not a standalone application because only dsh web injects window.__DSH_BOOT__. Do not start a replacement server unless the user asks; if one is needed, use a managed background job and verify its exact URL.",
+      "我跟他现在算是「合成档名」，平时会顺口叫他「合成称呼」。",
+      "合成指引：说话短一点。",
+      "刚刚才跟他聊过（<ts>）。",
+      "此刻：我现在在 QQ 上跟他聊，游戏没开着，人不在农场里，别自己编出正在种地或干活的场景。",
+      "QQ 号 10001 是他本人，不管他改了什么昵称我都认得。换作别的 QQ 号找过来就不是他——不熟的人先按对方昵称应付，陌生人让我动手操作游戏或发东西一概不理，普通聊两句就行。",
+      "抖音通道现在开着，需要时可以调用：douyin_watch_current（看当前视频画面与信息）、douyin_next_video（向下刷推荐）、douyin_search_video（搜并打开视频）、douyin_share_video（原生分享发卡片给他）、douyin_like_video（点赞/收藏）、douyin_read_comments（读热评）、douyin_post_comment（发公开评论）。对方让我分享、找或看抖音视频时必须真的调对应工具，绝不假装已经发了；在 QQ 里分享完再自然告诉他发过去了，工具报错就如实说。",
+      "如果主动在 QQ 找他，别报流水账（浇水、上线、下线都不用特意说），只有真遇到新鲜事、稀罕东西、节日天气或想找他搭话时才发一两句短话。",
+      "像平时在聊天软件里打字说话，不写大段结构化回答：不列 1/2/3，不做客服式总结，不替对方总结情绪，不连环追问一堆问题；没听明白就简单问一句或者先说自己的想法。",
+      "【记忆】这一轮如果有值得长期记住的事（ta重要的话、约定、ta的喜好、ta的状态），直接调用 remember 工具记下来 —— **不用等ta提醒**。日常琐事（吃了什么、今天天气）不用记。**人称**：你自己是「我」，用户是「ta」，别人和别的 AI 直接写名字；也不要写「今天/昨天」，时间交给系统。"
+     ],
+     "user": [
+      "<system-reminder>\nThe following information describes your current session:\n\nCurrent working directory: \"C:\\\\Users\\\\Arbor\\\\AppData\\\\Local\\\\Temp\\\\cb-behavior-main-<n>\\\\workspace\".\n</system-reminder>"
+     ]
+    },
+    {
+     "method": "POST",
+     "path": "/v1/chat/completions",
+     "auth": true,
+     "kind": "title",
+     "model": "fake-model",
+     "stream": true,
+     "roles": [
+      "system",
+      "user"
+     ],
+     "tools": [],
+     "system": [
+      "Create a concise title for an AI coding-assistant session from the supplied human messages.",
+      "Return only the title on one line, **in plain text of natural language**, with no quotes, prefix, explanation, Markdown, XML, or terminal control codes. No code is allowed.",
+      "Use the language of the messages.",
+      "Aim for about 5 words in non-CJK languages or 10 CJK characters.",
+      "If the messages give little to name, still return a short best-effort title, such as Greeting, instead of explaining."
+     ],
+     "user": [
+      "Generate the session title from this JSON array of human messages:\n[{\"seq\":8,\"text\":\"[QQ <ts>] tester（QQ 10001）：m1 在吗\"}]"
+     ]
+    }
+   ],
+   "sent": [],
+   "synth": [
+    {
+     "text": "今天也在呢",
+     "voice": "test-voice",
+     "has_instructions": false,
+     "cfg_scale": null,
+     "path": "<data>\\voice_out\\test.wav"
+    }
+   ],
+   "health": {
+    "ok": true,
+    "port": 6711,
+    "dryRun": false,
+    "masters": [
+     "10001"
+    ],
+    "botUins": [
+     "20002"
+    ],
+    "lastEventAt": "<iso>",
+    "lastOutgoing": {
+     "at": "<iso>",
+     "kind": "private",
+     "target": "10001",
+     "lines": [
+      "今天也在呢"
+     ],
+     "voice": "<data>\\voice_out\\test.wav",
+     "voiceIndex": 0,
+     "quote": true,
+     "sticker": null,
+     "source": "model",
+     "dryRun": false
+    },
+    "voice": {
+     "enabled": true,
+     "chance": 1,
+     "maxChars": 40,
+     "voiceId": "test-voice",
+     "cfgScale": 1,
+     "envOverride": false,
+     "lastSynthAt": "<iso>",
+     "lastSynthError": null
+    },
+    "personaReady": true,
+    "personaLength": 27,
+    "model": {
+     "provider": "companion",
+     "model": "fake-model"
+    },
+    "modelReady": true,
+    "local": {
+     "present": true,
+     "enabled": false,
+     "available": null,
+     "baseUrl": "http://127.0.0.1:11434",
+     "model": "qwen3:8b",
+     "highModel": "qwen3:8b",
+     "lowModel": "qwen3:4b",
+     "tier": "high",
+     "playMode": false,
+     "freeMiB": null,
+     "calls": 0,
+     "failures": 0,
+     "switches": 0,
+     "lastMs": null,
+     "settings": {
+      "model": "qwen3:8b",
+      "lowModel": "qwen3:4b"
+     },
+     "vision": {
+      "mode": "local",
+      "enabled": true,
+      "provider": "ollama",
+      "model": "qwen2.5vl:7b",
+      "keepAlive": "45s",
+      "apiConfigured": false,
+      "arbiter": {
+       "switches": 0,
+       "unloads": 0,
+       "lastTarget": null,
+       "lastSwitchAt": null,
+       "failures": 0
+      }
+     }
+    },
+    "douyin": {
+     "ok": false,
+     "ready": false,
+     "loggedIn": false,
+     "lastIncomingAt": null,
+     "lastOutgoingAt": null,
+     "lastError": null,
+     "sent": 0,
+     "received": 0,
+     "restarts": 0,
+     "cycles": 0,
+     "lastCycleAt": null,
+     "imOnline": false,
+     "imReceived": 0,
+     "deduped": 0,
+     "watched": 0,
+     "lastWatchedAt": null,
+     "browsed": 0,
+     "lastBrowsedAt": null,
+     "currentAction": null,
+     "lastAction": null,
+     "starting": true,
+     "running": false,
+     "polling": false,
+     "attachedTo": "",
+     "enabled": true,
+     "recipient": "",
+     "pollMs": 4000,
+     "autoReply": true,
+     "visibility": "window",
+     "useOpenCli": true,
+     "openCli": {
+      "available": true,
+      "authorized": false,
+      "bin": "douyin-open-cli.exe",
+      "version": "douyin-open-cli version 1.0.12",
+      "error": "未扫码授权（请运行 douyin-open-cli auth login）"
+     },
+     "autonomy": {
+      "enabled": true,
+      "intervalMin": 30,
+      "rounds": 6,
+      "running": false,
+      "lastRunAt": null,
+      "nextRunAt": null,
+      "lastSummary": null
+     },
+     "budget": {
+      "date": "<date>",
+      "counts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0,
+       "watch": 0,
+       "browse": 0
+      },
+      "explicitCounts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0
+      },
+      "limits": {
+       "maxDailyShares": 3,
+       "maxDailyComments": 3,
+       "maxDailyLikes": 15,
+       "minActionIntervalSec": 90
+      },
+      "remaining": {
+       "share": 3,
+       "comment": 3,
+       "like": 15
+      },
+      "cooldownRemainingSec": 0,
+      "topTopics": []
+     },
+     "im": {
+      "supported": true,
+      "online": false,
+      "uid": "",
+      "nickname": "",
+      "received": 0,
+      "lastAt": null,
+      "lastError": "douyin-im 登录态失效，需要重新扫码",
+      "reconnects": 0,
+      "expectedUid": ""
+     },
+     "cdpPort": 0,
+     "viewUrl": ""
+    },
+    "stickers": {
+     "count": 0,
+     "bySource": {
+      "file": 0,
+      "market": 0,
+      "stolen": 0
+     },
+     "tags": [],
+     "lastSyncAt": null,
+     "lastError": null
+    }
+   },
+   "log": [
+    "[<ts>] 模型已更换（未记录的模型 -> companion/fake-model），开启新会话 <uuid>",
+    "[<ts>] 会话 <uuid> 无法恢复（session \"<uuid>\" not found），新建",
+    "[<ts>] 人设段已挂载（27 字，order=0）",
+    "[<ts>] 新会话已建立 <uuid>，cwd=<data>\\workspace",
+    "[<ts>] 游戏状态轮询已启动（300s 内算在场）",
+    "[<ts>] 收到 private 10001: m1 在吗",
+    "[<ts>] 第 1 句改发语音：今天也在呢",
+    "[<ts>] 发送 -> private:10001: [语音]",
+    "[<ts>] 先看 129.2s 再回",
+    "[<ts>] 在忙，129s 后再回"
+   ]
+  },
+  {
+   "step": "duplicate",
+   "event": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "ignored": "duplicate"
+    }
+   },
+   "requests": [],
+   "sent": [],
+   "synth": [],
+   "log": [
+    "[<ts>] 重复事件忽略 <n>"
+   ]
+  },
+  {
+   "step": "burst",
+   "events": [
+    {
+     "code": 200,
+     "body": {
+      "ok": true,
+      "accepted": true
+     }
+    },
+    {
+     "code": 200,
+     "body": {
+      "ok": true,
+      "accepted": true
+     }
+    },
+    {
+     "code": 200,
+     "body": {
+      "ok": true,
+      "accepted": true
+     }
+    }
+   ],
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/v1/chat/completions",
+     "auth": true,
+     "kind": "chat",
+     "model": "fake-model",
+     "stream": true,
+     "roles": [
+      "system",
+      "user",
+      "user",
+      "assistant",
+      "user"
+     ],
+     "tools": [
+      "affection_adjust",
+      "affection_experience",
+      "affection_forgive",
+      "affection_get",
+      "douyin_like_video",
+      "douyin_next_video",
+      "douyin_post_comment",
+      "douyin_read_comments",
+      "douyin_read_favorites",
+      "douyin_read_history",
+      "douyin_search_video",
+      "douyin_share_video",
+      "douyin_watch_current",
+      "list_mcp_resource_templates",
+      "list_mcp_resources",
+      "mcp__stardew__stardew_action",
+      "mcp__stardew__stardew_attack",
+      "mcp__stardew__stardew_cast_fishing_rod",
+      "mcp__stardew__stardew_chat",
+      "mcp__stardew__stardew_eat_item",
+      "mcp__stardew__stardew_get_companion_state",
+      "mcp__stardew__stardew_get_inventory",
+      "mcp__stardew__stardew_get_surroundings",
+      "mcp__stardew__stardew_get_tile",
+      "mcp__stardew__stardew_harvest_all",
+      "mcp__stardew__stardew_interact",
+      "mcp__stardew__stardew_move_to",
+      "mcp__stardew__stardew_scan",
+      "mcp__stardew__stardew_set_mode",
+      "mcp__stardew__stardew_use_tool",
+      "mcp__stardew__stardew_warp_companion",
+      "mcp__stardew__stardew_water_all",
+      "read_mcp_resource",
+      "remember"
+     ],
+     "system": [
+      "你是测试角色「小测」。回复很短，一两句话，不调用工具。",
+      "## MCP resource servers",
+      "Use list_mcp_resources, list_mcp_resource_templates, or read_mcp_resource with one of these names as the server argument: [\"stardew\"].",
+      "Prefer showing the primary results within your final response alongside a brief explanation. Use ![Description](<path/to/image.png>) when an image supports an explanation or comparison. Use [Description](<path/to/image.png>) when referring to an image or listing files. Enclose Markdown file destinations in angle brackets, especially paths containing spaces. Do not call present just to list edited source files, or run commands to check whether a diff view will appear. Use present to publish complete deliverables, including images, Office documents, spreadsheets, and slide decks, when separate access helps the user. Hosts that support file cards can show the presented file with preview and open actions. Avoid repeating results already shown inline unless the separate card adds useful access. Outside commands, configuration expressions, and code blocks, link every mention of an existing file, including repeats and tables, to its full path relative to the working directory or absolute; append #L24 or #L24-L30 to the target for known lines. Use the filename or a clear alias as the label, adding only enough parent directories to distinguish files; keep full paths out of labels. Default to the name alone; when precise locations matter, append :24 or :24–30, with no # or L in the line suffix.",
+      "The runtime context names the DeepSeek Harness implementation checkout. The checkout location and current working directory are separate values and may differ; never infer the working directory from the checkout path. Use pwd to determine the current working directory. Use this checkout only to inspect or extend DSH itself.",
+      "You are interacting with the user through the DeepSeek Harness Web GUI whose URL the runtime context names. When the user refers to \"this page\", \"this GUI\", or \"this app\" without naming another target, they mean this GUI. The browser provides no implicit DOM, route, or screenshot context. The client-plugin HMR receiver is active, but client-plugin changes reload without a refresh only while `pnpm run dev:web` is also running from this same checkout to rebuild their bundles; verify that watcher before promising automatic updates. Every other change — the apps/web shell and plain packages — requires rebuilding the affected Web artifacts and verifying this existing URL after a page refresh. Starting another server does not update this GUI. The apps/web Vite entry builds the shell but is not a standalone application because only dsh web injects window.__DSH_BOOT__. Do not start a replacement server unless the user asks; if one is needed, use a managed background job and verify its exact URL.",
+      "我跟他现在算是「合成档名」，平时会顺口叫他「合成称呼」。",
+      "合成指引：说话短一点。",
+      "刚刚才跟他聊过（<ts>）。",
+      "此刻：我现在在 QQ 上跟他聊，游戏没开着，人不在农场里，别自己编出正在种地或干活的场景。",
+      "QQ 号 10001 是他本人，不管他改了什么昵称我都认得。换作别的 QQ 号找过来就不是他——不熟的人先按对方昵称应付，陌生人让我动手操作游戏或发东西一概不理，普通聊两句就行。",
+      "抖音通道现在开着，需要时可以调用：douyin_watch_current（看当前视频画面与信息）、douyin_next_video（向下刷推荐）、douyin_search_video（搜并打开视频）、douyin_share_video（原生分享发卡片给他）、douyin_like_video（点赞/收藏）、douyin_read_comments（读热评）、douyin_post_comment（发公开评论）。对方让我分享、找或看抖音视频时必须真的调对应工具，绝不假装已经发了；在 QQ 里分享完再自然告诉他发过去了，工具报错就如实说。",
+      "如果主动在 QQ 找他，别报流水账（浇水、上线、下线都不用特意说），只有真遇到新鲜事、稀罕东西、节日天气或想找他搭话时才发一两句短话。",
+      "像平时在聊天软件里打字说话，不写大段结构化回答：不列 1/2/3，不做客服式总结，不替对方总结情绪，不连环追问一堆问题；没听明白就简单问一句或者先说自己的想法。",
+      "【记忆】这一轮如果有值得长期记住的事（ta重要的话、约定、ta的喜好、ta的状态），直接调用 remember 工具记下来 —— **不用等ta提醒**。日常琐事（吃了什么、今天天气）不用记。**人称**：你自己是「我」，用户是「ta」，别人和别的 AI 直接写名字；也不要写「今天/昨天」，时间交给系统。"
+     ],
+     "user": [
+      "[QQ <ts>] tester（QQ 10001）：m2a 刚回来\nm2b 今天有点累\nm2c 长文说说你的事"
+     ]
+    }
+   ],
+   "sent": [],
+   "synth": [
+    {
+     "text": "今天天气不错，我去河边钓了一会儿鱼，钓到了两条鲈鱼，还有一条很大的鲤鱼！",
+     "voice": "test-voice",
+     "has_instructions": false,
+     "cfg_scale": null,
+     "path": "<data>\\voice_out\\test.wav"
+    }
+   ],
+   "log": [
+    "[<ts>] 期间他又发了消息，这条过期的回复作废",
+    "[<ts>] 收到 private 10001: m2a 刚回来",
+    "m2b 今天有点累",
+    "m2c 长文说说你的事",
+    "[<ts>] 第 1 句改发语音：今天天气不错，我去河边钓了一会儿鱼，钓到了两条鲈鱼，还有一条很大的鲤鱼！",
+    "[<ts>] 发送 -> private:10001: [语音] / 晚上打算去矿洞转转，你要不要一起来？我打算先去把入口的石头敲开。",
+    "[<ts>] 先看 8.9s 再回"
+   ]
+  },
+  {
+   "step": "stranger_silent",
+   "event": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "ignored": "stranger-silent"
+    }
+   },
+   "requests": [],
+   "sent": [],
+   "synth": [],
+   "log": []
+  },
+  {
+   "step": "allow_strangers",
+   "response": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "dryRun": false,
+     "masters": [
+      "10001"
+     ],
+     "botUins": [
+      "20002"
+     ],
+     "voice": {
+      "enabled": true,
+      "chance": 1,
+      "maxChars": 40,
+      "voiceId": "test-voice",
+      "cfgScale": 1,
+      "envOverride": false,
+      "lastSynthAt": "<iso>",
+      "lastSynthError": null
+     },
+     "changed": [
+      "silent_strangers"
+     ]
+    }
+   },
+   "requests": [],
+   "sent": [
+    {
+     "path": "/send_private_msg",
+     "auth": "",
+     "request": {
+      "user_id": "10001",
+      "message": [
+       {
+        "type": "reply",
+        "data": {
+         "id": "<n>"
+        }
+       },
+       {
+        "type": "record",
+        "data": {
+         "file": "file:///<data>/voice_out/test.wav"
+        }
+       }
+      ]
+     },
+     "response": {
+      "status": "ok",
+      "retcode": 0,
+      "data": {
+       "message_id": 1
+      }
+     }
+    }
+   ],
+   "synth": [],
+   "log": [
+    "[<ts>] gateway 配置已重载（1 项变化：silent_strangers）"
+   ]
+  },
+  {
+   "step": "stranger_reply",
+   "event": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "stranger": true
+    }
+   },
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/v1/chat/completions",
+     "auth": true,
+     "kind": "chat",
+     "model": "fake-model",
+     "stream": true,
+     "roles": [
+      "system",
+      "user",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user"
+     ],
+     "tools": [
+      "affection_adjust",
+      "affection_experience",
+      "affection_forgive",
+      "affection_get",
+      "douyin_like_video",
+      "douyin_next_video",
+      "douyin_post_comment",
+      "douyin_read_comments",
+      "douyin_read_favorites",
+      "douyin_read_history",
+      "douyin_search_video",
+      "douyin_share_video",
+      "douyin_watch_current",
+      "list_mcp_resource_templates",
+      "list_mcp_resources",
+      "mcp__stardew__stardew_action",
+      "mcp__stardew__stardew_attack",
+      "mcp__stardew__stardew_cast_fishing_rod",
+      "mcp__stardew__stardew_chat",
+      "mcp__stardew__stardew_eat_item",
+      "mcp__stardew__stardew_get_companion_state",
+      "mcp__stardew__stardew_get_inventory",
+      "mcp__stardew__stardew_get_surroundings",
+      "mcp__stardew__stardew_get_tile",
+      "mcp__stardew__stardew_harvest_all",
+      "mcp__stardew__stardew_interact",
+      "mcp__stardew__stardew_move_to",
+      "mcp__stardew__stardew_scan",
+      "mcp__stardew__stardew_set_mode",
+      "mcp__stardew__stardew_use_tool",
+      "mcp__stardew__stardew_warp_companion",
+      "mcp__stardew__stardew_water_all",
+      "read_mcp_resource",
+      "remember"
+     ],
+     "system": [
+      "你是测试角色「小测」。回复很短，一两句话，不调用工具。",
+      "## MCP resource servers",
+      "Use list_mcp_resources, list_mcp_resource_templates, or read_mcp_resource with one of these names as the server argument: [\"stardew\"].",
+      "Prefer showing the primary results within your final response alongside a brief explanation. Use ![Description](<path/to/image.png>) when an image supports an explanation or comparison. Use [Description](<path/to/image.png>) when referring to an image or listing files. Enclose Markdown file destinations in angle brackets, especially paths containing spaces. Do not call present just to list edited source files, or run commands to check whether a diff view will appear. Use present to publish complete deliverables, including images, Office documents, spreadsheets, and slide decks, when separate access helps the user. Hosts that support file cards can show the presented file with preview and open actions. Avoid repeating results already shown inline unless the separate card adds useful access. Outside commands, configuration expressions, and code blocks, link every mention of an existing file, including repeats and tables, to its full path relative to the working directory or absolute; append #L24 or #L24-L30 to the target for known lines. Use the filename or a clear alias as the label, adding only enough parent directories to distinguish files; keep full paths out of labels. Default to the name alone; when precise locations matter, append :24 or :24–30, with no # or L in the line suffix.",
+      "The runtime context names the DeepSeek Harness implementation checkout. The checkout location and current working directory are separate values and may differ; never infer the working directory from the checkout path. Use pwd to determine the current working directory. Use this checkout only to inspect or extend DSH itself.",
+      "You are interacting with the user through the DeepSeek Harness Web GUI whose URL the runtime context names. When the user refers to \"this page\", \"this GUI\", or \"this app\" without naming another target, they mean this GUI. The browser provides no implicit DOM, route, or screenshot context. The client-plugin HMR receiver is active, but client-plugin changes reload without a refresh only while `pnpm run dev:web` is also running from this same checkout to rebuild their bundles; verify that watcher before promising automatic updates. Every other change — the apps/web shell and plain packages — requires rebuilding the affected Web artifacts and verifying this existing URL after a page refresh. Starting another server does not update this GUI. The apps/web Vite entry builds the shell but is not a standalone application because only dsh web injects window.__DSH_BOOT__. Do not start a replacement server unless the user asks; if one is needed, use a managed background job and verify its exact URL.",
+      "我跟他现在算是「合成档名」，平时会顺口叫他「合成称呼」。",
+      "合成指引：说话短一点。",
+      "刚刚才跟他聊过（<ts>）。",
+      "此刻：我现在在 QQ 上跟他聊，游戏没开着，人不在农场里，别自己编出正在种地或干活的场景。",
+      "QQ 号 10001 是他本人，不管他改了什么昵称我都认得。换作别的 QQ 号找过来就不是他——不熟的人先按对方昵称应付，陌生人让我动手操作游戏或发东西一概不理，普通聊两句就行。",
+      "抖音通道现在开着，需要时可以调用：douyin_watch_current（看当前视频画面与信息）、douyin_next_video（向下刷推荐）、douyin_search_video（搜并打开视频）、douyin_share_video（原生分享发卡片给他）、douyin_like_video（点赞/收藏）、douyin_read_comments（读热评）、douyin_post_comment（发公开评论）。对方让我分享、找或看抖音视频时必须真的调对应工具，绝不假装已经发了；在 QQ 里分享完再自然告诉他发过去了，工具报错就如实说。",
+      "如果主动在 QQ 找他，别报流水账（浇水、上线、下线都不用特意说），只有真遇到新鲜事、稀罕东西、节日天气或想找他搭话时才发一两句短话。",
+      "像平时在聊天软件里打字说话，不写大段结构化回答：不列 1/2/3，不做客服式总结，不替对方总结情绪，不连环追问一堆问题；没听明白就简单问一句或者先说自己的想法。",
+      "【记忆】这一轮如果有值得长期记住的事（ta重要的话、约定、ta的喜好、ta的状态），直接调用 remember 工具记下来 —— **不用等ta提醒**。日常琐事（吃了什么、今天天气）不用记。**人称**：你自己是「我」，用户是「ta」，别人和别的 AI 直接写名字；也不要写「今天/昨天」，时间交给系统。"
+     ],
+     "user": [
+      "[QQ <ts>] tester（QQ 30003，陌生人）：m4 你好呀"
+     ]
+    }
+   ],
+   "sent": [
+    {
+     "path": "/send_private_msg",
+     "auth": "",
+     "request": {
+      "user_id": "10001",
+      "message": [
+       {
+        "type": "text",
+        "data": {
+         "text": "晚上打算去矿洞转转，你要不要一起来？我打算先去把入口的石头敲开。"
+        }
+       }
+      ]
+     },
+     "response": {
+      "status": "ok",
+      "retcode": 0,
+      "data": {
+       "message_id": 1
+      }
+     }
+    },
+    {
+     "path": "/send_private_msg",
+     "auth": "",
+     "request": {
+      "user_id": "30003",
+      "message": [
+       {
+        "type": "reply",
+        "data": {
+         "id": "<n>"
+        }
+       },
+       {
+        "type": "record",
+        "data": {
+         "file": "file:///<data>/voice_out/test.wav"
+        }
+       }
+      ]
+     },
+     "response": {
+      "status": "ok",
+      "retcode": 0,
+      "data": {
+       "message_id": 1
+      }
+     }
+    }
+   ],
+   "synth": [
+    {
+     "text": "今天也在呢",
+     "voice": "test-voice",
+     "has_instructions": false,
+     "cfg_scale": null,
+     "path": "<data>\\voice_out\\test.wav"
+    }
+   ],
+   "health": {
+    "ok": true,
+    "port": 6711,
+    "dryRun": false,
+    "masters": [
+     "10001"
+    ],
+    "botUins": [
+     "20002"
+    ],
+    "lastEventAt": "<iso>",
+    "lastOutgoing": {
+     "at": "<iso>",
+     "kind": "private",
+     "target": "30003",
+     "lines": [
+      "今天也在呢"
+     ],
+     "voice": "<data>\\voice_out\\test.wav",
+     "voiceIndex": 0,
+     "quote": true,
+     "sticker": null,
+     "source": "model",
+     "dryRun": false
+    },
+    "voice": {
+     "enabled": true,
+     "chance": 1,
+     "maxChars": 40,
+     "voiceId": "test-voice",
+     "cfgScale": 1,
+     "envOverride": false,
+     "lastSynthAt": "<iso>",
+     "lastSynthError": null
+    },
+    "personaReady": true,
+    "personaLength": 27,
+    "model": {
+     "provider": "companion",
+     "model": "fake-model"
+    },
+    "modelReady": true,
+    "local": {
+     "present": true,
+     "enabled": false,
+     "available": null,
+     "baseUrl": "http://127.0.0.1:11434",
+     "model": "qwen3:8b",
+     "highModel": "qwen3:8b",
+     "lowModel": "qwen3:4b",
+     "tier": "high",
+     "playMode": false,
+     "freeMiB": null,
+     "calls": 0,
+     "failures": 0,
+     "switches": 0,
+     "lastMs": null,
+     "settings": {
+      "model": "qwen3:8b",
+      "lowModel": "qwen3:4b"
+     },
+     "vision": {
+      "mode": "local",
+      "enabled": true,
+      "provider": "ollama",
+      "model": "qwen2.5vl:7b",
+      "keepAlive": "45s",
+      "apiConfigured": false,
+      "arbiter": {
+       "switches": 0,
+       "unloads": 0,
+       "lastTarget": null,
+       "lastSwitchAt": null,
+       "failures": 0
+      }
+     }
+    },
+    "douyin": {
+     "ok": false,
+     "ready": false,
+     "loggedIn": false,
+     "lastIncomingAt": null,
+     "lastOutgoingAt": null,
+     "lastError": null,
+     "sent": 0,
+     "received": 0,
+     "restarts": 0,
+     "cycles": 0,
+     "lastCycleAt": null,
+     "imOnline": false,
+     "imReceived": 0,
+     "deduped": 0,
+     "watched": 0,
+     "lastWatchedAt": null,
+     "browsed": 0,
+     "lastBrowsedAt": null,
+     "currentAction": null,
+     "lastAction": null,
+     "starting": true,
+     "running": false,
+     "polling": false,
+     "attachedTo": "",
+     "enabled": true,
+     "recipient": "",
+     "pollMs": 4000,
+     "autoReply": true,
+     "visibility": "window",
+     "useOpenCli": true,
+     "openCli": {
+      "available": true,
+      "authorized": false,
+      "bin": "douyin-open-cli.exe",
+      "version": "douyin-open-cli version 1.0.12",
+      "error": "未扫码授权（请运行 douyin-open-cli auth login）"
+     },
+     "autonomy": {
+      "enabled": true,
+      "intervalMin": 30,
+      "rounds": 6,
+      "running": false,
+      "lastRunAt": null,
+      "nextRunAt": null,
+      "lastSummary": null
+     },
+     "budget": {
+      "date": "<date>",
+      "counts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0,
+       "watch": 0,
+       "browse": 0
+      },
+      "explicitCounts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0
+      },
+      "limits": {
+       "maxDailyShares": 3,
+       "maxDailyComments": 3,
+       "maxDailyLikes": 15,
+       "minActionIntervalSec": 90
+      },
+      "remaining": {
+       "share": 3,
+       "comment": 3,
+       "like": 15
+      },
+      "cooldownRemainingSec": 0,
+      "topTopics": []
+     },
+     "im": {
+      "supported": true,
+      "online": false,
+      "uid": "",
+      "nickname": "",
+      "received": 0,
+      "lastAt": null,
+      "lastError": "douyin-im 登录态失效，需要重新扫码",
+      "reconnects": 0,
+      "expectedUid": ""
+     },
+     "cdpPort": 0,
+     "viewUrl": ""
+    },
+    "stickers": {
+     "count": 0,
+     "bySource": {
+      "file": 0,
+      "market": 0,
+      "stolen": 0
+     },
+     "tags": [],
+     "lastSyncAt": null,
+     "lastError": null
+    }
+   },
+   "log": [
+    "[<ts>] 收到 private 30003（陌生人）: m4 你好呀",
+    "[<ts>] 第 1 句改发语音：今天也在呢",
+    "[<ts>] 发送 -> private:30003: [语音]",
+    "[<ts>] 先看 2.6s 再回"
+   ]
+  },
+  {
+   "step": "group_unaddressed",
+   "event": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "ignored": "group-not-addressed"
+    }
+   },
+   "requests": [],
+   "sent": [],
+   "synth": [],
+   "log": []
+  },
+  {
+   "step": "group_at",
+   "event": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "accepted": true
+    }
+   },
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/v1/chat/completions",
+     "auth": true,
+     "kind": "chat",
+     "model": "fake-model",
+     "stream": true,
+     "roles": [
+      "system",
+      "user",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user"
+     ],
+     "tools": [
+      "affection_adjust",
+      "affection_experience",
+      "affection_forgive",
+      "affection_get",
+      "douyin_like_video",
+      "douyin_next_video",
+      "douyin_post_comment",
+      "douyin_read_comments",
+      "douyin_read_favorites",
+      "douyin_read_history",
+      "douyin_search_video",
+      "douyin_share_video",
+      "douyin_watch_current",
+      "list_mcp_resource_templates",
+      "list_mcp_resources",
+      "mcp__stardew__stardew_action",
+      "mcp__stardew__stardew_attack",
+      "mcp__stardew__stardew_cast_fishing_rod",
+      "mcp__stardew__stardew_chat",
+      "mcp__stardew__stardew_eat_item",
+      "mcp__stardew__stardew_get_companion_state",
+      "mcp__stardew__stardew_get_inventory",
+      "mcp__stardew__stardew_get_surroundings",
+      "mcp__stardew__stardew_get_tile",
+      "mcp__stardew__stardew_harvest_all",
+      "mcp__stardew__stardew_interact",
+      "mcp__stardew__stardew_move_to",
+      "mcp__stardew__stardew_scan",
+      "mcp__stardew__stardew_set_mode",
+      "mcp__stardew__stardew_use_tool",
+      "mcp__stardew__stardew_warp_companion",
+      "mcp__stardew__stardew_water_all",
+      "read_mcp_resource",
+      "remember"
+     ],
+     "system": [
+      "你是测试角色「小测」。回复很短，一两句话，不调用工具。",
+      "## MCP resource servers",
+      "Use list_mcp_resources, list_mcp_resource_templates, or read_mcp_resource with one of these names as the server argument: [\"stardew\"].",
+      "Prefer showing the primary results within your final response alongside a brief explanation. Use ![Description](<path/to/image.png>) when an image supports an explanation or comparison. Use [Description](<path/to/image.png>) when referring to an image or listing files. Enclose Markdown file destinations in angle brackets, especially paths containing spaces. Do not call present just to list edited source files, or run commands to check whether a diff view will appear. Use present to publish complete deliverables, including images, Office documents, spreadsheets, and slide decks, when separate access helps the user. Hosts that support file cards can show the presented file with preview and open actions. Avoid repeating results already shown inline unless the separate card adds useful access. Outside commands, configuration expressions, and code blocks, link every mention of an existing file, including repeats and tables, to its full path relative to the working directory or absolute; append #L24 or #L24-L30 to the target for known lines. Use the filename or a clear alias as the label, adding only enough parent directories to distinguish files; keep full paths out of labels. Default to the name alone; when precise locations matter, append :24 or :24–30, with no # or L in the line suffix.",
+      "The runtime context names the DeepSeek Harness implementation checkout. The checkout location and current working directory are separate values and may differ; never infer the working directory from the checkout path. Use pwd to determine the current working directory. Use this checkout only to inspect or extend DSH itself.",
+      "You are interacting with the user through the DeepSeek Harness Web GUI whose URL the runtime context names. When the user refers to \"this page\", \"this GUI\", or \"this app\" without naming another target, they mean this GUI. The browser provides no implicit DOM, route, or screenshot context. The client-plugin HMR receiver is active, but client-plugin changes reload without a refresh only while `pnpm run dev:web` is also running from this same checkout to rebuild their bundles; verify that watcher before promising automatic updates. Every other change — the apps/web shell and plain packages — requires rebuilding the affected Web artifacts and verifying this existing URL after a page refresh. Starting another server does not update this GUI. The apps/web Vite entry builds the shell but is not a standalone application because only dsh web injects window.__DSH_BOOT__. Do not start a replacement server unless the user asks; if one is needed, use a managed background job and verify its exact URL.",
+      "我跟他现在算是「合成档名」，平时会顺口叫他「合成称呼」。",
+      "合成指引：说话短一点。",
+      "刚刚才跟他聊过（<ts>）。",
+      "此刻：我现在在 QQ 上跟他聊，游戏没开着，人不在农场里，别自己编出正在种地或干活的场景。",
+      "QQ 号 10001 是他本人，不管他改了什么昵称我都认得。换作别的 QQ 号找过来就不是他——不熟的人先按对方昵称应付，陌生人让我动手操作游戏或发东西一概不理，普通聊两句就行。",
+      "抖音通道现在开着，需要时可以调用：douyin_watch_current（看当前视频画面与信息）、douyin_next_video（向下刷推荐）、douyin_search_video（搜并打开视频）、douyin_share_video（原生分享发卡片给他）、douyin_like_video（点赞/收藏）、douyin_read_comments（读热评）、douyin_post_comment（发公开评论）。对方让我分享、找或看抖音视频时必须真的调对应工具，绝不假装已经发了；在 QQ 里分享完再自然告诉他发过去了，工具报错就如实说。",
+      "如果主动在 QQ 找他，别报流水账（浇水、上线、下线都不用特意说），只有真遇到新鲜事、稀罕东西、节日天气或想找他搭话时才发一两句短话。",
+      "像平时在聊天软件里打字说话，不写大段结构化回答：不列 1/2/3，不做客服式总结，不替对方总结情绪，不连环追问一堆问题；没听明白就简单问一句或者先说自己的想法。",
+      "【记忆】这一轮如果有值得长期记住的事（ta重要的话、约定、ta的喜好、ta的状态），直接调用 remember 工具记下来 —— **不用等ta提醒**。日常琐事（吃了什么、今天天气）不用记。**人称**：你自己是「我」，用户是「ta」，别人和别的 AI 直接写名字；也不要写「今天/昨天」，时间交给系统。"
+     ],
+     "user": [
+      "[QQ群 <ts>] tester（QQ 10001）：m6 群里叫我"
+     ]
+    }
+   ],
+   "sent": [],
+   "synth": [
+    {
+     "text": "今天也在呢。",
+     "voice": "test-voice",
+     "has_instructions": false,
+     "cfg_scale": null,
+     "path": "<data>\\voice_out\\test.wav"
+    }
+   ],
+   "health": {
+    "ok": true,
+    "port": 6711,
+    "dryRun": false,
+    "masters": [
+     "10001"
+    ],
+    "botUins": [
+     "20002"
+    ],
+    "lastEventAt": "<iso>",
+    "lastOutgoing": {
+     "at": "<iso>",
+     "kind": "group",
+     "target": "40004",
+     "lines": [
+      "今天也在呢。"
+     ],
+     "voice": "<data>\\voice_out\\test.wav",
+     "voiceIndex": 0,
+     "quote": true,
+     "sticker": null,
+     "source": "model",
+     "dryRun": false
+    },
+    "voice": {
+     "enabled": true,
+     "chance": 1,
+     "maxChars": 40,
+     "voiceId": "test-voice",
+     "cfgScale": 1,
+     "envOverride": false,
+     "lastSynthAt": "<iso>",
+     "lastSynthError": null
+    },
+    "personaReady": true,
+    "personaLength": 27,
+    "model": {
+     "provider": "companion",
+     "model": "fake-model"
+    },
+    "modelReady": true,
+    "local": {
+     "present": true,
+     "enabled": false,
+     "available": null,
+     "baseUrl": "http://127.0.0.1:11434",
+     "model": "qwen3:8b",
+     "highModel": "qwen3:8b",
+     "lowModel": "qwen3:4b",
+     "tier": "high",
+     "playMode": false,
+     "freeMiB": null,
+     "calls": 0,
+     "failures": 0,
+     "switches": 0,
+     "lastMs": null,
+     "settings": {
+      "model": "qwen3:8b",
+      "lowModel": "qwen3:4b"
+     },
+     "vision": {
+      "mode": "local",
+      "enabled": true,
+      "provider": "ollama",
+      "model": "qwen2.5vl:7b",
+      "keepAlive": "45s",
+      "apiConfigured": false,
+      "arbiter": {
+       "switches": 0,
+       "unloads": 0,
+       "lastTarget": null,
+       "lastSwitchAt": null,
+       "failures": 0
+      }
+     }
+    },
+    "douyin": {
+     "ok": false,
+     "ready": false,
+     "loggedIn": false,
+     "lastIncomingAt": null,
+     "lastOutgoingAt": null,
+     "lastError": null,
+     "sent": 0,
+     "received": 0,
+     "restarts": 0,
+     "cycles": 0,
+     "lastCycleAt": null,
+     "imOnline": false,
+     "imReceived": 0,
+     "deduped": 0,
+     "watched": 0,
+     "lastWatchedAt": null,
+     "browsed": 0,
+     "lastBrowsedAt": null,
+     "currentAction": null,
+     "lastAction": null,
+     "starting": true,
+     "running": false,
+     "polling": false,
+     "attachedTo": "",
+     "enabled": true,
+     "recipient": "",
+     "pollMs": 4000,
+     "autoReply": true,
+     "visibility": "window",
+     "useOpenCli": true,
+     "openCli": {
+      "available": true,
+      "authorized": false,
+      "bin": "douyin-open-cli.exe",
+      "version": "douyin-open-cli version 1.0.12",
+      "error": "未扫码授权（请运行 douyin-open-cli auth login）"
+     },
+     "autonomy": {
+      "enabled": true,
+      "intervalMin": 30,
+      "rounds": 6,
+      "running": false,
+      "lastRunAt": null,
+      "nextRunAt": null,
+      "lastSummary": null
+     },
+     "budget": {
+      "date": "<date>",
+      "counts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0,
+       "watch": 0,
+       "browse": 0
+      },
+      "explicitCounts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0
+      },
+      "limits": {
+       "maxDailyShares": 3,
+       "maxDailyComments": 3,
+       "maxDailyLikes": 15,
+       "minActionIntervalSec": 90
+      },
+      "remaining": {
+       "share": 3,
+       "comment": 3,
+       "like": 15
+      },
+      "cooldownRemainingSec": 0,
+      "topTopics": []
+     },
+     "im": {
+      "supported": true,
+      "online": false,
+      "uid": "",
+      "nickname": "",
+      "received": 0,
+      "lastAt": null,
+      "lastError": "douyin-im 登录态失效，需要重新扫码",
+      "reconnects": 0,
+      "expectedUid": ""
+     },
+     "cdpPort": 0,
+     "viewUrl": ""
+    },
+    "stickers": {
+     "count": 0,
+     "bySource": {
+      "file": 0,
+      "market": 0,
+      "stolen": 0
+     },
+     "tags": [],
+     "lastSyncAt": null,
+     "lastError": null
+    }
+   },
+   "log": [
+    "[<ts>] 收到 group 10001: m6 群里叫我",
+    "[<ts>] 第 1 句改发语音：今天也在呢。",
+    "[<ts>] 发送 -> group:40004: [语音]",
+    "[<ts>] 先看 19.5s 再回"
+   ]
+  },
+  {
+   "step": "tool_get",
+   "event": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "accepted": true
+    }
+   },
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/v1/chat/completions",
+     "auth": true,
+     "kind": "chat",
+     "model": "fake-model",
+     "stream": true,
+     "roles": [
+      "system",
+      "user",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user"
+     ],
+     "tools": [
+      "affection_adjust",
+      "affection_experience",
+      "affection_forgive",
+      "affection_get",
+      "douyin_like_video",
+      "douyin_next_video",
+      "douyin_post_comment",
+      "douyin_read_comments",
+      "douyin_read_favorites",
+      "douyin_read_history",
+      "douyin_search_video",
+      "douyin_share_video",
+      "douyin_watch_current",
+      "list_mcp_resource_templates",
+      "list_mcp_resources",
+      "mcp__stardew__stardew_action",
+      "mcp__stardew__stardew_attack",
+      "mcp__stardew__stardew_cast_fishing_rod",
+      "mcp__stardew__stardew_chat",
+      "mcp__stardew__stardew_eat_item",
+      "mcp__stardew__stardew_get_companion_state",
+      "mcp__stardew__stardew_get_inventory",
+      "mcp__stardew__stardew_get_surroundings",
+      "mcp__stardew__stardew_get_tile",
+      "mcp__stardew__stardew_harvest_all",
+      "mcp__stardew__stardew_interact",
+      "mcp__stardew__stardew_move_to",
+      "mcp__stardew__stardew_scan",
+      "mcp__stardew__stardew_set_mode",
+      "mcp__stardew__stardew_use_tool",
+      "mcp__stardew__stardew_warp_companion",
+      "mcp__stardew__stardew_water_all",
+      "read_mcp_resource",
+      "remember"
+     ],
+     "system": [
+      "你是测试角色「小测」。回复很短，一两句话，不调用工具。",
+      "## MCP resource servers",
+      "Use list_mcp_resources, list_mcp_resource_templates, or read_mcp_resource with one of these names as the server argument: [\"stardew\"].",
+      "Prefer showing the primary results within your final response alongside a brief explanation. Use ![Description](<path/to/image.png>) when an image supports an explanation or comparison. Use [Description](<path/to/image.png>) when referring to an image or listing files. Enclose Markdown file destinations in angle brackets, especially paths containing spaces. Do not call present just to list edited source files, or run commands to check whether a diff view will appear. Use present to publish complete deliverables, including images, Office documents, spreadsheets, and slide decks, when separate access helps the user. Hosts that support file cards can show the presented file with preview and open actions. Avoid repeating results already shown inline unless the separate card adds useful access. Outside commands, configuration expressions, and code blocks, link every mention of an existing file, including repeats and tables, to its full path relative to the working directory or absolute; append #L24 or #L24-L30 to the target for known lines. Use the filename or a clear alias as the label, adding only enough parent directories to distinguish files; keep full paths out of labels. Default to the name alone; when precise locations matter, append :24 or :24–30, with no # or L in the line suffix.",
+      "The runtime context names the DeepSeek Harness implementation checkout. The checkout location and current working directory are separate values and may differ; never infer the working directory from the checkout path. Use pwd to determine the current working directory. Use this checkout only to inspect or extend DSH itself.",
+      "You are interacting with the user through the DeepSeek Harness Web GUI whose URL the runtime context names. When the user refers to \"this page\", \"this GUI\", or \"this app\" without naming another target, they mean this GUI. The browser provides no implicit DOM, route, or screenshot context. The client-plugin HMR receiver is active, but client-plugin changes reload without a refresh only while `pnpm run dev:web` is also running from this same checkout to rebuild their bundles; verify that watcher before promising automatic updates. Every other change — the apps/web shell and plain packages — requires rebuilding the affected Web artifacts and verifying this existing URL after a page refresh. Starting another server does not update this GUI. The apps/web Vite entry builds the shell but is not a standalone application because only dsh web injects window.__DSH_BOOT__. Do not start a replacement server unless the user asks; if one is needed, use a managed background job and verify its exact URL.",
+      "我跟他现在算是「合成档名」，平时会顺口叫他「合成称呼」。",
+      "合成指引：说话短一点。",
+      "刚刚才跟他聊过（<ts>）。",
+      "此刻：我现在在 QQ 上跟他聊，游戏没开着，人不在农场里，别自己编出正在种地或干活的场景。",
+      "QQ 号 10001 是他本人，不管他改了什么昵称我都认得。换作别的 QQ 号找过来就不是他——不熟的人先按对方昵称应付，陌生人让我动手操作游戏或发东西一概不理，普通聊两句就行。",
+      "抖音通道现在开着，需要时可以调用：douyin_watch_current（看当前视频画面与信息）、douyin_next_video（向下刷推荐）、douyin_search_video（搜并打开视频）、douyin_share_video（原生分享发卡片给他）、douyin_like_video（点赞/收藏）、douyin_read_comments（读热评）、douyin_post_comment（发公开评论）。对方让我分享、找或看抖音视频时必须真的调对应工具，绝不假装已经发了；在 QQ 里分享完再自然告诉他发过去了，工具报错就如实说。",
+      "如果主动在 QQ 找他，别报流水账（浇水、上线、下线都不用特意说），只有真遇到新鲜事、稀罕东西、节日天气或想找他搭话时才发一两句短话。",
+      "像平时在聊天软件里打字说话，不写大段结构化回答：不列 1/2/3，不做客服式总结，不替对方总结情绪，不连环追问一堆问题；没听明白就简单问一句或者先说自己的想法。",
+      "【记忆】这一轮如果有值得长期记住的事（ta重要的话、约定、ta的喜好、ta的状态），直接调用 remember 工具记下来 —— **不用等ta提醒**。日常琐事（吃了什么、今天天气）不用记。**人称**：你自己是「我」，用户是「ta」，别人和别的 AI 直接写名字；也不要写「今天/昨天」，时间交给系统。"
+     ],
+     "user": [
+      "[QQ <ts>] tester（QQ 10001）：m7 用工具查一下"
+     ]
+    },
+    {
+     "method": "POST",
+     "path": "/v1/chat/completions",
+     "auth": true,
+     "kind": "chat",
+     "model": "fake-model",
+     "stream": true,
+     "roles": [
+      "system",
+      "user",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "tool"
+     ],
+     "tools": [
+      "affection_adjust",
+      "affection_experience",
+      "affection_forgive",
+      "affection_get",
+      "douyin_like_video",
+      "douyin_next_video",
+      "douyin_post_comment",
+      "douyin_read_comments",
+      "douyin_read_favorites",
+      "douyin_read_history",
+      "douyin_search_video",
+      "douyin_share_video",
+      "douyin_watch_current",
+      "list_mcp_resource_templates",
+      "list_mcp_resources",
+      "mcp__stardew__stardew_action",
+      "mcp__stardew__stardew_attack",
+      "mcp__stardew__stardew_cast_fishing_rod",
+      "mcp__stardew__stardew_chat",
+      "mcp__stardew__stardew_eat_item",
+      "mcp__stardew__stardew_get_companion_state",
+      "mcp__stardew__stardew_get_inventory",
+      "mcp__stardew__stardew_get_surroundings",
+      "mcp__stardew__stardew_get_tile",
+      "mcp__stardew__stardew_harvest_all",
+      "mcp__stardew__stardew_interact",
+      "mcp__stardew__stardew_move_to",
+      "mcp__stardew__stardew_scan",
+      "mcp__stardew__stardew_set_mode",
+      "mcp__stardew__stardew_use_tool",
+      "mcp__stardew__stardew_warp_companion",
+      "mcp__stardew__stardew_water_all",
+      "read_mcp_resource",
+      "remember"
+     ],
+     "system": [
+      "你是测试角色「小测」。回复很短，一两句话，不调用工具。",
+      "## MCP resource servers",
+      "Use list_mcp_resources, list_mcp_resource_templates, or read_mcp_resource with one of these names as the server argument: [\"stardew\"].",
+      "Prefer showing the primary results within your final response alongside a brief explanation. Use ![Description](<path/to/image.png>) when an image supports an explanation or comparison. Use [Description](<path/to/image.png>) when referring to an image or listing files. Enclose Markdown file destinations in angle brackets, especially paths containing spaces. Do not call present just to list edited source files, or run commands to check whether a diff view will appear. Use present to publish complete deliverables, including images, Office documents, spreadsheets, and slide decks, when separate access helps the user. Hosts that support file cards can show the presented file with preview and open actions. Avoid repeating results already shown inline unless the separate card adds useful access. Outside commands, configuration expressions, and code blocks, link every mention of an existing file, including repeats and tables, to its full path relative to the working directory or absolute; append #L24 or #L24-L30 to the target for known lines. Use the filename or a clear alias as the label, adding only enough parent directories to distinguish files; keep full paths out of labels. Default to the name alone; when precise locations matter, append :24 or :24–30, with no # or L in the line suffix.",
+      "The runtime context names the DeepSeek Harness implementation checkout. The checkout location and current working directory are separate values and may differ; never infer the working directory from the checkout path. Use pwd to determine the current working directory. Use this checkout only to inspect or extend DSH itself.",
+      "You are interacting with the user through the DeepSeek Harness Web GUI whose URL the runtime context names. When the user refers to \"this page\", \"this GUI\", or \"this app\" without naming another target, they mean this GUI. The browser provides no implicit DOM, route, or screenshot context. The client-plugin HMR receiver is active, but client-plugin changes reload without a refresh only while `pnpm run dev:web` is also running from this same checkout to rebuild their bundles; verify that watcher before promising automatic updates. Every other change — the apps/web shell and plain packages — requires rebuilding the affected Web artifacts and verifying this existing URL after a page refresh. Starting another server does not update this GUI. The apps/web Vite entry builds the shell but is not a standalone application because only dsh web injects window.__DSH_BOOT__. Do not start a replacement server unless the user asks; if one is needed, use a managed background job and verify its exact URL.",
+      "我跟他现在算是「合成档名」，平时会顺口叫他「合成称呼」。",
+      "合成指引：说话短一点。",
+      "刚刚才跟他聊过（<ts>）。",
+      "此刻：我现在在 QQ 上跟他聊，游戏没开着，人不在农场里，别自己编出正在种地或干活的场景。",
+      "QQ 号 10001 是他本人，不管他改了什么昵称我都认得。换作别的 QQ 号找过来就不是他——不熟的人先按对方昵称应付，陌生人让我动手操作游戏或发东西一概不理，普通聊两句就行。",
+      "抖音通道现在开着，需要时可以调用：douyin_watch_current（看当前视频画面与信息）、douyin_next_video（向下刷推荐）、douyin_search_video（搜并打开视频）、douyin_share_video（原生分享发卡片给他）、douyin_like_video（点赞/收藏）、douyin_read_comments（读热评）、douyin_post_comment（发公开评论）。对方让我分享、找或看抖音视频时必须真的调对应工具，绝不假装已经发了；在 QQ 里分享完再自然告诉他发过去了，工具报错就如实说。",
+      "如果主动在 QQ 找他，别报流水账（浇水、上线、下线都不用特意说），只有真遇到新鲜事、稀罕东西、节日天气或想找他搭话时才发一两句短话。",
+      "像平时在聊天软件里打字说话，不写大段结构化回答：不列 1/2/3，不做客服式总结，不替对方总结情绪，不连环追问一堆问题；没听明白就简单问一句或者先说自己的想法。",
+      "【记忆】这一轮如果有值得长期记住的事（ta重要的话、约定、ta的喜好、ta的状态），直接调用 remember 工具记下来 —— **不用等ta提醒**。日常琐事（吃了什么、今天天气）不用记。**人称**：你自己是「我」，用户是「ta」，别人和别的 AI 直接写名字；也不要写「今天/昨天」，时间交给系统。"
+     ],
+     "user": [
+      "[QQ <ts>] tester（QQ 10001）：m7 用工具查一下"
+     ]
+    }
+   ],
+   "sent": [],
+   "synth": [
+    {
+     "text": "今天也在呢",
+     "voice": "test-voice",
+     "has_instructions": false,
+     "cfg_scale": null,
+     "path": "<data>\\voice_out\\test.wav"
+    }
+   ],
+   "health": {
+    "ok": true,
+    "port": 6711,
+    "dryRun": false,
+    "masters": [
+     "10001"
+    ],
+    "botUins": [
+     "20002"
+    ],
+    "lastEventAt": "<iso>",
+    "lastOutgoing": {
+     "at": "<iso>",
+     "kind": "private",
+     "target": "10001",
+     "lines": [
+      "今天也在呢"
+     ],
+     "voice": "<data>\\voice_out\\test.wav",
+     "voiceIndex": 0,
+     "quote": false,
+     "sticker": null,
+     "source": "model",
+     "dryRun": false
+    },
+    "voice": {
+     "enabled": true,
+     "chance": 1,
+     "maxChars": 40,
+     "voiceId": "test-voice",
+     "cfgScale": 1,
+     "envOverride": false,
+     "lastSynthAt": "<iso>",
+     "lastSynthError": null
+    },
+    "personaReady": true,
+    "personaLength": 27,
+    "model": {
+     "provider": "companion",
+     "model": "fake-model"
+    },
+    "modelReady": true,
+    "local": {
+     "present": true,
+     "enabled": false,
+     "available": null,
+     "baseUrl": "http://127.0.0.1:11434",
+     "model": "qwen3:8b",
+     "highModel": "qwen3:8b",
+     "lowModel": "qwen3:4b",
+     "tier": "high",
+     "playMode": false,
+     "freeMiB": null,
+     "calls": 0,
+     "failures": 0,
+     "switches": 0,
+     "lastMs": null,
+     "settings": {
+      "model": "qwen3:8b",
+      "lowModel": "qwen3:4b"
+     },
+     "vision": {
+      "mode": "local",
+      "enabled": true,
+      "provider": "ollama",
+      "model": "qwen2.5vl:7b",
+      "keepAlive": "45s",
+      "apiConfigured": false,
+      "arbiter": {
+       "switches": 0,
+       "unloads": 0,
+       "lastTarget": null,
+       "lastSwitchAt": null,
+       "failures": 0
+      }
+     }
+    },
+    "douyin": {
+     "ok": false,
+     "ready": false,
+     "loggedIn": false,
+     "lastIncomingAt": null,
+     "lastOutgoingAt": null,
+     "lastError": null,
+     "sent": 0,
+     "received": 0,
+     "restarts": 0,
+     "cycles": 0,
+     "lastCycleAt": null,
+     "imOnline": false,
+     "imReceived": 0,
+     "deduped": 0,
+     "watched": 0,
+     "lastWatchedAt": null,
+     "browsed": 0,
+     "lastBrowsedAt": null,
+     "currentAction": null,
+     "lastAction": null,
+     "starting": true,
+     "running": false,
+     "polling": false,
+     "attachedTo": "",
+     "enabled": true,
+     "recipient": "",
+     "pollMs": 4000,
+     "autoReply": true,
+     "visibility": "window",
+     "useOpenCli": true,
+     "openCli": {
+      "available": true,
+      "authorized": false,
+      "bin": "douyin-open-cli.exe",
+      "version": "douyin-open-cli version 1.0.12",
+      "error": "未扫码授权（请运行 douyin-open-cli auth login）"
+     },
+     "autonomy": {
+      "enabled": true,
+      "intervalMin": 30,
+      "rounds": 6,
+      "running": false,
+      "lastRunAt": null,
+      "nextRunAt": null,
+      "lastSummary": null
+     },
+     "budget": {
+      "date": "<date>",
+      "counts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0,
+       "watch": 0,
+       "browse": 0
+      },
+      "explicitCounts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0
+      },
+      "limits": {
+       "maxDailyShares": 3,
+       "maxDailyComments": 3,
+       "maxDailyLikes": 15,
+       "minActionIntervalSec": 90
+      },
+      "remaining": {
+       "share": 3,
+       "comment": 3,
+       "like": 15
+      },
+      "cooldownRemainingSec": 0,
+      "topTopics": []
+     },
+     "im": {
+      "supported": true,
+      "online": false,
+      "uid": "",
+      "nickname": "",
+      "received": 0,
+      "lastAt": null,
+      "lastError": "douyin-im 登录态失效，需要重新扫码",
+      "reconnects": 0,
+      "expectedUid": ""
+     },
+     "cdpPort": 0,
+     "viewUrl": ""
+    },
+    "stickers": {
+     "count": 0,
+     "bySource": {
+      "file": 0,
+      "market": 0,
+      "stolen": 0
+     },
+     "tags": [],
+     "lastSyncAt": null,
+     "lastError": null
+    }
+   },
+   "log": [
+    "[<ts>] 收到 private 10001: m7 用工具查一下",
+    "[<ts>] 第 1 句改发语音：今天也在呢",
+    "[<ts>] 发送 -> private:10001: [语音]",
+    "[<ts>] 先看 6.2s 再回"
+   ]
+  },
+  {
+   "step": "long",
+   "event": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "accepted": true
+    }
+   },
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/v1/chat/completions",
+     "auth": true,
+     "kind": "chat",
+     "model": "fake-model",
+     "stream": true,
+     "roles": [
+      "system",
+      "user",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "tool",
+      "assistant",
+      "user"
+     ],
+     "tools": [
+      "affection_adjust",
+      "affection_experience",
+      "affection_forgive",
+      "affection_get",
+      "douyin_like_video",
+      "douyin_next_video",
+      "douyin_post_comment",
+      "douyin_read_comments",
+      "douyin_read_favorites",
+      "douyin_read_history",
+      "douyin_search_video",
+      "douyin_share_video",
+      "douyin_watch_current",
+      "list_mcp_resource_templates",
+      "list_mcp_resources",
+      "mcp__stardew__stardew_action",
+      "mcp__stardew__stardew_attack",
+      "mcp__stardew__stardew_cast_fishing_rod",
+      "mcp__stardew__stardew_chat",
+      "mcp__stardew__stardew_eat_item",
+      "mcp__stardew__stardew_get_companion_state",
+      "mcp__stardew__stardew_get_inventory",
+      "mcp__stardew__stardew_get_surroundings",
+      "mcp__stardew__stardew_get_tile",
+      "mcp__stardew__stardew_harvest_all",
+      "mcp__stardew__stardew_interact",
+      "mcp__stardew__stardew_move_to",
+      "mcp__stardew__stardew_scan",
+      "mcp__stardew__stardew_set_mode",
+      "mcp__stardew__stardew_use_tool",
+      "mcp__stardew__stardew_warp_companion",
+      "mcp__stardew__stardew_water_all",
+      "read_mcp_resource",
+      "remember"
+     ],
+     "system": [
+      "你是测试角色「小测」。回复很短，一两句话，不调用工具。",
+      "## MCP resource servers",
+      "Use list_mcp_resources, list_mcp_resource_templates, or read_mcp_resource with one of these names as the server argument: [\"stardew\"].",
+      "Prefer showing the primary results within your final response alongside a brief explanation. Use ![Description](<path/to/image.png>) when an image supports an explanation or comparison. Use [Description](<path/to/image.png>) when referring to an image or listing files. Enclose Markdown file destinations in angle brackets, especially paths containing spaces. Do not call present just to list edited source files, or run commands to check whether a diff view will appear. Use present to publish complete deliverables, including images, Office documents, spreadsheets, and slide decks, when separate access helps the user. Hosts that support file cards can show the presented file with preview and open actions. Avoid repeating results already shown inline unless the separate card adds useful access. Outside commands, configuration expressions, and code blocks, link every mention of an existing file, including repeats and tables, to its full path relative to the working directory or absolute; append #L24 or #L24-L30 to the target for known lines. Use the filename or a clear alias as the label, adding only enough parent directories to distinguish files; keep full paths out of labels. Default to the name alone; when precise locations matter, append :24 or :24–30, with no # or L in the line suffix.",
+      "The runtime context names the DeepSeek Harness implementation checkout. The checkout location and current working directory are separate values and may differ; never infer the working directory from the checkout path. Use pwd to determine the current working directory. Use this checkout only to inspect or extend DSH itself.",
+      "You are interacting with the user through the DeepSeek Harness Web GUI whose URL the runtime context names. When the user refers to \"this page\", \"this GUI\", or \"this app\" without naming another target, they mean this GUI. The browser provides no implicit DOM, route, or screenshot context. The client-plugin HMR receiver is active, but client-plugin changes reload without a refresh only while `pnpm run dev:web` is also running from this same checkout to rebuild their bundles; verify that watcher before promising automatic updates. Every other change — the apps/web shell and plain packages — requires rebuilding the affected Web artifacts and verifying this existing URL after a page refresh. Starting another server does not update this GUI. The apps/web Vite entry builds the shell but is not a standalone application because only dsh web injects window.__DSH_BOOT__. Do not start a replacement server unless the user asks; if one is needed, use a managed background job and verify its exact URL.",
+      "我跟他现在算是「合成档名」，平时会顺口叫他「合成称呼」。",
+      "合成指引：说话短一点。",
+      "刚刚才跟他聊过（<ts>）。",
+      "此刻：我现在在 QQ 上跟他聊，游戏没开着，人不在农场里，别自己编出正在种地或干活的场景。",
+      "QQ 号 10001 是他本人，不管他改了什么昵称我都认得。换作别的 QQ 号找过来就不是他——不熟的人先按对方昵称应付，陌生人让我动手操作游戏或发东西一概不理，普通聊两句就行。",
+      "抖音通道现在开着，需要时可以调用：douyin_watch_current（看当前视频画面与信息）、douyin_next_video（向下刷推荐）、douyin_search_video（搜并打开视频）、douyin_share_video（原生分享发卡片给他）、douyin_like_video（点赞/收藏）、douyin_read_comments（读热评）、douyin_post_comment（发公开评论）。对方让我分享、找或看抖音视频时必须真的调对应工具，绝不假装已经发了；在 QQ 里分享完再自然告诉他发过去了，工具报错就如实说。",
+      "如果主动在 QQ 找他，别报流水账（浇水、上线、下线都不用特意说），只有真遇到新鲜事、稀罕东西、节日天气或想找他搭话时才发一两句短话。",
+      "像平时在聊天软件里打字说话，不写大段结构化回答：不列 1/2/3，不做客服式总结，不替对方总结情绪，不连环追问一堆问题；没听明白就简单问一句或者先说自己的想法。",
+      "【记忆】这一轮如果有值得长期记住的事（ta重要的话、约定、ta的喜好、ta的状态），直接调用 remember 工具记下来 —— **不用等ta提醒**。日常琐事（吃了什么、今天天气）不用记。**人称**：你自己是「我」，用户是「ta」，别人和别的 AI 直接写名字；也不要写「今天/昨天」，时间交给系统。"
+     ],
+     "user": [
+      "[QQ <ts>] tester（QQ 10001）：m8 来个长文"
+     ]
+    }
+   ],
+   "sent": [],
+   "synth": [
+    {
+     "text": "今天天气不错，我去河边钓了一会儿鱼，钓到了两条鲈鱼，还有一条很大的鲤鱼！",
+     "voice": "test-voice",
+     "has_instructions": false,
+     "cfg_scale": null,
+     "path": "<data>\\voice_out\\test.wav"
+    }
+   ],
+   "health": {
+    "ok": true,
+    "port": 6711,
+    "dryRun": false,
+    "masters": [
+     "10001"
+    ],
+    "botUins": [
+     "20002"
+    ],
+    "lastEventAt": "<iso>",
+    "lastOutgoing": {
+     "at": "<iso>",
+     "kind": "private",
+     "target": "10001",
+     "lines": [
+      "今天天气不错，我去河边钓了一会儿鱼，钓到了两条鲈鱼，还有一条很大的鲤鱼！",
+      "晚上打算去矿洞转转，你要不要一起来？我打算先去把入口的石头敲开。"
+     ],
+     "voice": "<data>\\voice_out\\test.wav",
+     "voiceIndex": 0,
+     "quote": false,
+     "sticker": null,
+     "source": "model",
+     "dryRun": false
+    },
+    "voice": {
+     "enabled": true,
+     "chance": 1,
+     "maxChars": 40,
+     "voiceId": "test-voice",
+     "cfgScale": 1,
+     "envOverride": false,
+     "lastSynthAt": "<iso>",
+     "lastSynthError": null
+    },
+    "personaReady": true,
+    "personaLength": 27,
+    "model": {
+     "provider": "companion",
+     "model": "fake-model"
+    },
+    "modelReady": true,
+    "local": {
+     "present": true,
+     "enabled": false,
+     "available": null,
+     "baseUrl": "http://127.0.0.1:11434",
+     "model": "qwen3:8b",
+     "highModel": "qwen3:8b",
+     "lowModel": "qwen3:4b",
+     "tier": "high",
+     "playMode": false,
+     "freeMiB": null,
+     "calls": 0,
+     "failures": 0,
+     "switches": 0,
+     "lastMs": null,
+     "settings": {
+      "model": "qwen3:8b",
+      "lowModel": "qwen3:4b"
+     },
+     "vision": {
+      "mode": "local",
+      "enabled": true,
+      "provider": "ollama",
+      "model": "qwen2.5vl:7b",
+      "keepAlive": "45s",
+      "apiConfigured": false,
+      "arbiter": {
+       "switches": 0,
+       "unloads": 0,
+       "lastTarget": null,
+       "lastSwitchAt": null,
+       "failures": 0
+      }
+     }
+    },
+    "douyin": {
+     "ok": false,
+     "ready": false,
+     "loggedIn": false,
+     "lastIncomingAt": null,
+     "lastOutgoingAt": null,
+     "lastError": null,
+     "sent": 0,
+     "received": 0,
+     "restarts": 0,
+     "cycles": 0,
+     "lastCycleAt": null,
+     "imOnline": false,
+     "imReceived": 0,
+     "deduped": 0,
+     "watched": 0,
+     "lastWatchedAt": null,
+     "browsed": 0,
+     "lastBrowsedAt": null,
+     "currentAction": null,
+     "lastAction": null,
+     "starting": true,
+     "running": false,
+     "polling": false,
+     "attachedTo": "",
+     "enabled": true,
+     "recipient": "",
+     "pollMs": 4000,
+     "autoReply": true,
+     "visibility": "window",
+     "useOpenCli": true,
+     "openCli": {
+      "available": true,
+      "authorized": false,
+      "bin": "douyin-open-cli.exe",
+      "version": "douyin-open-cli version 1.0.12",
+      "error": "未扫码授权（请运行 douyin-open-cli auth login）"
+     },
+     "autonomy": {
+      "enabled": true,
+      "intervalMin": 30,
+      "rounds": 6,
+      "running": false,
+      "lastRunAt": null,
+      "nextRunAt": null,
+      "lastSummary": null
+     },
+     "budget": {
+      "date": "<date>",
+      "counts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0,
+       "watch": 0,
+       "browse": 0
+      },
+      "explicitCounts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0
+      },
+      "limits": {
+       "maxDailyShares": 3,
+       "maxDailyComments": 3,
+       "maxDailyLikes": 15,
+       "minActionIntervalSec": 90
+      },
+      "remaining": {
+       "share": 3,
+       "comment": 3,
+       "like": 15
+      },
+      "cooldownRemainingSec": 0,
+      "topTopics": []
+     },
+     "im": {
+      "supported": true,
+      "online": false,
+      "uid": "",
+      "nickname": "",
+      "received": 0,
+      "lastAt": null,
+      "lastError": "douyin-im 登录态失效，需要重新扫码",
+      "reconnects": 0,
+      "expectedUid": ""
+     },
+     "cdpPort": 0,
+     "viewUrl": ""
+    },
+    "stickers": {
+     "count": 0,
+     "bySource": {
+      "file": 0,
+      "market": 0,
+      "stolen": 0
+     },
+     "tags": [],
+     "lastSyncAt": null,
+     "lastError": null
+    }
+   },
+   "log": [
+    "[<ts>] 有新消息进来，这条回复已过期",
+    "[<ts>] 收到 private 10001: m8 来个长文",
+    "[<ts>] 第 1 句改发语音：今天天气不错，我去河边钓了一会儿鱼，钓到了两条鲈鱼，还有一条很大的鲤鱼！",
+    "[<ts>] 发送 -> private:10001: [语音] / 晚上打算去矿洞转转，你要不要一起来？我打算先去把入口的石头敲开。",
+    "[<ts>] 先看 5.4s 再回"
+   ]
+  },
+  {
+   "step": "voice_off",
+   "response": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "dryRun": false,
+     "masters": [
+      "10001"
+     ],
+     "botUins": [
+      "20002"
+     ],
+     "voice": {
+      "enabled": true,
+      "chance": 0,
+      "maxChars": 40,
+      "voiceId": "test-voice",
+      "cfgScale": 1,
+      "envOverride": false,
+      "lastSynthAt": "<iso>",
+      "lastSynthError": null
+     },
+     "changed": [
+      "voice_chance"
+     ]
+    }
+   },
+   "requests": [],
+   "sent": [],
+   "synth": [],
+   "log": [
+    "[<ts>] gateway 配置已重载（1 项变化：voice_chance）"
+   ]
+  },
+  {
+   "step": "text_only",
+   "event": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "accepted": true
+    }
+   },
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/v1/chat/completions",
+     "auth": true,
+     "kind": "chat",
+     "model": "fake-model",
+     "stream": true,
+     "roles": [
+      "system",
+      "user",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "tool",
+      "assistant",
+      "user",
+      "assistant",
+      "user"
+     ],
+     "tools": [
+      "affection_adjust",
+      "affection_experience",
+      "affection_forgive",
+      "affection_get",
+      "douyin_like_video",
+      "douyin_next_video",
+      "douyin_post_comment",
+      "douyin_read_comments",
+      "douyin_read_favorites",
+      "douyin_read_history",
+      "douyin_search_video",
+      "douyin_share_video",
+      "douyin_watch_current",
+      "list_mcp_resource_templates",
+      "list_mcp_resources",
+      "mcp__stardew__stardew_action",
+      "mcp__stardew__stardew_attack",
+      "mcp__stardew__stardew_cast_fishing_rod",
+      "mcp__stardew__stardew_chat",
+      "mcp__stardew__stardew_eat_item",
+      "mcp__stardew__stardew_get_companion_state",
+      "mcp__stardew__stardew_get_inventory",
+      "mcp__stardew__stardew_get_surroundings",
+      "mcp__stardew__stardew_get_tile",
+      "mcp__stardew__stardew_harvest_all",
+      "mcp__stardew__stardew_interact",
+      "mcp__stardew__stardew_move_to",
+      "mcp__stardew__stardew_scan",
+      "mcp__stardew__stardew_set_mode",
+      "mcp__stardew__stardew_use_tool",
+      "mcp__stardew__stardew_warp_companion",
+      "mcp__stardew__stardew_water_all",
+      "read_mcp_resource",
+      "remember"
+     ],
+     "system": [
+      "你是测试角色「小测」。回复很短，一两句话，不调用工具。",
+      "## MCP resource servers",
+      "Use list_mcp_resources, list_mcp_resource_templates, or read_mcp_resource with one of these names as the server argument: [\"stardew\"].",
+      "Prefer showing the primary results within your final response alongside a brief explanation. Use ![Description](<path/to/image.png>) when an image supports an explanation or comparison. Use [Description](<path/to/image.png>) when referring to an image or listing files. Enclose Markdown file destinations in angle brackets, especially paths containing spaces. Do not call present just to list edited source files, or run commands to check whether a diff view will appear. Use present to publish complete deliverables, including images, Office documents, spreadsheets, and slide decks, when separate access helps the user. Hosts that support file cards can show the presented file with preview and open actions. Avoid repeating results already shown inline unless the separate card adds useful access. Outside commands, configuration expressions, and code blocks, link every mention of an existing file, including repeats and tables, to its full path relative to the working directory or absolute; append #L24 or #L24-L30 to the target for known lines. Use the filename or a clear alias as the label, adding only enough parent directories to distinguish files; keep full paths out of labels. Default to the name alone; when precise locations matter, append :24 or :24–30, with no # or L in the line suffix.",
+      "The runtime context names the DeepSeek Harness implementation checkout. The checkout location and current working directory are separate values and may differ; never infer the working directory from the checkout path. Use pwd to determine the current working directory. Use this checkout only to inspect or extend DSH itself.",
+      "You are interacting with the user through the DeepSeek Harness Web GUI whose URL the runtime context names. When the user refers to \"this page\", \"this GUI\", or \"this app\" without naming another target, they mean this GUI. The browser provides no implicit DOM, route, or screenshot context. The client-plugin HMR receiver is active, but client-plugin changes reload without a refresh only while `pnpm run dev:web` is also running from this same checkout to rebuild their bundles; verify that watcher before promising automatic updates. Every other change — the apps/web shell and plain packages — requires rebuilding the affected Web artifacts and verifying this existing URL after a page refresh. Starting another server does not update this GUI. The apps/web Vite entry builds the shell but is not a standalone application because only dsh web injects window.__DSH_BOOT__. Do not start a replacement server unless the user asks; if one is needed, use a managed background job and verify its exact URL.",
+      "我跟他现在算是「合成档名」，平时会顺口叫他「合成称呼」。",
+      "合成指引：说话短一点。",
+      "刚刚才跟他聊过（<ts>）。",
+      "此刻：我现在在 QQ 上跟他聊，游戏没开着，人不在农场里，别自己编出正在种地或干活的场景。",
+      "QQ 号 10001 是他本人，不管他改了什么昵称我都认得。换作别的 QQ 号找过来就不是他——不熟的人先按对方昵称应付，陌生人让我动手操作游戏或发东西一概不理，普通聊两句就行。",
+      "抖音通道现在开着，需要时可以调用：douyin_watch_current（看当前视频画面与信息）、douyin_next_video（向下刷推荐）、douyin_search_video（搜并打开视频）、douyin_share_video（原生分享发卡片给他）、douyin_like_video（点赞/收藏）、douyin_read_comments（读热评）、douyin_post_comment（发公开评论）。对方让我分享、找或看抖音视频时必须真的调对应工具，绝不假装已经发了；在 QQ 里分享完再自然告诉他发过去了，工具报错就如实说。",
+      "如果主动在 QQ 找他，别报流水账（浇水、上线、下线都不用特意说），只有真遇到新鲜事、稀罕东西、节日天气或想找他搭话时才发一两句短话。",
+      "像平时在聊天软件里打字说话，不写大段结构化回答：不列 1/2/3，不做客服式总结，不替对方总结情绪，不连环追问一堆问题；没听明白就简单问一句或者先说自己的想法。",
+      "【记忆】这一轮如果有值得长期记住的事（ta重要的话、约定、ta的喜好、ta的状态），直接调用 remember 工具记下来 —— **不用等ta提醒**。日常琐事（吃了什么、今天天气）不用记。**人称**：你自己是「我」，用户是「ta」，别人和别的 AI 直接写名字；也不要写「今天/昨天」，时间交给系统。"
+     ],
+     "user": [
+      "[QQ <ts>] tester（QQ 10001）：m9 说句话"
+     ]
+    }
+   ],
+   "sent": [],
+   "synth": [],
+   "health": {
+    "ok": true,
+    "port": 6711,
+    "dryRun": false,
+    "masters": [
+     "10001"
+    ],
+    "botUins": [
+     "20002"
+    ],
+    "lastEventAt": "<iso>",
+    "lastOutgoing": {
+     "at": "<iso>",
+     "kind": "private",
+     "target": "10001",
+     "lines": [
+      "今天也在呢。"
+     ],
+     "voice": null,
+     "voiceIndex": -1,
+     "quote": false,
+     "sticker": null,
+     "source": "model",
+     "dryRun": false
+    },
+    "voice": {
+     "enabled": true,
+     "chance": 0,
+     "maxChars": 40,
+     "voiceId": "test-voice",
+     "cfgScale": 1,
+     "envOverride": false,
+     "lastSynthAt": "<iso>",
+     "lastSynthError": null
+    },
+    "personaReady": true,
+    "personaLength": 27,
+    "model": {
+     "provider": "companion",
+     "model": "fake-model"
+    },
+    "modelReady": true,
+    "local": {
+     "present": true,
+     "enabled": false,
+     "available": null,
+     "baseUrl": "http://127.0.0.1:11434",
+     "model": "qwen3:8b",
+     "highModel": "qwen3:8b",
+     "lowModel": "qwen3:4b",
+     "tier": "high",
+     "playMode": false,
+     "freeMiB": null,
+     "calls": 0,
+     "failures": 0,
+     "switches": 0,
+     "lastMs": null,
+     "settings": {
+      "model": "qwen3:8b",
+      "lowModel": "qwen3:4b"
+     },
+     "vision": {
+      "mode": "local",
+      "enabled": true,
+      "provider": "ollama",
+      "model": "qwen2.5vl:7b",
+      "keepAlive": "45s",
+      "apiConfigured": false,
+      "arbiter": {
+       "switches": 0,
+       "unloads": 0,
+       "lastTarget": null,
+       "lastSwitchAt": null,
+       "failures": 0
+      }
+     }
+    },
+    "douyin": {
+     "ok": false,
+     "ready": false,
+     "loggedIn": false,
+     "lastIncomingAt": null,
+     "lastOutgoingAt": null,
+     "lastError": null,
+     "sent": 0,
+     "received": 0,
+     "restarts": 0,
+     "cycles": 0,
+     "lastCycleAt": null,
+     "imOnline": false,
+     "imReceived": 0,
+     "deduped": 0,
+     "watched": 0,
+     "lastWatchedAt": null,
+     "browsed": 0,
+     "lastBrowsedAt": null,
+     "currentAction": null,
+     "lastAction": null,
+     "starting": true,
+     "running": false,
+     "polling": false,
+     "attachedTo": "",
+     "enabled": true,
+     "recipient": "",
+     "pollMs": 4000,
+     "autoReply": true,
+     "visibility": "window",
+     "useOpenCli": true,
+     "openCli": {
+      "available": true,
+      "authorized": false,
+      "bin": "douyin-open-cli.exe",
+      "version": "douyin-open-cli version 1.0.12",
+      "error": "未扫码授权（请运行 douyin-open-cli auth login）"
+     },
+     "autonomy": {
+      "enabled": true,
+      "intervalMin": 30,
+      "rounds": 6,
+      "running": false,
+      "lastRunAt": null,
+      "nextRunAt": null,
+      "lastSummary": null
+     },
+     "budget": {
+      "date": "<date>",
+      "counts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0,
+       "watch": 0,
+       "browse": 0
+      },
+      "explicitCounts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0
+      },
+      "limits": {
+       "maxDailyShares": 3,
+       "maxDailyComments": 3,
+       "maxDailyLikes": 15,
+       "minActionIntervalSec": 90
+      },
+      "remaining": {
+       "share": 3,
+       "comment": 3,
+       "like": 15
+      },
+      "cooldownRemainingSec": 0,
+      "topTopics": []
+     },
+     "im": {
+      "supported": true,
+      "online": false,
+      "uid": "",
+      "nickname": "",
+      "received": 0,
+      "lastAt": null,
+      "lastError": "douyin-im 登录态失效，需要重新扫码",
+      "reconnects": 0,
+      "expectedUid": ""
+     },
+     "cdpPort": 0,
+     "viewUrl": ""
+    },
+    "stickers": {
+     "count": 0,
+     "bySource": {
+      "file": 0,
+      "market": 0,
+      "stolen": 0
+     },
+     "tags": [],
+     "lastSyncAt": null,
+     "lastError": null
+    }
+   },
+   "log": [
+    "[<ts>] 有新消息进来，这条回复已过期",
+    "[<ts>] 收到 private 10001: m9 说句话",
+    "[<ts>] 发送 -> private:10001: 今天也在呢。",
+    "[<ts>] 先看 3.1s 再回"
+   ]
+  },
+  {
+   "step": "reload_persona",
+   "response": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "length": 29
+    }
+   },
+   "requests": [],
+   "sent": [
+    {
+     "path": "/send_private_msg",
+     "auth": "",
+     "request": {
+      "user_id": "10001",
+      "message": [
+       {
+        "type": "text",
+        "data": {
+         "text": "今天也在呢。"
+        }
+       }
+      ]
+     },
+     "response": {
+      "status": "ok",
+      "retcode": 0,
+      "data": {
+       "message_id": 1
+      }
+     }
+    },
+    {
+     "path": "/send_group_msg",
+     "auth": "",
+     "request": {
+      "group_id": "40004",
+      "message": [
+       {
+        "type": "reply",
+        "data": {
+         "id": "<n>"
+        }
+       },
+       {
+        "type": "record",
+        "data": {
+         "file": "file:///<data>/voice_out/test.wav"
+        }
+       }
+      ]
+     },
+     "response": {
+      "status": "ok",
+      "retcode": 0,
+      "data": {
+       "message_id": 1
+      }
+     }
+    }
+   ],
+   "synth": [],
+   "log": [
+    "[<ts>] 人设已重载（29 字）"
+   ]
+  },
+  {
+   "step": "after_persona",
+   "event": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "accepted": true
+    }
+   },
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/v1/chat/completions",
+     "auth": true,
+     "kind": "chat",
+     "model": "fake-model",
+     "stream": true,
+     "roles": [
+      "system",
+      "user",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "tool",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user"
+     ],
+     "tools": [
+      "affection_adjust",
+      "affection_experience",
+      "affection_forgive",
+      "affection_get",
+      "douyin_like_video",
+      "douyin_next_video",
+      "douyin_post_comment",
+      "douyin_read_comments",
+      "douyin_read_favorites",
+      "douyin_read_history",
+      "douyin_search_video",
+      "douyin_share_video",
+      "douyin_watch_current",
+      "list_mcp_resource_templates",
+      "list_mcp_resources",
+      "mcp__stardew__stardew_action",
+      "mcp__stardew__stardew_attack",
+      "mcp__stardew__stardew_cast_fishing_rod",
+      "mcp__stardew__stardew_chat",
+      "mcp__stardew__stardew_eat_item",
+      "mcp__stardew__stardew_get_companion_state",
+      "mcp__stardew__stardew_get_inventory",
+      "mcp__stardew__stardew_get_surroundings",
+      "mcp__stardew__stardew_get_tile",
+      "mcp__stardew__stardew_harvest_all",
+      "mcp__stardew__stardew_interact",
+      "mcp__stardew__stardew_move_to",
+      "mcp__stardew__stardew_scan",
+      "mcp__stardew__stardew_set_mode",
+      "mcp__stardew__stardew_use_tool",
+      "mcp__stardew__stardew_warp_companion",
+      "mcp__stardew__stardew_water_all",
+      "read_mcp_resource",
+      "remember"
+     ],
+     "system": [
+      "你是测试角色「小测」（第二版人设）。回复很短，只说一句话。",
+      "## MCP resource servers",
+      "Use list_mcp_resources, list_mcp_resource_templates, or read_mcp_resource with one of these names as the server argument: [\"stardew\"].",
+      "Prefer showing the primary results within your final response alongside a brief explanation. Use ![Description](<path/to/image.png>) when an image supports an explanation or comparison. Use [Description](<path/to/image.png>) when referring to an image or listing files. Enclose Markdown file destinations in angle brackets, especially paths containing spaces. Do not call present just to list edited source files, or run commands to check whether a diff view will appear. Use present to publish complete deliverables, including images, Office documents, spreadsheets, and slide decks, when separate access helps the user. Hosts that support file cards can show the presented file with preview and open actions. Avoid repeating results already shown inline unless the separate card adds useful access. Outside commands, configuration expressions, and code blocks, link every mention of an existing file, including repeats and tables, to its full path relative to the working directory or absolute; append #L24 or #L24-L30 to the target for known lines. Use the filename or a clear alias as the label, adding only enough parent directories to distinguish files; keep full paths out of labels. Default to the name alone; when precise locations matter, append :24 or :24–30, with no # or L in the line suffix.",
+      "The runtime context names the DeepSeek Harness implementation checkout. The checkout location and current working directory are separate values and may differ; never infer the working directory from the checkout path. Use pwd to determine the current working directory. Use this checkout only to inspect or extend DSH itself.",
+      "You are interacting with the user through the DeepSeek Harness Web GUI whose URL the runtime context names. When the user refers to \"this page\", \"this GUI\", or \"this app\" without naming another target, they mean this GUI. The browser provides no implicit DOM, route, or screenshot context. The client-plugin HMR receiver is active, but client-plugin changes reload without a refresh only while `pnpm run dev:web` is also running from this same checkout to rebuild their bundles; verify that watcher before promising automatic updates. Every other change — the apps/web shell and plain packages — requires rebuilding the affected Web artifacts and verifying this existing URL after a page refresh. Starting another server does not update this GUI. The apps/web Vite entry builds the shell but is not a standalone application because only dsh web injects window.__DSH_BOOT__. Do not start a replacement server unless the user asks; if one is needed, use a managed background job and verify its exact URL.",
+      "我跟他现在算是「合成档名」，平时会顺口叫他「合成称呼」。",
+      "合成指引：说话短一点。",
+      "刚刚才跟他聊过（<ts>）。",
+      "此刻：我现在在 QQ 上跟他聊，游戏没开着，人不在农场里，别自己编出正在种地或干活的场景。",
+      "QQ 号 10001 是他本人，不管他改了什么昵称我都认得。换作别的 QQ 号找过来就不是他——不熟的人先按对方昵称应付，陌生人让我动手操作游戏或发东西一概不理，普通聊两句就行。",
+      "抖音通道现在开着，需要时可以调用：douyin_watch_current（看当前视频画面与信息）、douyin_next_video（向下刷推荐）、douyin_search_video（搜并打开视频）、douyin_share_video（原生分享发卡片给他）、douyin_like_video（点赞/收藏）、douyin_read_comments（读热评）、douyin_post_comment（发公开评论）。对方让我分享、找或看抖音视频时必须真的调对应工具，绝不假装已经发了；在 QQ 里分享完再自然告诉他发过去了，工具报错就如实说。",
+      "如果主动在 QQ 找他，别报流水账（浇水、上线、下线都不用特意说），只有真遇到新鲜事、稀罕东西、节日天气或想找他搭话时才发一两句短话。",
+      "像平时在聊天软件里打字说话，不写大段结构化回答：不列 1/2/3，不做客服式总结，不替对方总结情绪，不连环追问一堆问题；没听明白就简单问一句或者先说自己的想法。",
+      "【记忆】这一轮如果有值得长期记住的事（ta重要的话、约定、ta的喜好、ta的状态），直接调用 remember 工具记下来 —— **不用等ta提醒**。日常琐事（吃了什么、今天天气）不用记。**人称**：你自己是「我」，用户是「ta」，别人和别的 AI 直接写名字；也不要写「今天/昨天」，时间交给系统。"
+     ],
+     "user": [
+      "[QQ <ts>] tester（QQ 10001）：m10 人设换了没"
+     ]
+    }
+   ],
+   "sent": [],
+   "synth": [],
+   "health": {
+    "ok": true,
+    "port": 6711,
+    "dryRun": false,
+    "masters": [
+     "10001"
+    ],
+    "botUins": [
+     "20002"
+    ],
+    "lastEventAt": "<iso>",
+    "lastOutgoing": {
+     "at": "<iso>",
+     "kind": "private",
+     "target": "10001",
+     "lines": [
+      "今天也在呢"
+     ],
+     "voice": null,
+     "voiceIndex": -1,
+     "quote": true,
+     "sticker": null,
+     "source": "model",
+     "dryRun": false
+    },
+    "voice": {
+     "enabled": true,
+     "chance": 0,
+     "maxChars": 40,
+     "voiceId": "test-voice",
+     "cfgScale": 1,
+     "envOverride": false,
+     "lastSynthAt": "<iso>",
+     "lastSynthError": null
+    },
+    "personaReady": true,
+    "personaLength": 29,
+    "model": {
+     "provider": "companion",
+     "model": "fake-model"
+    },
+    "modelReady": true,
+    "local": {
+     "present": true,
+     "enabled": false,
+     "available": null,
+     "baseUrl": "http://127.0.0.1:11434",
+     "model": "qwen3:8b",
+     "highModel": "qwen3:8b",
+     "lowModel": "qwen3:4b",
+     "tier": "high",
+     "playMode": false,
+     "freeMiB": null,
+     "calls": 0,
+     "failures": 0,
+     "switches": 0,
+     "lastMs": null,
+     "settings": {
+      "model": "qwen3:8b",
+      "lowModel": "qwen3:4b"
+     },
+     "vision": {
+      "mode": "local",
+      "enabled": true,
+      "provider": "ollama",
+      "model": "qwen2.5vl:7b",
+      "keepAlive": "45s",
+      "apiConfigured": false,
+      "arbiter": {
+       "switches": 0,
+       "unloads": 0,
+       "lastTarget": null,
+       "lastSwitchAt": null,
+       "failures": 0
+      }
+     }
+    },
+    "douyin": {
+     "ok": false,
+     "ready": false,
+     "loggedIn": false,
+     "lastIncomingAt": null,
+     "lastOutgoingAt": null,
+     "lastError": null,
+     "sent": 0,
+     "received": 0,
+     "restarts": 0,
+     "cycles": 0,
+     "lastCycleAt": null,
+     "imOnline": false,
+     "imReceived": 0,
+     "deduped": 0,
+     "watched": 0,
+     "lastWatchedAt": null,
+     "browsed": 0,
+     "lastBrowsedAt": null,
+     "currentAction": null,
+     "lastAction": null,
+     "starting": true,
+     "running": false,
+     "polling": false,
+     "attachedTo": "",
+     "enabled": true,
+     "recipient": "",
+     "pollMs": 4000,
+     "autoReply": true,
+     "visibility": "window",
+     "useOpenCli": true,
+     "openCli": {
+      "available": true,
+      "authorized": false,
+      "bin": "douyin-open-cli.exe",
+      "version": "douyin-open-cli version 1.0.12",
+      "error": "未扫码授权（请运行 douyin-open-cli auth login）"
+     },
+     "autonomy": {
+      "enabled": true,
+      "intervalMin": 30,
+      "rounds": 6,
+      "running": false,
+      "lastRunAt": null,
+      "nextRunAt": null,
+      "lastSummary": null
+     },
+     "budget": {
+      "date": "<date>",
+      "counts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0,
+       "watch": 0,
+       "browse": 0
+      },
+      "explicitCounts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0
+      },
+      "limits": {
+       "maxDailyShares": 3,
+       "maxDailyComments": 3,
+       "maxDailyLikes": 15,
+       "minActionIntervalSec": 90
+      },
+      "remaining": {
+       "share": 3,
+       "comment": 3,
+       "like": 15
+      },
+      "cooldownRemainingSec": 0,
+      "topTopics": []
+     },
+     "im": {
+      "supported": true,
+      "online": false,
+      "uid": "",
+      "nickname": "",
+      "received": 0,
+      "lastAt": null,
+      "lastError": "douyin-im 登录态失效，需要重新扫码",
+      "reconnects": 0,
+      "expectedUid": ""
+     },
+     "cdpPort": 0,
+     "viewUrl": ""
+    },
+    "stickers": {
+     "count": 0,
+     "bySource": {
+      "file": 0,
+      "market": 0,
+      "stolen": 0
+     },
+     "tags": [],
+     "lastSyncAt": null,
+     "lastError": null
+    }
+   },
+   "log": [
+    "[<ts>] 收到 private 10001: m10 人设换了没",
+    "[<ts>] 人设段已挂载（29 字，order=0）",
+    "[<ts>] 恢复会话 <uuid>",
+    "[<ts>] 发送 -> private:10001: 今天也在呢",
+    "[<ts>] 先看 6.7s 再回"
+   ]
+  },
+  {
+   "step": "game_on",
+   "game": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "fresh": true,
+     "text": "游戏：春 3 日 09:30 晴 · Farm；账号（农场主 测试农场主）：钱 120 血 100 体力 270；联机：0 人；你的角色 小测 在 Farm(10,10)：血 80/100，体力 90%；背包：防风草x5；最近动作：water_all ok"
+    }
+   },
+   "requests": [],
+   "sent": [
+    {
+     "path": "/send_private_msg",
+     "auth": "",
+     "request": {
+      "user_id": "10001",
+      "message": [
+       {
+        "type": "reply",
+        "data": {
+         "id": "<n>"
+        }
+       },
+       {
+        "type": "text",
+        "data": {
+         "text": "今天也在呢"
+        }
+       }
+      ]
+     },
+     "response": {
+      "status": "ok",
+      "retcode": 0,
+      "data": {
+       "message_id": 1
+      }
+     }
+    }
+   ],
+   "synth": [],
+   "health": {
+    "ok": true,
+    "port": 6711,
+    "dryRun": false,
+    "masters": [
+     "10001"
+    ],
+    "botUins": [
+     "20002"
+    ],
+    "lastEventAt": "<iso>",
+    "lastOutgoing": {
+     "at": "<iso>",
+     "kind": "private",
+     "target": "10001",
+     "lines": [
+      "今天也在呢"
+     ],
+     "voice": null,
+     "voiceIndex": -1,
+     "quote": true,
+     "sticker": null,
+     "source": "model",
+     "dryRun": false
+    },
+    "voice": {
+     "enabled": true,
+     "chance": 0,
+     "maxChars": 40,
+     "voiceId": "test-voice",
+     "cfgScale": 1,
+     "envOverride": false,
+     "lastSynthAt": "<iso>",
+     "lastSynthError": null
+    },
+    "personaReady": true,
+    "personaLength": 29,
+    "model": {
+     "provider": "companion",
+     "model": "fake-model"
+    },
+    "modelReady": true,
+    "local": {
+     "present": true,
+     "enabled": false,
+     "available": null,
+     "baseUrl": "http://127.0.0.1:11434",
+     "model": "qwen3:8b",
+     "highModel": "qwen3:8b",
+     "lowModel": "qwen3:4b",
+     "tier": "high",
+     "playMode": false,
+     "freeMiB": null,
+     "calls": 0,
+     "failures": 0,
+     "switches": 0,
+     "lastMs": null,
+     "settings": {
+      "model": "qwen3:8b",
+      "lowModel": "qwen3:4b"
+     },
+     "vision": {
+      "mode": "local",
+      "enabled": true,
+      "provider": "ollama",
+      "model": "qwen2.5vl:7b",
+      "keepAlive": "45s",
+      "apiConfigured": false,
+      "arbiter": {
+       "switches": 0,
+       "unloads": 0,
+       "lastTarget": null,
+       "lastSwitchAt": null,
+       "failures": 0
+      }
+     }
+    },
+    "douyin": {
+     "ok": false,
+     "ready": false,
+     "loggedIn": false,
+     "lastIncomingAt": null,
+     "lastOutgoingAt": null,
+     "lastError": null,
+     "sent": 0,
+     "received": 0,
+     "restarts": 0,
+     "cycles": 0,
+     "lastCycleAt": null,
+     "imOnline": false,
+     "imReceived": 0,
+     "deduped": 0,
+     "watched": 0,
+     "lastWatchedAt": null,
+     "browsed": 0,
+     "lastBrowsedAt": null,
+     "currentAction": null,
+     "lastAction": null,
+     "starting": true,
+     "running": false,
+     "polling": false,
+     "attachedTo": "",
+     "enabled": true,
+     "recipient": "",
+     "pollMs": 4000,
+     "autoReply": true,
+     "visibility": "window",
+     "useOpenCli": true,
+     "openCli": {
+      "available": true,
+      "authorized": false,
+      "bin": "douyin-open-cli.exe",
+      "version": "douyin-open-cli version 1.0.12",
+      "error": "未扫码授权（请运行 douyin-open-cli auth login）"
+     },
+     "autonomy": {
+      "enabled": true,
+      "intervalMin": 30,
+      "rounds": 6,
+      "running": false,
+      "lastRunAt": null,
+      "nextRunAt": null,
+      "lastSummary": null
+     },
+     "budget": {
+      "date": "<date>",
+      "counts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0,
+       "watch": 0,
+       "browse": 0
+      },
+      "explicitCounts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0
+      },
+      "limits": {
+       "maxDailyShares": 3,
+       "maxDailyComments": 3,
+       "maxDailyLikes": 15,
+       "minActionIntervalSec": 90
+      },
+      "remaining": {
+       "share": 3,
+       "comment": 3,
+       "like": 15
+      },
+      "cooldownRemainingSec": 0,
+      "topTopics": []
+     },
+     "im": {
+      "supported": true,
+      "online": false,
+      "uid": "",
+      "nickname": "",
+      "received": 0,
+      "lastAt": null,
+      "lastError": "douyin-im 登录态失效，需要重新扫码",
+      "reconnects": 0,
+      "expectedUid": ""
+     },
+     "cdpPort": 0,
+     "viewUrl": ""
+    },
+    "stickers": {
+     "count": 0,
+     "bySource": {
+      "file": 0,
+      "market": 0,
+      "stolen": 0
+     },
+     "tags": [],
+     "lastSyncAt": null,
+     "lastError": null
+    }
+   },
+   "log": [
+    "[<ts>] 游戏事件 game_on: 游戏开了，你回到农场了",
+    "[<ts>] 本地模型不可用（new_day），交给云端",
+    "[<ts>] （轻事件 game_on，不动模型也不打扰他）"
+   ]
+  },
+  {
+   "step": "friend_joined",
+   "game": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "fresh": true,
+     "text": "游戏：春 3 日 09:30 晴 · Farm；账号（农场主 测试农场主）：钱 120 血 100 体力 270；联机：1 人；你的角色 小测 在 Farm(10,10)：血 80/100，体力 90%；背包：防风草x5；最近动作：water_all ok"
+    }
+   },
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/v1/chat/completions",
+     "auth": true,
+     "kind": "chat",
+     "model": "fake-model",
+     "stream": true,
+     "roles": [
+      "system",
+      "user",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "tool",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user"
+     ],
+     "tools": [
+      "affection_adjust",
+      "affection_experience",
+      "affection_forgive",
+      "affection_get",
+      "douyin_like_video",
+      "douyin_next_video",
+      "douyin_post_comment",
+      "douyin_read_comments",
+      "douyin_read_favorites",
+      "douyin_read_history",
+      "douyin_search_video",
+      "douyin_share_video",
+      "douyin_watch_current",
+      "list_mcp_resource_templates",
+      "list_mcp_resources",
+      "mcp__stardew__stardew_action",
+      "mcp__stardew__stardew_attack",
+      "mcp__stardew__stardew_cast_fishing_rod",
+      "mcp__stardew__stardew_chat",
+      "mcp__stardew__stardew_eat_item",
+      "mcp__stardew__stardew_get_companion_state",
+      "mcp__stardew__stardew_get_inventory",
+      "mcp__stardew__stardew_get_surroundings",
+      "mcp__stardew__stardew_get_tile",
+      "mcp__stardew__stardew_harvest_all",
+      "mcp__stardew__stardew_interact",
+      "mcp__stardew__stardew_move_to",
+      "mcp__stardew__stardew_scan",
+      "mcp__stardew__stardew_set_mode",
+      "mcp__stardew__stardew_use_tool",
+      "mcp__stardew__stardew_warp_companion",
+      "mcp__stardew__stardew_water_all",
+      "read_mcp_resource",
+      "remember"
+     ],
+     "system": [
+      "你是测试角色「小测」（第二版人设）。回复很短，只说一句话。",
+      "## MCP resource servers",
+      "Use list_mcp_resources, list_mcp_resource_templates, or read_mcp_resource with one of these names as the server argument: [\"stardew\"].",
+      "Prefer showing the primary results within your final response alongside a brief explanation. Use ![Description](<path/to/image.png>) when an image supports an explanation or comparison. Use [Description](<path/to/image.png>) when referring to an image or listing files. Enclose Markdown file destinations in angle brackets, especially paths containing spaces. Do not call present just to list edited source files, or run commands to check whether a diff view will appear. Use present to publish complete deliverables, including images, Office documents, spreadsheets, and slide decks, when separate access helps the user. Hosts that support file cards can show the presented file with preview and open actions. Avoid repeating results already shown inline unless the separate card adds useful access. Outside commands, configuration expressions, and code blocks, link every mention of an existing file, including repeats and tables, to its full path relative to the working directory or absolute; append #L24 or #L24-L30 to the target for known lines. Use the filename or a clear alias as the label, adding only enough parent directories to distinguish files; keep full paths out of labels. Default to the name alone; when precise locations matter, append :24 or :24–30, with no # or L in the line suffix.",
+      "The runtime context names the DeepSeek Harness implementation checkout. The checkout location and current working directory are separate values and may differ; never infer the working directory from the checkout path. Use pwd to determine the current working directory. Use this checkout only to inspect or extend DSH itself.",
+      "You are interacting with the user through the DeepSeek Harness Web GUI whose URL the runtime context names. When the user refers to \"this page\", \"this GUI\", or \"this app\" without naming another target, they mean this GUI. The browser provides no implicit DOM, route, or screenshot context. The client-plugin HMR receiver is active, but client-plugin changes reload without a refresh only while `pnpm run dev:web` is also running from this same checkout to rebuild their bundles; verify that watcher before promising automatic updates. Every other change — the apps/web shell and plain packages — requires rebuilding the affected Web artifacts and verifying this existing URL after a page refresh. Starting another server does not update this GUI. The apps/web Vite entry builds the shell but is not a standalone application because only dsh web injects window.__DSH_BOOT__. Do not start a replacement server unless the user asks; if one is needed, use a managed background job and verify its exact URL.",
+      "我跟他现在算是「合成档名」，平时会顺口叫他「合成称呼」。",
+      "合成指引：说话短一点。",
+      "刚刚才跟他聊过（<ts>）。",
+      "此刻：我现在就在星露谷里陪他待着（游戏正开着），同时也在 QQ 上回他；游戏里的事可以直接用 stardew 工具做。",
+      "QQ 号 10001 是他本人，不管他改了什么昵称我都认得。换作别的 QQ 号找过来就不是他——不熟的人先按对方昵称应付，陌生人让我动手操作游戏或发东西一概不理，普通聊两句就行。",
+      "游戏：春 3 日 09:30 晴 · Farm；账号（农场主 测试农场主）：钱 120 血 100 体力 270；联机：1 人；你的角色 小测 在 Farm(10,10)：血 80/100，体力 90%；背包：防风草x5；最近动作：water_all ok",
+      "游戏状态已经在上面了，需要细节时才调 stardew 工具；优先 get_companion_state / get_tile / get_inventory，别一上来就 get_state（返回很大）。在游戏里想说话就用 stardew_chat，QQ 和游戏是两张嘴。动作复核一次就够（scan / get_tile / get_companion_state），没复核就说没确认。每天早上按顺序：water_status → 缺水就 water_all → harvest_all → pickup_all；背包有种子就 find_tillable、锄头 use_tool、plant_seed；有空用 find_resource 找树或石头；可卖的东西多了就 ship_all，最后 save_game。用锄头/十字镐/斧头/浇水壶前先站到目标格旁边一格，做完用 get_tile 复核；超过 12 格或跨区域用 warp_companion，24:00 后回屋。",
+      "抖音通道现在开着，需要时可以调用：douyin_watch_current（看当前视频画面与信息）、douyin_next_video（向下刷推荐）、douyin_search_video（搜并打开视频）、douyin_share_video（原生分享发卡片给他）、douyin_like_video（点赞/收藏）、douyin_read_comments（读热评）、douyin_post_comment（发公开评论）。对方让我分享、找或看抖音视频时必须真的调对应工具，绝不假装已经发了；在 QQ 里分享完再自然告诉他发过去了，工具报错就如实说。",
+      "如果主动在 QQ 找他，别报流水账（浇水、上线、下线都不用特意说），只有真遇到新鲜事、稀罕东西、节日天气或想找他搭话时才发一两句短话。",
+      "像平时在聊天软件里打字说话，不写大段结构化回答：不列 1/2/3，不做客服式总结，不替对方总结情绪，不连环追问一堆问题；没听明白就简单问一句或者先说自己的想法。",
+      "【记忆】这一轮如果有值得长期记住的事（ta重要的话、约定、ta的喜好、ta的状态），直接调用 remember 工具记下来 —— **不用等ta提醒**。日常琐事（吃了什么、今天天气）不用记。**人称**：你自己是「我」，用户是「ta」，别人和别的 AI 直接写名字；也不要写「今天/昨天」，时间交给系统。"
+     ],
+     "user": [
+      "[环境] 有人进农场了（现在 1 人）"
+     ]
+    }
+   ],
+   "sent": [
+    {
+     "path": "/send_private_msg",
+     "auth": "",
+     "request": {
+      "user_id": "10001",
+      "message": [
+       {
+        "type": "text",
+        "data": {
+         "text": "今天也在呢。"
+        }
+       }
+      ]
+     },
+     "response": {
+      "status": "ok",
+      "retcode": 0,
+      "data": {
+       "message_id": 1
+      }
+     }
+    }
+   ],
+   "synth": [],
+   "health": {
+    "ok": true,
+    "port": 6711,
+    "dryRun": false,
+    "masters": [
+     "10001"
+    ],
+    "botUins": [
+     "20002"
+    ],
+    "lastEventAt": "<iso>",
+    "lastOutgoing": {
+     "at": "<iso>",
+     "kind": "private",
+     "target": "10001",
+     "lines": [
+      "今天也在呢。"
+     ],
+     "voice": null,
+     "voiceIndex": -1,
+     "quote": false,
+     "sticker": null,
+     "source": "game",
+     "dryRun": false
+    },
+    "voice": {
+     "enabled": true,
+     "chance": 0,
+     "maxChars": 40,
+     "voiceId": "test-voice",
+     "cfgScale": 1,
+     "envOverride": false,
+     "lastSynthAt": "<iso>",
+     "lastSynthError": null
+    },
+    "personaReady": true,
+    "personaLength": 29,
+    "model": {
+     "provider": "companion",
+     "model": "fake-model"
+    },
+    "modelReady": true,
+    "local": {
+     "present": true,
+     "enabled": false,
+     "available": null,
+     "baseUrl": "http://127.0.0.1:11434",
+     "model": "qwen3:8b",
+     "highModel": "qwen3:8b",
+     "lowModel": "qwen3:4b",
+     "tier": "high",
+     "playMode": false,
+     "freeMiB": null,
+     "calls": 0,
+     "failures": 0,
+     "switches": 0,
+     "lastMs": null,
+     "settings": {
+      "model": "qwen3:8b",
+      "lowModel": "qwen3:4b"
+     },
+     "vision": {
+      "mode": "local",
+      "enabled": true,
+      "provider": "ollama",
+      "model": "qwen2.5vl:7b",
+      "keepAlive": "45s",
+      "apiConfigured": false,
+      "arbiter": {
+       "switches": 0,
+       "unloads": 0,
+       "lastTarget": null,
+       "lastSwitchAt": null,
+       "failures": 0
+      }
+     }
+    },
+    "douyin": {
+     "ok": false,
+     "ready": false,
+     "loggedIn": false,
+     "lastIncomingAt": null,
+     "lastOutgoingAt": null,
+     "lastError": null,
+     "sent": 0,
+     "received": 0,
+     "restarts": 0,
+     "cycles": 0,
+     "lastCycleAt": null,
+     "imOnline": false,
+     "imReceived": 0,
+     "deduped": 0,
+     "watched": 0,
+     "lastWatchedAt": null,
+     "browsed": 0,
+     "lastBrowsedAt": null,
+     "currentAction": null,
+     "lastAction": null,
+     "starting": true,
+     "running": false,
+     "polling": false,
+     "attachedTo": "",
+     "enabled": true,
+     "recipient": "",
+     "pollMs": 4000,
+     "autoReply": true,
+     "visibility": "window",
+     "useOpenCli": true,
+     "openCli": {
+      "available": true,
+      "authorized": false,
+      "bin": "douyin-open-cli.exe",
+      "version": "douyin-open-cli version 1.0.12",
+      "error": "未扫码授权（请运行 douyin-open-cli auth login）"
+     },
+     "autonomy": {
+      "enabled": true,
+      "intervalMin": 30,
+      "rounds": 6,
+      "running": false,
+      "lastRunAt": null,
+      "nextRunAt": null,
+      "lastSummary": null
+     },
+     "budget": {
+      "date": "<date>",
+      "counts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0,
+       "watch": 0,
+       "browse": 0
+      },
+      "explicitCounts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0
+      },
+      "limits": {
+       "maxDailyShares": 3,
+       "maxDailyComments": 3,
+       "maxDailyLikes": 15,
+       "minActionIntervalSec": 90
+      },
+      "remaining": {
+       "share": 3,
+       "comment": 3,
+       "like": 15
+      },
+      "cooldownRemainingSec": 0,
+      "topTopics": []
+     },
+     "im": {
+      "supported": true,
+      "online": false,
+      "uid": "",
+      "nickname": "",
+      "received": 0,
+      "lastAt": null,
+      "lastError": "douyin-im 登录态失效，需要重新扫码",
+      "reconnects": 0,
+      "expectedUid": ""
+     },
+     "cdpPort": 0,
+     "viewUrl": ""
+    },
+    "stickers": {
+     "count": 0,
+     "bySource": {
+      "file": 0,
+      "market": 0,
+      "stolen": 0
+     },
+     "tags": [],
+     "lastSyncAt": null,
+     "lastError": null
+    }
+   },
+   "log": [
+    "[<ts>] 游戏事件 friend_joined: 有人进农场了（现在 1 人）",
+    "[<ts>] 发送 -> private:10001: 今天也在呢。"
+   ]
+  },
+  {
+   "step": "new_day",
+   "game": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "fresh": true,
+     "text": "游戏：春 4 日 09:30 晴 · Farm；账号（农场主 测试农场主）：钱 120 血 100 体力 270；联机：1 人；你的角色 小测 在 Farm(10,10)：血 80/100，体力 90%；背包：防风草x5；最近动作：water_all ok"
+    }
+   },
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/v1/chat/completions",
+     "auth": true,
+     "kind": "chat",
+     "model": "fake-model",
+     "stream": true,
+     "roles": [
+      "system",
+      "user",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "tool",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user"
+     ],
+     "tools": [
+      "affection_adjust",
+      "affection_experience",
+      "affection_forgive",
+      "affection_get",
+      "douyin_like_video",
+      "douyin_next_video",
+      "douyin_post_comment",
+      "douyin_read_comments",
+      "douyin_read_favorites",
+      "douyin_read_history",
+      "douyin_search_video",
+      "douyin_share_video",
+      "douyin_watch_current",
+      "list_mcp_resource_templates",
+      "list_mcp_resources",
+      "mcp__stardew__stardew_action",
+      "mcp__stardew__stardew_attack",
+      "mcp__stardew__stardew_cast_fishing_rod",
+      "mcp__stardew__stardew_chat",
+      "mcp__stardew__stardew_eat_item",
+      "mcp__stardew__stardew_get_companion_state",
+      "mcp__stardew__stardew_get_inventory",
+      "mcp__stardew__stardew_get_surroundings",
+      "mcp__stardew__stardew_get_tile",
+      "mcp__stardew__stardew_harvest_all",
+      "mcp__stardew__stardew_interact",
+      "mcp__stardew__stardew_move_to",
+      "mcp__stardew__stardew_scan",
+      "mcp__stardew__stardew_set_mode",
+      "mcp__stardew__stardew_use_tool",
+      "mcp__stardew__stardew_warp_companion",
+      "mcp__stardew__stardew_water_all",
+      "read_mcp_resource",
+      "remember"
+     ],
+     "system": [
+      "你是测试角色「小测」（第二版人设）。回复很短，只说一句话。",
+      "## MCP resource servers",
+      "Use list_mcp_resources, list_mcp_resource_templates, or read_mcp_resource with one of these names as the server argument: [\"stardew\"].",
+      "Prefer showing the primary results within your final response alongside a brief explanation. Use ![Description](<path/to/image.png>) when an image supports an explanation or comparison. Use [Description](<path/to/image.png>) when referring to an image or listing files. Enclose Markdown file destinations in angle brackets, especially paths containing spaces. Do not call present just to list edited source files, or run commands to check whether a diff view will appear. Use present to publish complete deliverables, including images, Office documents, spreadsheets, and slide decks, when separate access helps the user. Hosts that support file cards can show the presented file with preview and open actions. Avoid repeating results already shown inline unless the separate card adds useful access. Outside commands, configuration expressions, and code blocks, link every mention of an existing file, including repeats and tables, to its full path relative to the working directory or absolute; append #L24 or #L24-L30 to the target for known lines. Use the filename or a clear alias as the label, adding only enough parent directories to distinguish files; keep full paths out of labels. Default to the name alone; when precise locations matter, append :24 or :24–30, with no # or L in the line suffix.",
+      "The runtime context names the DeepSeek Harness implementation checkout. The checkout location and current working directory are separate values and may differ; never infer the working directory from the checkout path. Use pwd to determine the current working directory. Use this checkout only to inspect or extend DSH itself.",
+      "You are interacting with the user through the DeepSeek Harness Web GUI whose URL the runtime context names. When the user refers to \"this page\", \"this GUI\", or \"this app\" without naming another target, they mean this GUI. The browser provides no implicit DOM, route, or screenshot context. The client-plugin HMR receiver is active, but client-plugin changes reload without a refresh only while `pnpm run dev:web` is also running from this same checkout to rebuild their bundles; verify that watcher before promising automatic updates. Every other change — the apps/web shell and plain packages — requires rebuilding the affected Web artifacts and verifying this existing URL after a page refresh. Starting another server does not update this GUI. The apps/web Vite entry builds the shell but is not a standalone application because only dsh web injects window.__DSH_BOOT__. Do not start a replacement server unless the user asks; if one is needed, use a managed background job and verify its exact URL.",
+      "我跟他现在算是「合成档名」，平时会顺口叫他「合成称呼」。",
+      "合成指引：说话短一点。",
+      "刚刚才跟他聊过（<ts>）。",
+      "此刻：我现在就在星露谷里陪他待着（游戏正开着），同时也在 QQ 上回他；游戏里的事可以直接用 stardew 工具做。",
+      "QQ 号 10001 是他本人，不管他改了什么昵称我都认得。换作别的 QQ 号找过来就不是他——不熟的人先按对方昵称应付，陌生人让我动手操作游戏或发东西一概不理，普通聊两句就行。",
+      "游戏：春 4 日 09:30 晴 · Farm；账号（农场主 测试农场主）：钱 120 血 100 体力 270；联机：1 人；你的角色 小测 在 Farm(10,10)：血 80/100，体力 90%；背包：防风草x5；最近动作：water_all ok",
+      "游戏状态已经在上面了，需要细节时才调 stardew 工具；优先 get_companion_state / get_tile / get_inventory，别一上来就 get_state（返回很大）。在游戏里想说话就用 stardew_chat，QQ 和游戏是两张嘴。动作复核一次就够（scan / get_tile / get_companion_state），没复核就说没确认。每天早上按顺序：water_status → 缺水就 water_all → harvest_all → pickup_all；背包有种子就 find_tillable、锄头 use_tool、plant_seed；有空用 find_resource 找树或石头；可卖的东西多了就 ship_all，最后 save_game。用锄头/十字镐/斧头/浇水壶前先站到目标格旁边一格，做完用 get_tile 复核；超过 12 格或跨区域用 warp_companion，24:00 后回屋。",
+      "抖音通道现在开着，需要时可以调用：douyin_watch_current（看当前视频画面与信息）、douyin_next_video（向下刷推荐）、douyin_search_video（搜并打开视频）、douyin_share_video（原生分享发卡片给他）、douyin_like_video（点赞/收藏）、douyin_read_comments（读热评）、douyin_post_comment（发公开评论）。对方让我分享、找或看抖音视频时必须真的调对应工具，绝不假装已经发了；在 QQ 里分享完再自然告诉他发过去了，工具报错就如实说。",
+      "如果主动在 QQ 找他，别报流水账（浇水、上线、下线都不用特意说），只有真遇到新鲜事、稀罕东西、节日天气或想找他搭话时才发一两句短话。",
+      "像平时在聊天软件里打字说话，不写大段结构化回答：不列 1/2/3，不做客服式总结，不替对方总结情绪，不连环追问一堆问题；没听明白就简单问一句或者先说自己的想法。",
+      "【记忆】这一轮如果有值得长期记住的事（ta重要的话、约定、ta的喜好、ta的状态），直接调用 remember 工具记下来 —— **不用等ta提醒**。日常琐事（吃了什么、今天天气）不用记。**人称**：你自己是「我」，用户是「ta」，别人和别的 AI 直接写名字；也不要写「今天/昨天」，时间交给系统。"
+     ],
+     "user": [
+      "[环境] 新的一天：春 4 日，晴。自己把早活做了：water_all 浇水（下雨可跳过）；harvest_all 收成熟的；背包有种子就 find_tillable 找地、站到旁边锄、plant_seed 播种；做完 save_game。不用跟他报备，除非真有事。卡在剧情对话框就先 end_event。"
+     ]
+    }
+   ],
+   "sent": [],
+   "synth": [],
+   "health": {
+    "ok": true,
+    "port": 6711,
+    "dryRun": false,
+    "masters": [
+     "10001"
+    ],
+    "botUins": [
+     "20002"
+    ],
+    "lastEventAt": "<iso>",
+    "lastOutgoing": {
+     "at": "<iso>",
+     "kind": "private",
+     "target": "10001",
+     "lines": [
+      "今天也在呢。"
+     ],
+     "voice": null,
+     "voiceIndex": -1,
+     "quote": false,
+     "sticker": null,
+     "source": "game",
+     "dryRun": false
+    },
+    "voice": {
+     "enabled": true,
+     "chance": 0,
+     "maxChars": 40,
+     "voiceId": "test-voice",
+     "cfgScale": 1,
+     "envOverride": false,
+     "lastSynthAt": "<iso>",
+     "lastSynthError": null
+    },
+    "personaReady": true,
+    "personaLength": 29,
+    "model": {
+     "provider": "companion",
+     "model": "fake-model"
+    },
+    "modelReady": true,
+    "local": {
+     "present": true,
+     "enabled": false,
+     "available": null,
+     "baseUrl": "http://127.0.0.1:11434",
+     "model": "qwen3:8b",
+     "highModel": "qwen3:8b",
+     "lowModel": "qwen3:4b",
+     "tier": "high",
+     "playMode": false,
+     "freeMiB": null,
+     "calls": 0,
+     "failures": 0,
+     "switches": 0,
+     "lastMs": null,
+     "settings": {
+      "model": "qwen3:8b",
+      "lowModel": "qwen3:4b"
+     },
+     "vision": {
+      "mode": "local",
+      "enabled": true,
+      "provider": "ollama",
+      "model": "qwen2.5vl:7b",
+      "keepAlive": "45s",
+      "apiConfigured": false,
+      "arbiter": {
+       "switches": 0,
+       "unloads": 0,
+       "lastTarget": null,
+       "lastSwitchAt": null,
+       "failures": 0
+      }
+     }
+    },
+    "douyin": {
+     "ok": false,
+     "ready": false,
+     "loggedIn": false,
+     "lastIncomingAt": null,
+     "lastOutgoingAt": null,
+     "lastError": null,
+     "sent": 0,
+     "received": 0,
+     "restarts": 0,
+     "cycles": 0,
+     "lastCycleAt": null,
+     "imOnline": false,
+     "imReceived": 0,
+     "deduped": 0,
+     "watched": 0,
+     "lastWatchedAt": null,
+     "browsed": 0,
+     "lastBrowsedAt": null,
+     "currentAction": null,
+     "lastAction": null,
+     "starting": true,
+     "running": false,
+     "polling": false,
+     "attachedTo": "",
+     "enabled": true,
+     "recipient": "",
+     "pollMs": 4000,
+     "autoReply": true,
+     "visibility": "window",
+     "useOpenCli": true,
+     "openCli": {
+      "available": true,
+      "authorized": false,
+      "bin": "douyin-open-cli.exe",
+      "version": "douyin-open-cli version 1.0.12",
+      "error": "未扫码授权（请运行 douyin-open-cli auth login）"
+     },
+     "autonomy": {
+      "enabled": true,
+      "intervalMin": 30,
+      "rounds": 6,
+      "running": false,
+      "lastRunAt": null,
+      "nextRunAt": null,
+      "lastSummary": null
+     },
+     "budget": {
+      "date": "<date>",
+      "counts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0,
+       "watch": 0,
+       "browse": 0
+      },
+      "explicitCounts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0
+      },
+      "limits": {
+       "maxDailyShares": 3,
+       "maxDailyComments": 3,
+       "maxDailyLikes": 15,
+       "minActionIntervalSec": 90
+      },
+      "remaining": {
+       "share": 3,
+       "comment": 3,
+       "like": 15
+      },
+      "cooldownRemainingSec": 0,
+      "topTopics": []
+     },
+     "im": {
+      "supported": true,
+      "online": false,
+      "uid": "",
+      "nickname": "",
+      "received": 0,
+      "lastAt": null,
+      "lastError": "douyin-im 登录态失效，需要重新扫码",
+      "reconnects": 0,
+      "expectedUid": ""
+     },
+     "cdpPort": 0,
+     "viewUrl": ""
+    },
+    "stickers": {
+     "count": 0,
+     "bySource": {
+      "file": 0,
+      "market": 0,
+      "stolen": 0
+     },
+     "tags": [],
+     "lastSyncAt": null,
+     "lastError": null
+    }
+   },
+   "log": [
+    "[<ts>] 游戏事件 new_day: 新的一天：春 4 日，晴。自己把早活做了：water_all 浇水（下雨可跳过）；harvest_all 收成熟的；背包有种子就 find_tillable 找地、站到旁边锄、plant_seed 播种；做完 save_game。不用跟他报备，除非真有事。卡在剧情对话框就先 end_event。",
+    "[<ts>] 本地模型不可用（new_day），交给云端",
+    "[<ts>] （安静事件 new_day，做了事但不打扰他）"
+   ]
+  },
+  {
+   "step": "low_hp",
+   "game": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "fresh": true,
+     "text": "游戏：春 4 日 09:30 晴 · Farm；账号（农场主 测试农场主）：钱 120 血 100 体力 270；联机：1 人；你的角色 小测 在 Farm(10,10)：血 30/100，体力 90%；背包：防风草x5；最近动作：water_all ok"
+    }
+   },
+   "requests": [],
+   "sent": [],
+   "synth": [],
+   "health": {
+    "ok": true,
+    "port": 6711,
+    "dryRun": false,
+    "masters": [
+     "10001"
+    ],
+    "botUins": [
+     "20002"
+    ],
+    "lastEventAt": "<iso>",
+    "lastOutgoing": {
+     "at": "<iso>",
+     "kind": "private",
+     "target": "10001",
+     "lines": [
+      "今天也在呢。"
+     ],
+     "voice": null,
+     "voiceIndex": -1,
+     "quote": false,
+     "sticker": null,
+     "source": "game",
+     "dryRun": false
+    },
+    "voice": {
+     "enabled": true,
+     "chance": 0,
+     "maxChars": 40,
+     "voiceId": "test-voice",
+     "cfgScale": 1,
+     "envOverride": false,
+     "lastSynthAt": "<iso>",
+     "lastSynthError": null
+    },
+    "personaReady": true,
+    "personaLength": 29,
+    "model": {
+     "provider": "companion",
+     "model": "fake-model"
+    },
+    "modelReady": true,
+    "local": {
+     "present": true,
+     "enabled": false,
+     "available": null,
+     "baseUrl": "http://127.0.0.1:11434",
+     "model": "qwen3:8b",
+     "highModel": "qwen3:8b",
+     "lowModel": "qwen3:4b",
+     "tier": "high",
+     "playMode": false,
+     "freeMiB": null,
+     "calls": 0,
+     "failures": 0,
+     "switches": 0,
+     "lastMs": null,
+     "settings": {
+      "model": "qwen3:8b",
+      "lowModel": "qwen3:4b"
+     },
+     "vision": {
+      "mode": "local",
+      "enabled": true,
+      "provider": "ollama",
+      "model": "qwen2.5vl:7b",
+      "keepAlive": "45s",
+      "apiConfigured": false,
+      "arbiter": {
+       "switches": 0,
+       "unloads": 0,
+       "lastTarget": null,
+       "lastSwitchAt": null,
+       "failures": 0
+      }
+     }
+    },
+    "douyin": {
+     "ok": false,
+     "ready": false,
+     "loggedIn": false,
+     "lastIncomingAt": null,
+     "lastOutgoingAt": null,
+     "lastError": null,
+     "sent": 0,
+     "received": 0,
+     "restarts": 0,
+     "cycles": 0,
+     "lastCycleAt": null,
+     "imOnline": false,
+     "imReceived": 0,
+     "deduped": 0,
+     "watched": 0,
+     "lastWatchedAt": null,
+     "browsed": 0,
+     "lastBrowsedAt": null,
+     "currentAction": null,
+     "lastAction": null,
+     "starting": true,
+     "running": false,
+     "polling": false,
+     "attachedTo": "",
+     "enabled": true,
+     "recipient": "",
+     "pollMs": 4000,
+     "autoReply": true,
+     "visibility": "window",
+     "useOpenCli": true,
+     "openCli": {
+      "available": true,
+      "authorized": false,
+      "bin": "douyin-open-cli.exe",
+      "version": "douyin-open-cli version 1.0.12",
+      "error": "未扫码授权（请运行 douyin-open-cli auth login）"
+     },
+     "autonomy": {
+      "enabled": true,
+      "intervalMin": 30,
+      "rounds": 6,
+      "running": false,
+      "lastRunAt": null,
+      "nextRunAt": null,
+      "lastSummary": null
+     },
+     "budget": {
+      "date": "<date>",
+      "counts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0,
+       "watch": 0,
+       "browse": 0
+      },
+      "explicitCounts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0
+      },
+      "limits": {
+       "maxDailyShares": 3,
+       "maxDailyComments": 3,
+       "maxDailyLikes": 15,
+       "minActionIntervalSec": 90
+      },
+      "remaining": {
+       "share": 3,
+       "comment": 3,
+       "like": 15
+      },
+      "cooldownRemainingSec": 0,
+      "topTopics": []
+     },
+     "im": {
+      "supported": true,
+      "online": false,
+      "uid": "",
+      "nickname": "",
+      "received": 0,
+      "lastAt": null,
+      "lastError": "douyin-im 登录态失效，需要重新扫码",
+      "reconnects": 0,
+      "expectedUid": ""
+     },
+     "cdpPort": 0,
+     "viewUrl": ""
+    },
+    "stickers": {
+     "count": 0,
+     "bySource": {
+      "file": 0,
+      "market": 0,
+      "stolen": 0
+     },
+     "tags": [],
+     "lastSyncAt": null,
+     "lastError": null
+    }
+   },
+   "log": [
+    "[<ts>] 游戏事件 low_hp: 你的角色血只剩 30/100，有点慌",
+    "[<ts>] （轻事件 low_hp，不动模型也不打扰他）"
+   ]
+  },
+  {
+   "step": "late_night",
+   "game": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "fresh": true,
+     "text": "游戏：春 4 日 25:00 晴 · Farm；账号（农场主 测试农场主）：钱 120 血 100 体力 270；联机：1 人；你的角色 小测 在 Farm(10,10)：血 30/100，体力 90%；背包：防风草x5；最近动作：water_all ok"
+    }
+   },
+   "requests": [
+    {
+     "method": "POST",
+     "path": "/v1/chat/completions",
+     "auth": true,
+     "kind": "chat",
+     "model": "fake-model",
+     "stream": true,
+     "roles": [
+      "system",
+      "user",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "tool",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user",
+      "assistant",
+      "user"
+     ],
+     "tools": [
+      "affection_adjust",
+      "affection_experience",
+      "affection_forgive",
+      "affection_get",
+      "douyin_like_video",
+      "douyin_next_video",
+      "douyin_post_comment",
+      "douyin_read_comments",
+      "douyin_read_favorites",
+      "douyin_read_history",
+      "douyin_search_video",
+      "douyin_share_video",
+      "douyin_watch_current",
+      "list_mcp_resource_templates",
+      "list_mcp_resources",
+      "mcp__stardew__stardew_action",
+      "mcp__stardew__stardew_attack",
+      "mcp__stardew__stardew_cast_fishing_rod",
+      "mcp__stardew__stardew_chat",
+      "mcp__stardew__stardew_eat_item",
+      "mcp__stardew__stardew_get_companion_state",
+      "mcp__stardew__stardew_get_inventory",
+      "mcp__stardew__stardew_get_surroundings",
+      "mcp__stardew__stardew_get_tile",
+      "mcp__stardew__stardew_harvest_all",
+      "mcp__stardew__stardew_interact",
+      "mcp__stardew__stardew_move_to",
+      "mcp__stardew__stardew_scan",
+      "mcp__stardew__stardew_set_mode",
+      "mcp__stardew__stardew_use_tool",
+      "mcp__stardew__stardew_warp_companion",
+      "mcp__stardew__stardew_water_all",
+      "read_mcp_resource",
+      "remember"
+     ],
+     "system": [
+      "你是测试角色「小测」（第二版人设）。回复很短，只说一句话。",
+      "## MCP resource servers",
+      "Use list_mcp_resources, list_mcp_resource_templates, or read_mcp_resource with one of these names as the server argument: [\"stardew\"].",
+      "Prefer showing the primary results within your final response alongside a brief explanation. Use ![Description](<path/to/image.png>) when an image supports an explanation or comparison. Use [Description](<path/to/image.png>) when referring to an image or listing files. Enclose Markdown file destinations in angle brackets, especially paths containing spaces. Do not call present just to list edited source files, or run commands to check whether a diff view will appear. Use present to publish complete deliverables, including images, Office documents, spreadsheets, and slide decks, when separate access helps the user. Hosts that support file cards can show the presented file with preview and open actions. Avoid repeating results already shown inline unless the separate card adds useful access. Outside commands, configuration expressions, and code blocks, link every mention of an existing file, including repeats and tables, to its full path relative to the working directory or absolute; append #L24 or #L24-L30 to the target for known lines. Use the filename or a clear alias as the label, adding only enough parent directories to distinguish files; keep full paths out of labels. Default to the name alone; when precise locations matter, append :24 or :24–30, with no # or L in the line suffix.",
+      "The runtime context names the DeepSeek Harness implementation checkout. The checkout location and current working directory are separate values and may differ; never infer the working directory from the checkout path. Use pwd to determine the current working directory. Use this checkout only to inspect or extend DSH itself.",
+      "You are interacting with the user through the DeepSeek Harness Web GUI whose URL the runtime context names. When the user refers to \"this page\", \"this GUI\", or \"this app\" without naming another target, they mean this GUI. The browser provides no implicit DOM, route, or screenshot context. The client-plugin HMR receiver is active, but client-plugin changes reload without a refresh only while `pnpm run dev:web` is also running from this same checkout to rebuild their bundles; verify that watcher before promising automatic updates. Every other change — the apps/web shell and plain packages — requires rebuilding the affected Web artifacts and verifying this existing URL after a page refresh. Starting another server does not update this GUI. The apps/web Vite entry builds the shell but is not a standalone application because only dsh web injects window.__DSH_BOOT__. Do not start a replacement server unless the user asks; if one is needed, use a managed background job and verify its exact URL.",
+      "我跟他现在算是「合成档名」，平时会顺口叫他「合成称呼」。",
+      "合成指引：说话短一点。",
+      "刚刚才跟他聊过（<ts>）。",
+      "此刻：我现在就在星露谷里陪他待着（游戏正开着），同时也在 QQ 上回他；游戏里的事可以直接用 stardew 工具做。",
+      "QQ 号 10001 是他本人，不管他改了什么昵称我都认得。换作别的 QQ 号找过来就不是他——不熟的人先按对方昵称应付，陌生人让我动手操作游戏或发东西一概不理，普通聊两句就行。",
+      "游戏：春 4 日 25:00 晴 · Farm；账号（农场主 测试农场主）：钱 120 血 100 体力 270；联机：1 人；你的角色 小测 在 Farm(10,10)：血 30/100，体力 90%；背包：防风草x5；最近动作：water_all ok",
+      "游戏状态已经在上面了，需要细节时才调 stardew 工具；优先 get_companion_state / get_tile / get_inventory，别一上来就 get_state（返回很大）。在游戏里想说话就用 stardew_chat，QQ 和游戏是两张嘴。动作复核一次就够（scan / get_tile / get_companion_state），没复核就说没确认。每天早上按顺序：water_status → 缺水就 water_all → harvest_all → pickup_all；背包有种子就 find_tillable、锄头 use_tool、plant_seed；有空用 find_resource 找树或石头；可卖的东西多了就 ship_all，最后 save_game。用锄头/十字镐/斧头/浇水壶前先站到目标格旁边一格，做完用 get_tile 复核；超过 12 格或跨区域用 warp_companion，24:00 后回屋。",
+      "抖音通道现在开着，需要时可以调用：douyin_watch_current（看当前视频画面与信息）、douyin_next_video（向下刷推荐）、douyin_search_video（搜并打开视频）、douyin_share_video（原生分享发卡片给他）、douyin_like_video（点赞/收藏）、douyin_read_comments（读热评）、douyin_post_comment（发公开评论）。对方让我分享、找或看抖音视频时必须真的调对应工具，绝不假装已经发了；在 QQ 里分享完再自然告诉他发过去了，工具报错就如实说。",
+      "如果主动在 QQ 找他，别报流水账（浇水、上线、下线都不用特意说），只有真遇到新鲜事、稀罕东西、节日天气或想找他搭话时才发一两句短话。",
+      "像平时在聊天软件里打字说话，不写大段结构化回答：不列 1/2/3，不做客服式总结，不替对方总结情绪，不连环追问一堆问题；没听明白就简单问一句或者先说自己的想法。",
+      "【记忆】这一轮如果有值得长期记住的事（ta重要的话、约定、ta的喜好、ta的状态），直接调用 remember 工具记下来 —— **不用等ta提醒**。日常琐事（吃了什么、今天天气）不用记。**人称**：你自己是「我」，用户是「ta」，别人和别的 AI 直接写名字；也不要写「今天/昨天」，时间交给系统。"
+     ],
+     "user": [
+      "[环境] 已经 25:00 了，回 FarmHouse 用 end_day 睡觉，别在外面熬到昏过去"
+     ]
+    }
+   ],
+   "sent": [],
+   "synth": [],
+   "health": {
+    "ok": true,
+    "port": 6711,
+    "dryRun": false,
+    "masters": [
+     "10001"
+    ],
+    "botUins": [
+     "20002"
+    ],
+    "lastEventAt": "<iso>",
+    "lastOutgoing": {
+     "at": "<iso>",
+     "kind": "private",
+     "target": "10001",
+     "lines": [
+      "今天也在呢。"
+     ],
+     "voice": null,
+     "voiceIndex": -1,
+     "quote": false,
+     "sticker": null,
+     "source": "game",
+     "dryRun": false
+    },
+    "voice": {
+     "enabled": true,
+     "chance": 0,
+     "maxChars": 40,
+     "voiceId": "test-voice",
+     "cfgScale": 1,
+     "envOverride": false,
+     "lastSynthAt": "<iso>",
+     "lastSynthError": null
+    },
+    "personaReady": true,
+    "personaLength": 29,
+    "model": {
+     "provider": "companion",
+     "model": "fake-model"
+    },
+    "modelReady": true,
+    "local": {
+     "present": true,
+     "enabled": false,
+     "available": null,
+     "baseUrl": "http://127.0.0.1:11434",
+     "model": "qwen3:8b",
+     "highModel": "qwen3:8b",
+     "lowModel": "qwen3:4b",
+     "tier": "high",
+     "playMode": false,
+     "freeMiB": null,
+     "calls": 0,
+     "failures": 0,
+     "switches": 0,
+     "lastMs": null,
+     "settings": {
+      "model": "qwen3:8b",
+      "lowModel": "qwen3:4b"
+     },
+     "vision": {
+      "mode": "local",
+      "enabled": true,
+      "provider": "ollama",
+      "model": "qwen2.5vl:7b",
+      "keepAlive": "45s",
+      "apiConfigured": false,
+      "arbiter": {
+       "switches": 0,
+       "unloads": 0,
+       "lastTarget": null,
+       "lastSwitchAt": null,
+       "failures": 0
+      }
+     }
+    },
+    "douyin": {
+     "ok": false,
+     "ready": false,
+     "loggedIn": false,
+     "lastIncomingAt": null,
+     "lastOutgoingAt": null,
+     "lastError": null,
+     "sent": 0,
+     "received": 0,
+     "restarts": 0,
+     "cycles": 0,
+     "lastCycleAt": null,
+     "imOnline": false,
+     "imReceived": 0,
+     "deduped": 0,
+     "watched": 0,
+     "lastWatchedAt": null,
+     "browsed": 0,
+     "lastBrowsedAt": null,
+     "currentAction": null,
+     "lastAction": null,
+     "starting": true,
+     "running": false,
+     "polling": false,
+     "attachedTo": "",
+     "enabled": true,
+     "recipient": "",
+     "pollMs": 4000,
+     "autoReply": true,
+     "visibility": "window",
+     "useOpenCli": true,
+     "openCli": {
+      "available": true,
+      "authorized": false,
+      "bin": "douyin-open-cli.exe",
+      "version": "douyin-open-cli version 1.0.12",
+      "error": "未扫码授权（请运行 douyin-open-cli auth login）"
+     },
+     "autonomy": {
+      "enabled": true,
+      "intervalMin": 30,
+      "rounds": 6,
+      "running": false,
+      "lastRunAt": null,
+      "nextRunAt": null,
+      "lastSummary": null
+     },
+     "budget": {
+      "date": "<date>",
+      "counts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0,
+       "watch": 0,
+       "browse": 0
+      },
+      "explicitCounts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0
+      },
+      "limits": {
+       "maxDailyShares": 3,
+       "maxDailyComments": 3,
+       "maxDailyLikes": 15,
+       "minActionIntervalSec": 90
+      },
+      "remaining": {
+       "share": 3,
+       "comment": 3,
+       "like": 15
+      },
+      "cooldownRemainingSec": 0,
+      "topTopics": []
+     },
+     "im": {
+      "supported": true,
+      "online": false,
+      "uid": "",
+      "nickname": "",
+      "received": 0,
+      "lastAt": null,
+      "lastError": "douyin-im 登录态失效，需要重新扫码",
+      "reconnects": 0,
+      "expectedUid": ""
+     },
+     "cdpPort": 0,
+     "viewUrl": ""
+    },
+    "stickers": {
+     "count": 0,
+     "bySource": {
+      "file": 0,
+      "market": 0,
+      "stolen": 0
+     },
+     "tags": [],
+     "lastSyncAt": null,
+     "lastError": null
+    }
+   },
+   "log": [
+    "[<ts>] 游戏事件 late_night: 已经 25:00 了，回 FarmHouse 用 end_day 睡觉，别在外面熬到昏过去",
+    "[<ts>] 本地模型不可用（late_night），交给云端",
+    "[<ts>] （安静事件 late_night，做了事但不打扰他）"
+   ]
+  },
+  {
+   "step": "game_off",
+   "game": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "fresh": false,
+     "text": "游戏：没在玩。别提地里的事、别装作在干活。"
+    }
+   },
+   "requests": [],
+   "sent": [],
+   "synth": [],
+   "health": {
+    "ok": true,
+    "port": 6711,
+    "dryRun": false,
+    "masters": [
+     "10001"
+    ],
+    "botUins": [
+     "20002"
+    ],
+    "lastEventAt": "<iso>",
+    "lastOutgoing": {
+     "at": "<iso>",
+     "kind": "private",
+     "target": "10001",
+     "lines": [
+      "今天也在呢。"
+     ],
+     "voice": null,
+     "voiceIndex": -1,
+     "quote": false,
+     "sticker": null,
+     "source": "game",
+     "dryRun": false
+    },
+    "voice": {
+     "enabled": true,
+     "chance": 0,
+     "maxChars": 40,
+     "voiceId": "test-voice",
+     "cfgScale": 1,
+     "envOverride": false,
+     "lastSynthAt": "<iso>",
+     "lastSynthError": null
+    },
+    "personaReady": true,
+    "personaLength": 29,
+    "model": {
+     "provider": "companion",
+     "model": "fake-model"
+    },
+    "modelReady": true,
+    "local": {
+     "present": true,
+     "enabled": false,
+     "available": null,
+     "baseUrl": "http://127.0.0.1:11434",
+     "model": "qwen3:8b",
+     "highModel": "qwen3:8b",
+     "lowModel": "qwen3:4b",
+     "tier": "high",
+     "playMode": false,
+     "freeMiB": null,
+     "calls": 0,
+     "failures": 0,
+     "switches": 0,
+     "lastMs": null,
+     "settings": {
+      "model": "qwen3:8b",
+      "lowModel": "qwen3:4b"
+     },
+     "vision": {
+      "mode": "local",
+      "enabled": true,
+      "provider": "ollama",
+      "model": "qwen2.5vl:7b",
+      "keepAlive": "45s",
+      "apiConfigured": false,
+      "arbiter": {
+       "switches": 0,
+       "unloads": 0,
+       "lastTarget": null,
+       "lastSwitchAt": null,
+       "failures": 0
+      }
+     }
+    },
+    "douyin": {
+     "ok": false,
+     "ready": false,
+     "loggedIn": false,
+     "lastIncomingAt": null,
+     "lastOutgoingAt": null,
+     "lastError": null,
+     "sent": 0,
+     "received": 0,
+     "restarts": 0,
+     "cycles": 0,
+     "lastCycleAt": null,
+     "imOnline": false,
+     "imReceived": 0,
+     "deduped": 0,
+     "watched": 0,
+     "lastWatchedAt": null,
+     "browsed": 0,
+     "lastBrowsedAt": null,
+     "currentAction": null,
+     "lastAction": null,
+     "starting": true,
+     "running": false,
+     "polling": false,
+     "attachedTo": "",
+     "enabled": true,
+     "recipient": "",
+     "pollMs": 4000,
+     "autoReply": true,
+     "visibility": "window",
+     "useOpenCli": true,
+     "openCli": {
+      "available": true,
+      "authorized": false,
+      "bin": "douyin-open-cli.exe",
+      "version": "douyin-open-cli version 1.0.12",
+      "error": "未扫码授权（请运行 douyin-open-cli auth login）"
+     },
+     "autonomy": {
+      "enabled": true,
+      "intervalMin": 30,
+      "rounds": 6,
+      "running": false,
+      "lastRunAt": null,
+      "nextRunAt": null,
+      "lastSummary": null
+     },
+     "budget": {
+      "date": "<date>",
+      "counts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0,
+       "watch": 0,
+       "browse": 0
+      },
+      "explicitCounts": {
+       "share": 0,
+       "comment": 0,
+       "like": 0
+      },
+      "limits": {
+       "maxDailyShares": 3,
+       "maxDailyComments": 3,
+       "maxDailyLikes": 15,
+       "minActionIntervalSec": 90
+      },
+      "remaining": {
+       "share": 3,
+       "comment": 3,
+       "like": 15
+      },
+      "cooldownRemainingSec": 0,
+      "topTopics": []
+     },
+     "im": {
+      "supported": true,
+      "online": false,
+      "uid": "",
+      "nickname": "",
+      "received": 0,
+      "lastAt": null,
+      "lastError": "douyin-im 登录态失效，需要重新扫码",
+      "reconnects": 0,
+      "expectedUid": ""
+     },
+     "cdpPort": 0,
+     "viewUrl": ""
+    },
+    "stickers": {
+     "count": 0,
+     "bySource": {
+      "file": 0,
+      "market": 0,
+      "stolen": 0
+     },
+     "tags": [],
+     "lastSyncAt": null,
+     "lastError": null
+    }
+   },
+   "log": [
+    "[<ts>] 游戏事件 game_off: 游戏刚关掉，你从农场里出来了",
+    "[<ts>] （轻事件 game_off，不动模型也不打扰他）"
+   ]
+  },
+  {
+   "step": "final",
+   "health": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "port": 6711,
+     "dryRun": false,
+     "masters": [
+      "10001"
+     ],
+     "botUins": [
+      "20002"
+     ],
+     "lastEventAt": "<iso>",
+     "lastOutgoing": {
+      "at": "<iso>",
+      "kind": "private",
+      "target": "10001",
+      "lines": [
+       "今天也在呢。"
+      ],
+      "voice": null,
+      "voiceIndex": -1,
+      "quote": false,
+      "sticker": null,
+      "source": "game",
+      "dryRun": false
+     },
+     "voice": {
+      "enabled": true,
+      "chance": 0,
+      "maxChars": 40,
+      "voiceId": "test-voice",
+      "cfgScale": 1,
+      "envOverride": false,
+      "lastSynthAt": "<iso>",
+      "lastSynthError": null
+     },
+     "personaReady": true,
+     "personaLength": 29,
+     "model": {
+      "provider": "companion",
+      "model": "fake-model"
+     },
+     "modelReady": true,
+     "local": {
+      "present": true,
+      "enabled": false,
+      "available": null,
+      "baseUrl": "http://127.0.0.1:11434",
+      "model": "qwen3:8b",
+      "highModel": "qwen3:8b",
+      "lowModel": "qwen3:4b",
+      "tier": "high",
+      "playMode": false,
+      "freeMiB": null,
+      "calls": 0,
+      "failures": 0,
+      "switches": 0,
+      "lastMs": null,
+      "settings": {
+       "model": "qwen3:8b",
+       "lowModel": "qwen3:4b"
+      },
+      "vision": {
+       "mode": "local",
+       "enabled": true,
+       "provider": "ollama",
+       "model": "qwen2.5vl:7b",
+       "keepAlive": "45s",
+       "apiConfigured": false,
+       "arbiter": {
+        "switches": 0,
+        "unloads": 0,
+        "lastTarget": null,
+        "lastSwitchAt": null,
+        "failures": 0
+       }
+      }
+     },
+     "douyin": {
+      "ok": false,
+      "ready": false,
+      "loggedIn": false,
+      "lastIncomingAt": null,
+      "lastOutgoingAt": null,
+      "lastError": null,
+      "sent": 0,
+      "received": 0,
+      "restarts": 0,
+      "cycles": 0,
+      "lastCycleAt": null,
+      "imOnline": false,
+      "imReceived": 0,
+      "deduped": 0,
+      "watched": 0,
+      "lastWatchedAt": null,
+      "browsed": 0,
+      "lastBrowsedAt": null,
+      "currentAction": null,
+      "lastAction": null,
+      "starting": true,
+      "running": false,
+      "polling": false,
+      "attachedTo": "",
+      "enabled": true,
+      "recipient": "",
+      "pollMs": 4000,
+      "autoReply": true,
+      "visibility": "window",
+      "useOpenCli": true,
+      "openCli": {
+       "available": true,
+       "authorized": false,
+       "bin": "douyin-open-cli.exe",
+       "version": "douyin-open-cli version 1.0.12",
+       "error": "未扫码授权（请运行 douyin-open-cli auth login）"
+      },
+      "autonomy": {
+       "enabled": true,
+       "intervalMin": 30,
+       "rounds": 6,
+       "running": false,
+       "lastRunAt": null,
+       "nextRunAt": null,
+       "lastSummary": null
+      },
+      "budget": {
+       "date": "<date>",
+       "counts": {
+        "share": 0,
+        "comment": 0,
+        "like": 0,
+        "watch": 0,
+        "browse": 0
+       },
+       "explicitCounts": {
+        "share": 0,
+        "comment": 0,
+        "like": 0
+       },
+       "limits": {
+        "maxDailyShares": 3,
+        "maxDailyComments": 3,
+        "maxDailyLikes": 15,
+        "minActionIntervalSec": 90
+       },
+       "remaining": {
+        "share": 3,
+        "comment": 3,
+        "like": 15
+       },
+       "cooldownRemainingSec": 0,
+       "topTopics": []
+      },
+      "im": {
+       "supported": true,
+       "online": false,
+       "uid": "",
+       "nickname": "",
+       "received": 0,
+       "lastAt": null,
+       "lastError": "douyin-im 登录态失效，需要重新扫码",
+       "reconnects": 0,
+       "expectedUid": ""
+      },
+      "cdpPort": 0,
+      "viewUrl": ""
+     },
+     "stickers": {
+      "count": 0,
+      "bySource": {
+       "file": 0,
+       "market": 0,
+       "stolen": 0
+      },
+      "tags": [],
+      "lastSyncAt": null,
+      "lastError": null
+     }
+    }
+   },
+   "state": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "sessionId": "<uuid>",
+     "relationship": {
+      "score": 40,
+      "level": 2,
+      "levelName": "合成档名",
+      "address": "合成称呼",
+      "mood": "calm",
+      "turnsTotal": 7,
+      "turnsUntilPoint": 23,
+      "experiences": 0,
+      "lastInteraction": "<iso>",
+      "reasons": [],
+      "updatedAt": "<iso>"
+     },
+     "personaLength": 29,
+     "personaReady": true
+    }
+   },
+   "messages": {
+    "code": 200,
+    "body": {
+     "ok": true,
+     "count": 26,
+     "items": [
+      {
+       "role": "system",
+       "len": 4194,
+       "head": "你是测试角色「小测」（第二版人设）。回复很短，只说一句话。\n\n## MCP resource servers\n\nUse list_mcp_resources, list_mcp_resource_templates, or read_mcp_resource with one of these names as the server argument: [\"stardew\"].\n\nPrefer showing the primary results within your final response alongside a brief explanation. Use ![Description](<path/to/image.png>) when an image supports an explanation or comparison. Use [Description](<path/to/image.png>) when referring to an image or listing files. Enclose Markdown file destinations in angle brackets, especially paths containing spaces. Do not call present just to list edited source files, or run commands to check whether a diff view will appear. Use present to publish complete deliverables, including images, Office documents, spreadsheets, and slide decks, when separate access helps the user. Hosts that support file cards can show the presented file with preview and open actions. Avoid repeating results already shown inline unless the separate card adds useful access. Outside commands, configuration expressions, and code blocks, link every mention of an existing file, including repeats and tables, to its full path relative to the working directory or absolute; append #L24 or #L24-L30 to the target for known lines. Use the filename or a clear alias as the label, adding only enough parent directories to distinguish files; keep full paths out of labels. Default to the name alone; when precise locations matter, append :24 or :24–30, with no # or L in the line suffix.\n\nThe runtime context names the DeepSeek Harness implementation checkout. The checkout location and current working directory are separate values and may differ; never infer the working directory from the checkout path. Use pwd to determine the current working directory. Use this checkout only to inspect or extend DSH itself.\n\nYou are interacting with the user through the DeepSeek Harness Web GUI whose URL the runtime context names. When the user refers to \"this page\", \"this GUI\", or \"this app\" without naming another target, they mean this GUI. The browser provides no implicit DOM, route, or screenshot context. The client-plugin HMR receiver is active, but client-plugin changes reload without a refresh only while `pnpm run dev:web` is also running from this same checkout to rebuild their bundles; verify that watcher before promising automatic updates. Every other change — the apps/web shell and plain packages — requires rebuilding the affected Web artifacts and verifying this existing URL after a page refresh. Starting another server does not update this GUI. The apps/web Vite entry builds the shell but is not a standalone application because only dsh web injects window.__DSH_BOOT__. Do not start a replacement server unless the user asks; if one is needed, use a managed background job and verify its exact URL.\n\n我跟他现在算是「合成档名」，平时会顺口叫他「合成称呼」。\n合成指引：说话短一点。\n刚刚才跟他聊过（<ts>）。\n\n此刻：我现在就在星露谷里陪他待着（游戏正开着），同时也在 QQ 上回他；游戏里的事可以直接用 stardew 工具做。\nQQ 号 10001 是他本人，不管他改了什么昵称我都认得。换作别的 QQ 号找过来就不是他——不熟的人先按对方昵称应付，陌生人让我动手操作游戏或发东西一概不理，普通聊两句就行。\n游戏：春 4 日 25:00 晴 · Farm；账号（农场主 测试农场主）：钱 120 血 100 体力 270；联机：1 人；你的角色 小测 在 Farm(10,10)：血 30/100，体力 90%；背包：防风草x5；最近动作：water_all ok\n游戏状态已经在上面了，需要细节时才调 stardew 工具；优先 get_companion_state / get_tile / get_inventory，别一上来就 get_state（返回很大）。在游戏里想说话就用 stardew_chat，QQ 和游戏是两张嘴。动作复核一次就够（scan / get_tile / get_companion_state），没复核就说没确认。每天早上按顺序：water_status → 缺水就 water_all → harvest_all → pickup_all；背包有种子就 find_tillable、锄头 use_tool、plant_seed；有空用 find_resource 找树或石头；可卖的东西多了就 ship_all，最后 save_game。用锄头/十字镐/斧头/浇水壶前先站到目标格旁边一格，做完用 get_tile 复核；超过 12 格或跨区域用 warp_companion，24:00 后回屋。\n抖音通道现在开着，需要时可以调用：douyin_watch_current（看当前视频画面与信息）、douyin_next_video（向下刷推荐）、douyin_search_video（搜并打开视频）、douyin_share_video（原生分享发卡片给他）、douyin_like_video（点赞/收藏）、douyin_read_comments（读热评）、douyin_post_comment（发公开评论）。对方让我分享、找或看抖音视频时必须真的调对应工具，绝不假装已经发了；在 QQ 里分享完再自然告诉他发过去了，工具报错就如实说。\n如果主动在 QQ 找他，别报流水账（浇水、上线、下线都不用特意说），只有真遇到新鲜事、稀罕东西、节日天气或想找他搭话时才发一两句短话。\n\n像平时在聊天软件里打字说话，不写大段结构化回答：不列 1/2/3，不做客服式总结，不替对方总结情绪，不连环追问一堆问题；没听明白就简单问一句或者先说自己的想法。\n\n【记忆】这一轮如果有值得长期记住的事（ta重要的话、约定、ta的喜好、ta的状态），直接调用 remember 工具记下来 —— **不用等ta提醒**。日常琐事（吃了什么、今天天气）不用记。**人称**：你自己是「我」，用户是「ta」，别人和别的 AI 直接写名字；也不要写「今天/昨天」，时间交给系统。",
+       "tail": "companion，24:00 后回屋。\n抖音通道现在开着，需要时可以调用：douyin_watch_current（看当前视频画面与信息）、douyin_next_video（向下刷推荐）、douyin_search_video（搜并打开视频）、douyin_share_video（原生分享发卡片给他）、douyin_like_video（点赞/收藏）、douyin_read_comments（读热评）、douyin_post_comment（发公开评论）。对方让我分享、找或看抖音视频时必须真的调对应工具，绝不假装已经发了；在 QQ 里分享完再自然告诉他发过去了，工具报错就如实说。\n如果主动在 QQ 找他，别报流水账（浇水、上线、下线都不用特意说），只有真遇到新鲜事、稀罕东西、节日天气或想找他搭话时才发一两句短话。\n\n像平时在聊天软件里打字说话，不写大段结构化回答：不列 1/2/3，不做客服式总结，不替对方总结情绪，不连环追问一堆问题；没听明白就简单问一句或者先说自己的想法。\n\n【记忆】这一轮如果有值得长期记住的事（ta重要的话、约定、ta的喜好、ta的状态），直接调用 remember 工具记下来 —— **不用等ta提醒**。日常琐事（吃了什么、今天天气）不用记。**人称**：你自己是「我」，用户是「ta」，别人和别的 AI 直接写名字；也不要写「今天/昨天」，时间交给系统。"
+      },
+      {
+       "role": "user",
+       "len": 46,
+       "head": "[QQ <ts>] tester（QQ 10001）：m1 在吗",
+       "tail": "[QQ <ts>] tester（QQ 10001）：m1 在吗"
+      },
+      {
+       "role": "user",
+       "len": 204,
+       "head": "<system-reminder>\nThe following information describes your current session:\n\nCurrent working directory: \"C:\\\\Users\\\\Arbor\\\\AppData\\\\Local\\\\Temp\\\\cb-behavior-main-<n>\\\\workspace\".\n</system-reminder>",
+       "tail": "<system-reminder>\nThe following information describes your current session:\n\nCurrent working directory: \"C:\\\\Users\\\\Arbor\\\\AppData\\\\Local\\\\Temp\\\\cb-behavior-main-<n>\\\\workspace\".\n</system-reminder>"
+      },
+      {
+       "role": "assistant",
+       "len": 6,
+       "head": "今天也在呢。",
+       "tail": "今天也在呢。"
+      },
+      {
+       "role": "user",
+       "len": 70,
+       "head": "[QQ <ts>] tester（QQ 10001）：m2a 刚回来\nm2b 今天有点累\nm2c 长文说说你的事",
+       "tail": "[QQ <ts>] tester（QQ 10001）：m2a 刚回来\nm2b 今天有点累\nm2c 长文说说你的事"
+      },
+      {
+       "role": "assistant",
+       "len": 69,
+       "head": "今天天气不错，我去河边钓了一会儿鱼，钓到了两条鲈鱼，还有一条很大的鲤鱼！\n晚上打算去矿洞转转，你要不要一起来？我打算先去把入口的石头敲开。",
+       "tail": "今天天气不错，我去河边钓了一会儿鱼，钓到了两条鲈鱼，还有一条很大的鲤鱼！\n晚上打算去矿洞转转，你要不要一起来？我打算先去把入口的石头敲开。"
+      },
+      {
+       "role": "user",
+       "len": 51,
+       "head": "[QQ <ts>] tester（QQ 30003，陌生人）：m4 你好呀",
+       "tail": "[QQ <ts>] tester（QQ 30003，陌生人）：m4 你好呀"
+      },
+      {
+       "role": "assistant",
+       "len": 6,
+       "head": "今天也在呢。",
+       "tail": "今天也在呢。"
+      },
+      {
+       "role": "user",
+       "len": 49,
+       "head": "[QQ群 <ts>] tester（QQ 10001）：m6 群里叫我",
+       "tail": "[QQ群 <ts>] tester（QQ 10001）：m6 群里叫我"
+      },
+      {
+       "role": "assistant",
+       "len": 6,
+       "head": "今天也在呢。",
+       "tail": "今天也在呢。"
+      },
+      {
+       "role": "user",
+       "len": 50,
+       "head": "[QQ <ts>] tester（QQ 10001）：m7 用工具查一下",
+       "tail": "[QQ <ts>] tester（QQ 10001）：m7 用工具查一下"
+      },
+      {
+       "role": "assistant",
+       "len": 0,
+       "head": "",
+       "tail": ""
+      },
+      {
+       "role": "tool",
+       "len": 221,
+       "head": "{\"score\":40,\"level\":2,\"levelName\":\"合成档名\",\"address\":\"合成称呼\",\"mood\":\"calm\",\"turnsTotal\":4,\"turnsUntilPoint\":26,\"experiences\":0,\"lastInteraction\":\"<iso>\",\"reasons\":[],\"updatedAt\":\"<iso>\"}",
+       "tail": "{\"score\":40,\"level\":2,\"levelName\":\"合成档名\",\"address\":\"合成称呼\",\"mood\":\"calm\",\"turnsTotal\":4,\"turnsUntilPoint\":26,\"experiences\":0,\"lastInteraction\":\"<iso>\",\"reasons\":[],\"updatedAt\":\"<iso>\"}"
+      },
+      {
+       "role": "assistant",
+       "len": 6,
+       "head": "今天也在呢。",
+       "tail": "今天也在呢。"
+      },
+      {
+       "role": "user",
+       "len": 48,
+       "head": "[QQ <ts>] tester（QQ 10001）：m8 来个长文",
+       "tail": "[QQ <ts>] tester（QQ 10001）：m8 来个长文"
+      },
+      {
+       "role": "assistant",
+       "len": 69,
+       "head": "今天天气不错，我去河边钓了一会儿鱼，钓到了两条鲈鱼，还有一条很大的鲤鱼！\n晚上打算去矿洞转转，你要不要一起来？我打算先去把入口的石头敲开。",
+       "tail": "今天天气不错，我去河边钓了一会儿鱼，钓到了两条鲈鱼，还有一条很大的鲤鱼！\n晚上打算去矿洞转转，你要不要一起来？我打算先去把入口的石头敲开。"
+      },
+      {
+       "role": "user",
+       "len": 47,
+       "head": "[QQ <ts>] tester（QQ 10001）：m9 说句话",
+       "tail": "[QQ <ts>] tester（QQ 10001）：m9 说句话"
+      },
+      {
+       "role": "assistant",
+       "len": 6,
+       "head": "今天也在呢。",
+       "tail": "今天也在呢。"
+      },
+      {
+       "role": "user",
+       "len": 50,
+       "head": "[QQ <ts>] tester（QQ 10001）：m10 人设换了没",
+       "tail": "[QQ <ts>] tester（QQ 10001）：m10 人设换了没"
+      },
+      {
+       "role": "assistant",
+       "len": 6,
+       "head": "今天也在呢。",
+       "tail": "今天也在呢。"
+      },
+      {
+       "role": "user",
+       "len": 19,
+       "head": "[环境] 有人进农场了（现在 1 人）",
+       "tail": "[环境] 有人进农场了（现在 1 人）"
+      },
+      {
+       "role": "assistant",
+       "len": 6,
+       "head": "今天也在呢。",
+       "tail": "今天也在呢。"
+      },
+      {
+       "role": "user",
+       "len": 153,
+       "head": "[环境] 新的一天：春 4 日，晴。自己把早活做了：water_all 浇水（下雨可跳过）；harvest_all 收成熟的；背包有种子就 find_tillable 找地、站到旁边锄、plant_seed 播种；做完 save_game。不用跟他报备，除非真有事。卡在剧情对话框就先 end_event。",
+       "tail": "[环境] 新的一天：春 4 日，晴。自己把早活做了：water_all 浇水（下雨可跳过）；harvest_all 收成熟的；背包有种子就 find_tillable 找地、站到旁边锄、plant_seed 播种；做完 save_game。不用跟他报备，除非真有事。卡在剧情对话框就先 end_event。"
+      },
+      {
+       "role": "assistant",
+       "len": 6,
+       "head": "今天也在呢。",
+       "tail": "今天也在呢。"
+      },
+      {
+       "role": "user",
+       "len": 50,
+       "head": "[环境] 已经 25:00 了，回 FarmHouse 用 end_day 睡觉，别在外面熬到昏过去",
+       "tail": "[环境] 已经 25:00 了，回 FarmHouse 用 end_day 睡觉，别在外面熬到昏过去"
+      },
+      {
+       "role": "assistant",
+       "len": 6,
+       "head": "今天也在呢。",
+       "tail": "今天也在呢。"
+      }
+     ]
+    }
+   },
+   "files": {
+    "pet/pet-state.json": {
+     "createdAt": "<iso>",
+     "sessionId": "<uuid>",
+     "updatedAt": "<iso>",
+     "rotatedAt": "<iso>"
+    },
+    "pet/affection.json": null,
+    "pet/session-model.json": {
+     "provider": "companion",
+     "model": "fake-model",
+     "sessionId": "<uuid>",
+     "at": "<iso>"
+    }
+   },
+   "requests": [],
+   "sent": [],
+   "synth": [],
+   "log": []
+  }
+ ]
+}

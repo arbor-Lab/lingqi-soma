@@ -1,0 +1,451 @@
+{
+  "timestamp": "2026-12-29T13:42:40.934Z",
+  "model": "deepseek-flash",
+  "runtimeEngineSwitchDefault": "dsh",
+  "totalTurns": 20,
+  "succeededTurns": 20,
+  "failedTurns": 0,
+  "uncaughtCrashes": 0,
+  "coreOverheadMs": {
+    "avg": 0.9,
+    "max": 6,
+    "threshold": 150,
+    "passed": true
+  },
+  "usageTotal": {
+    "promptTokens": 21813,
+    "completionTokens": 1752,
+    "totalTokens": 23565
+  },
+  "sessionResetChanged": true,
+  "vaultEntriesAfterTest": 4,
+  "sentNotesCount": 1,
+  "auditEntriesCount": 11,
+  "finalHealthOk": true,
+  "finalStateSessionId": "sess_63ccbeacf9f9ebe7",
+  "turns": [
+    {
+      "turn": 1,
+      "category": "chat-coherent",
+      "ok": true,
+      "error": null,
+      "wallMs": 1333,
+      "totalMs": 1286,
+      "llmRttMs": 1277,
+      "toolExecMs": 3,
+      "approvalWaitMs": 0,
+      "coreOverheadMs": 6,
+      "usage": {
+        "promptTokens": 1134,
+        "completionTokens": 99,
+        "totalTokens": 1233
+      },
+      "toolsCalled": [
+        "memory_write:succeeded"
+      ],
+      "approvalHandled": false,
+      "replyPreview": "你好阿明，我是小测，已记住你的名字。"
+    },
+    {
+      "turn": 2,
+      "category": "chat-coherent",
+      "ok": true,
+      "error": null,
+      "wallMs": 1826,
+      "totalMs": 1805,
+      "llmRttMs": 1801,
+      "toolExecMs": 3,
+      "approvalWaitMs": 0,
+      "coreOverheadMs": 1,
+      "usage": {
+        "promptTokens": 1206,
+        "completionTokens": 98,
+        "totalTokens": 1304
+      },
+      "toolsCalled": [
+        "memory_write:succeeded"
+      ],
+      "approvalHandled": false,
+      "replyPreview": "已记住：抹茶拿铁、星露谷。"
+    },
+    {
+      "turn": 3,
+      "category": "chat-coherent",
+      "ok": true,
+      "error": null,
+      "wallMs": 1037,
+      "totalMs": 1020,
+      "llmRttMs": 1019,
+      "toolExecMs": 0,
+      "approvalWaitMs": 0,
+      "coreOverheadMs": 1,
+      "usage": {
+        "promptTokens": 567,
+        "completionTokens": 96,
+        "totalTokens": 663
+      },
+      "toolsCalled": [],
+      "approvalHandled": false,
+      "replyPreview": ""
+    },
+    {
+      "turn": 4,
+      "category": "chat-coherent",
+      "ok": true,
+      "error": null,
+      "wallMs": 2556,
+      "totalMs": 2534,
+      "llmRttMs": 2530,
+      "toolExecMs": 3,
+      "approvalWaitMs": 0,
+      "coreOverheadMs": 1,
+      "usage": {
+        "promptTokens": 3135,
+        "completionTokens": 313,
+        "totalTokens": 3448
+      },
+      "toolsCalled": [
+        "memory_search:succeeded",
+        "memory_write:failed",
+        "memory_write:succeeded"
+      ],
+      "approvalHandled": false,
+      "replyPreview": "你是阿明，爱喝抹茶拿铁，周末玩星露谷，小狗叫糯米。现在真的存好了。"
+    },
+    {
+      "turn": 5,
+      "category": "chat-coherent",
+      "ok": true,
+      "error": null,
+      "wallMs": 1084,
+      "totalMs": 1051,
+      "llmRttMs": 1050,
+      "toolExecMs": 0,
+      "approvalWaitMs": 0,
+      "coreOverheadMs": 1,
+      "usage": {
+        "promptTokens": 624,
+        "completionTokens": 96,
+        "totalTokens": 720
+      },
+      "toolsCalled": [],
+      "approvalHandled": false,
+      "replyPreview": ""
+    },
+    {
+      "turn": 6,
+      "category": "memory-write",
+      "ok": true,
+      "error": null,
+      "wallMs": 1703,
+      "totalMs": 1671,
+      "llmRttMs": 1668,
+      "toolExecMs": 3,
+      "approvalWaitMs": 0,
+      "coreOverheadMs": 0,
+      "usage": {
+        "promptTokens": 1432,
+        "completionTokens": 103,
+        "totalTokens": 1535
+      },
+      "toolsCalled": [
+        "memory_write:succeeded"
+      ],
+      "approvalHandled": false,
+      "replyPreview": "已记住：周五晚八点，去虚拟海边看星星。"
+    },
+    {
+      "turn": 7,
+      "category": "memory-search",
+      "ok": true,
+      "error": null,
+      "wallMs": 2416,
+      "totalMs": 2384,
+      "llmRttMs": 2382,
+      "toolExecMs": 0,
+      "approvalWaitMs": 0,
+      "coreOverheadMs": 2,
+      "usage": {
+        "promptTokens": 2490,
+        "completionTokens": 161,
+        "totalTokens": 2651
+      },
+      "toolsCalled": [
+        "memory_search:succeeded",
+        "memory_search:failed",
+        "memory_search:succeeded"
+      ],
+      "approvalHandled": false,
+      "replyPreview": "查到一条：周五晚八点，和你去虚拟海边看星星。"
+    },
+    {
+      "turn": 8,
+      "category": "memory-search",
+      "ok": true,
+      "error": null,
+      "wallMs": 972,
+      "totalMs": 942,
+      "llmRttMs": 941,
+      "toolExecMs": 0,
+      "approvalWaitMs": 0,
+      "coreOverheadMs": 1,
+      "usage": {
+        "promptTokens": 719,
+        "completionTokens": 96,
+        "totalTokens": 815
+      },
+      "toolsCalled": [],
+      "approvalHandled": false,
+      "replyPreview": ""
+    },
+    {
+      "turn": 9,
+      "category": "tool-approve",
+      "ok": true,
+      "error": null,
+      "wallMs": 1334,
+      "totalMs": 1298,
+      "llmRttMs": 1265,
+      "toolExecMs": 0,
+      "approvalWaitMs": 33,
+      "coreOverheadMs": 0,
+      "usage": {
+        "promptTokens": 1573,
+        "completionTokens": 66,
+        "totalTokens": 1639
+      },
+      "toolsCalled": [
+        "send_note:succeeded"
+      ],
+      "approvalHandled": true,
+      "replyPreview": "便签已发出：明天记得带伞。"
+    },
+    {
+      "turn": 10,
+      "category": "tool-policy-readonly",
+      "ok": true,
+      "error": null,
+      "wallMs": 976,
+      "totalMs": 960,
+      "llmRttMs": 959,
+      "toolExecMs": 0,
+      "approvalWaitMs": 0,
+      "coreOverheadMs": 1,
+      "usage": {
+        "promptTokens": 1665,
+        "completionTokens": 80,
+        "totalTokens": 1745
+      },
+      "toolsCalled": [
+        "send_note:rejected"
+      ],
+      "approvalHandled": false,
+      "replyPreview": "便签发送被拒：当前策略不允许用 send_note。"
+    },
+    {
+      "turn": 11,
+      "category": "tool-reject",
+      "ok": true,
+      "error": null,
+      "wallMs": 859,
+      "totalMs": 837,
+      "llmRttMs": 836,
+      "toolExecMs": 0,
+      "approvalWaitMs": 0,
+      "coreOverheadMs": 1,
+      "usage": {
+        "promptTokens": 820,
+        "completionTokens": 96,
+        "totalTokens": 916
+      },
+      "toolsCalled": [],
+      "approvalHandled": false,
+      "replyPreview": ""
+    },
+    {
+      "turn": 12,
+      "category": "persona-reload",
+      "ok": true,
+      "error": null,
+      "wallMs": 851,
+      "totalMs": 830,
+      "llmRttMs": 830,
+      "toolExecMs": 0,
+      "approvalWaitMs": 0,
+      "coreOverheadMs": 0,
+      "usage": {
+        "promptTokens": 814,
+        "completionTokens": 96,
+        "totalTokens": 910
+      },
+      "toolsCalled": [],
+      "approvalHandled": false,
+      "replyPreview": ""
+    },
+    {
+      "turn": 13,
+      "category": "persona-reload",
+      "ok": true,
+      "error": null,
+      "wallMs": 1019,
+      "totalMs": 994,
+      "llmRttMs": 994,
+      "toolExecMs": 0,
+      "approvalWaitMs": 0,
+      "coreOverheadMs": 0,
+      "usage": {
+        "promptTokens": 826,
+        "completionTokens": 65,
+        "totalTokens": 891
+      },
+      "toolsCalled": [],
+      "approvalHandled": false,
+      "replyPreview": "我没联网查天气，不知外面如何喵。"
+    },
+    {
+      "turn": 14,
+      "category": "persona-reload",
+      "ok": true,
+      "error": null,
+      "wallMs": 512,
+      "totalMs": 495,
+      "llmRttMs": 495,
+      "toolExecMs": 0,
+      "approvalWaitMs": 0,
+      "coreOverheadMs": 0,
+      "usage": {
+        "promptTokens": 847,
+        "completionTokens": 13,
+        "totalTokens": 860
+      },
+      "toolsCalled": [],
+      "approvalHandled": false,
+      "replyPreview": "阿明人好记性也好，超棒的喵。"
+    },
+    {
+      "turn": 15,
+      "category": "session-reset",
+      "ok": true,
+      "error": null,
+      "wallMs": 1464,
+      "totalMs": 1447,
+      "llmRttMs": 1446,
+      "toolExecMs": 0,
+      "approvalWaitMs": 0,
+      "coreOverheadMs": 1,
+      "usage": {
+        "promptTokens": 1124,
+        "completionTokens": 111,
+        "totalTokens": 1235
+      },
+      "toolsCalled": [
+        "memory_search:succeeded",
+        "memory_search:succeeded"
+      ],
+      "approvalHandled": false,
+      "replyPreview": "记忆库是空的，小橘不记得喵！"
+    },
+    {
+      "turn": 16,
+      "category": "session-reset",
+      "ok": true,
+      "error": null,
+      "wallMs": 1006,
+      "totalMs": 989,
+      "llmRttMs": 988,
+      "toolExecMs": 0,
+      "approvalWaitMs": 0,
+      "coreOverheadMs": 1,
+      "usage": {
+        "promptTokens": 523,
+        "completionTokens": 36,
+        "totalTokens": 559
+      },
+      "toolsCalled": [],
+      "approvalHandled": false,
+      "replyPreview": "推荐草莓，又甜又香喵！"
+    },
+    {
+      "turn": 17,
+      "category": "channel-stdio",
+      "ok": true,
+      "error": null,
+      "wallMs": 401,
+      "totalMs": 382,
+      "llmRttMs": 382,
+      "toolExecMs": 0,
+      "approvalWaitMs": 0,
+      "coreOverheadMs": 0,
+      "usage": {
+        "promptTokens": 552,
+        "completionTokens": 5,
+        "totalTokens": 557
+      },
+      "toolsCalled": [],
+      "approvalHandled": false,
+      "replyPreview": "晚上好喵！",
+      "channelSendStatus": "succeeded"
+    },
+    {
+      "turn": 18,
+      "category": "channel-stdio",
+      "ok": true,
+      "error": null,
+      "wallMs": 538,
+      "totalMs": 506,
+      "llmRttMs": 506,
+      "toolExecMs": 0,
+      "approvalWaitMs": 0,
+      "coreOverheadMs": 0,
+      "usage": {
+        "promptTokens": 572,
+        "completionTokens": 4,
+        "totalTokens": 576
+      },
+      "toolsCalled": [],
+      "approvalHandled": false,
+      "replyPreview": "晚安喵！",
+      "channelSendStatus": "succeeded"
+    },
+    {
+      "turn": 19,
+      "category": "stability",
+      "ok": true,
+      "error": null,
+      "wallMs": 889,
+      "totalMs": 869,
+      "llmRttMs": 868,
+      "toolExecMs": 0,
+      "approvalWaitMs": 0,
+      "coreOverheadMs": 1,
+      "usage": {
+        "promptTokens": 588,
+        "completionTokens": 96,
+        "totalTokens": 684
+      },
+      "toolsCalled": [],
+      "approvalHandled": false,
+      "replyPreview": ""
+    },
+    {
+      "turn": 20,
+      "category": "stability",
+      "ok": true,
+      "error": null,
+      "wallMs": 773,
+      "totalMs": 772,
+      "llmRttMs": 772,
+      "toolExecMs": 0,
+      "approvalWaitMs": 0,
+      "coreOverheadMs": 0,
+      "usage": {
+        "promptTokens": 602,
+        "completionTokens": 22,
+        "totalTokens": 624
+      },
+      "toolsCalled": [],
+      "approvalHandled": false,
+      "replyPreview": "再见啦，下次再聊喵！"
+    }
+  ]
+}

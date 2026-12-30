@@ -1,0 +1,44 @@
+{
+  "id": "example.channel-stdio",
+  "name": "Stdio Channel (Example)",
+  "description": "Minimal RFC-0001 v2 channel plugin using stdio JSON-RPC 2.0.",
+  "version": "0.1.0",
+  "apiVersion": "1.0",
+  "category": "channel",
+  "entry": {
+    "command": ["python", "src/main.py"],
+    "transport": "stdio"
+  },
+  "features": [
+    {
+      "id": "channel.receive",
+      "kind": "event-source",
+      "description": "Read plain text lines and emit channel.message.received events."
+    },
+    {
+      "id": "channel.send",
+      "kind": "action",
+      "supportedParts": ["text"],
+      "supportsReplyTo": false,
+      "description": "Deliver text replies to the local terminal."
+    },
+    {
+      "id": "channel.context",
+      "kind": "context-provider",
+      "priority": 50,
+      "maxChars": 200,
+      "description": "Inject a one-line local terminal context snippet."
+    }
+  ],
+  "permissions": [
+    {
+      "id": "identity.send-as-user",
+      "scope": { "allowTargets": ["local"] },
+      "policy": "auto-allow",
+      "reason": "Print replies to the local terminal session."
+    }
+  ],
+  "managedProcesses": [],
+  "platforms": ["windows", "macos", "linux"],
+  "license": "MIT"
+}

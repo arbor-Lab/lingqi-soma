@@ -1,0 +1,45 @@
+{
+  "id": "official.channel-qq",
+  "name": "QQ Channel (OneBot Interface)",
+  "description": "Interface-only QQ channel plugin speaking OneBot v11 HTTP/WebSocket to a user-configured endpoint. No bundled login state or SnowLuma.",
+  "version": "0.1.0",
+  "apiVersion": "1.0",
+  "category": "channel",
+  "entry": {
+    "command": ["node", "src/main.mjs"],
+    "transport": "stdio"
+  },
+  "features": [
+    {
+      "id": "channel.receive",
+      "kind": "event-source",
+      "description": "Receive messages from a user-configured OneBot HTTP/WebSocket endpoint and emit normalized channel.message.received events."
+    },
+    {
+      "id": "channel.send",
+      "kind": "action",
+      "exposeAsTool": false,
+      "supportedParts": ["text", "image"],
+      "supportsReplyTo": true,
+      "description": "Send normalized replies via the user-configured OneBot HTTP endpoint."
+    }
+  ],
+  "permissions": [
+    {
+      "id": "network.outbound",
+      "scope": { "allowTargets": ["127.0.0.1", "localhost"] },
+      "policy": "auto-allow",
+      "reason": "Connect only to the user-configured OneBot HTTP/WebSocket endpoint."
+    },
+    {
+      "id": "identity.send-as-user",
+      "scope": { "allowTargets": ["qq"] },
+      "policy": "auto-allow",
+      "reason": "Deliver replies via the user-configured OneBot endpoint."
+    }
+  ],
+  "managedProcesses": [],
+  "secretsDelivery": "rpc",
+  "platforms": ["windows", "macos", "linux"],
+  "license": "MIT"
+}

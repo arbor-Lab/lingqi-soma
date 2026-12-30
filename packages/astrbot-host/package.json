@@ -1,0 +1,14 @@
+{
+  "name": "@companionbot/astrbot-host",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AstrBot compatibility host plugin (installer, YAML subset parser, policy bridge, and Python astrbot.api stdio shim).",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --max-old-space-size=256 --v8-pool-size=1 --test --test-concurrency=1 tests/astrbot-host.test.mjs"
+  },
+  "license": "MIT"
+}

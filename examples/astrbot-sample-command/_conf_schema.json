@@ -1,0 +1,12 @@
+{
+  "reply_prefix": {
+    "description": "Prefix prepended to /echo replies.",
+    "type": "string",
+    "default": "[echo] "
+  },
+  "api_token": {
+    "description": "Optional token field used to verify secret tagging.",
+    "type": "string",
+    "default": ""
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "official.voice",
+  "name": "Voice",
+  "description": "Text-to-speech synthesis plugin delegating to a user-configured external HTTP/command TTS backend.",
+  "version": "0.1.0",
+  "apiVersion": "1.0",
+  "category": "provider",
+  "entry": {
+    "command": ["node", "src/main.mjs"],
+    "transport": "stdio"
+  },
+  "features": [
+    {
+      "id": "voice.speak",
+      "kind": "action",
+      "exposeAsTool": true,
+      "description": "Synthesize text into a local audio file via the configured external TTS backend."
+    },
+    {
+      "id": "voice.health",
+      "kind": "action",
+      "exposeAsTool": false,
+      "description": "Probe the configured TTS backend and report reachability and last synthesis status."
+    }
+  ],
+  "permissions": [
+    {
+      "id": "network.outbound",
+      "scope": { "allowTargets": ["127.0.0.1", "localhost"] },
+      "policy": "auto-allow",
+      "reason": "Send synthesis requests to the user-configured local or remote TTS HTTP endpoint."
+    },
+    {
+      "id": "sense.files",
+      "scope": { "paths": ["${dataDir}"] },
+      "policy": "auto-allow",
+      "reason": "Persist synthesized audio files inside the plugin data directory."
+    }
+  ],
+  "managedProcesses": [],
+  "platforms": ["windows", "macos", "linux"],
+  "license": "MIT"
+}

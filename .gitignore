@@ -1,0 +1,76 @@
+# CompanionBot — Git ignore rules
+# Keeps build artifacts, Electron/PyInstaller binaries, third-party toolchains,
+# models, user data, backups, and secrets out of git.
+
+# Build outputs & packaged Electron/PyInstaller binaries
+/dist/
+/resources/
+/locales/
+/packaging/build/
+/packaging/dist/
+/packaging/program/
+/packaging/companionbot-backend.spec
+/CompanionBot.exe
+/*.dll
+/*.exe
+/*.pak
+/*.bin
+/*.dat
+/LICENSES.chromium.html
+/vk_swiftshader_icd.json
+/version
+
+# Downloaded third-party runtimes & toolchains
+/tools/dotnet6/
+/tools/electron/
+/tools/ffmpeg/
+/tools/smapi/
+/tools/*.exe
+/tools/exe-icon-check.png
+/qq/SnowLuma/
+/stardew/server_mods/
+/stardew/src/**/build/
+/stardew/src/**/bin/
+/stardew/src/**/obj/
+/dsh-plugins/*/vendor/
+
+# Package build outputs & Electron builder assets
+/packages/*/dist/
+/desktop/build/
+
+# Heavy runtimes, models, package caches
+/breeze/
+/models/
+/node_modules/
+**/node_modules/
+/.pnpm-store/
+/.oil-ui-install/
+/.agents/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+
+# User data, backups, logs, screenshots, scratch files
+/backup/
+/data/
+**/data/
+/tmp/
+/shots/
+/control/shots/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db
+
+# Local private configs & secrets
+**/secrets.json
+**/.session-token
+
+# Local ad-hoc dev/debug scripts with personal test data
+/dsh-plugins/dsh-connector-douyin/dev-test.mjs
+/dsh-plugins/dsh-connector-douyin/hidden-test.mjs
+/dsh-plugins/dsh-connector-douyin/verify-noweb.mjs
+/dsh-plugins/dsh-connector-douyin/verify-sync.mjs
+/dsh-plugins/dsh-connector-douyin/HANDOFF.md

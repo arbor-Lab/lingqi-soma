@@ -1,0 +1,198 @@
+{
+  "id": "dsh-fish-memory",
+  "title": "鱼の记忆",
+  "description": "长期记忆的检索参数。写入 ~/.dsh/fish-memory-config.json 的 policy，并同步到每个工作区的记忆库。四项权重（基础/鲜活度/重要度/情绪）必须合计 100%，本面板不做自动配平，所以这里只开放不涉及配平的参数。",
+  "store": {
+    "type": "file",
+    "path": "~/.dsh/fish-memory-config.json",
+    "root": "policy",
+    "mirror": ["~/.dsh/fish-memory/*.json"]
+  },
+  "restartHint": "陪玩核心下次读到配置时生效，一般不用重启",
+  "fields": [
+    {
+      "key": "baseHalfLifeDays",
+      "type": "number",
+      "title": "半衰期",
+      "description": "普通的事多久淡一半。越大忘得越慢",
+      "unit": "天",
+      "min": 15,
+      "max": 60,
+      "step": 1,
+      "default": 30,
+      "group": "时间"
+    },
+    {
+      "key": "emotionHalfLifeDays",
+      "type": "number",
+      "title": "情绪半衰期",
+      "description": "情绪多久淡一半，比普通的事快",
+      "unit": "天",
+      "min": 3.5,
+      "max": 14,
+      "step": 0.5,
+      "default": 7,
+      "group": "时间"
+    },
+    {
+      "key": "maxItems",
+      "type": "integer",
+      "title": "最多注入几条",
+      "description": "一次最多塞几条给她。越大越占上下文",
+      "min": 1,
+      "max": 12,
+      "step": 1,
+      "default": 6,
+      "group": "检索"
+    },
+    {
+      "key": "maxChars",
+      "type": "integer",
+      "title": "注入字数上限",
+      "description": "一次注入的记忆加起来最多多少字，超了这次就不进",
+      "unit": "字",
+      "min": 200,
+      "max": 3000,
+      "step": 100,
+      "default": 800,
+      "group": "检索"
+    },
+    {
+      "key": "dailyQuota",
+      "type": "integer",
+      "title": "每天最多记几条",
+      "description": "她自己一天最多记几条",
+      "min": 1,
+      "max": 30,
+      "step": 1,
+      "default": 8,
+      "group": "检索"
+    },
+    {
+      "key": "threshold",
+      "type": "number",
+      "title": "证据门槛",
+      "description": "命中的词要够稀有才算真的有关。只卡证据，不掺鲜活度",
+      "min": 0.1,
+      "max": 0.8,
+      "step": 0.05,
+      "default": 0.3,
+      "group": "检索"
+    },
+    {
+      "key": "rarityK",
+      "type": "number",
+      "title": "稀有度饱和点",
+      "description": "命中词的稀有度（0~1）加起来到多少算一半相关。越小越容易给",
+      "min": 0.3,
+      "max": 6,
+      "step": 0.1,
+      "default": 0.8,
+      "group": "检索"
+    },
+    {
+      "key": "queryGate",
+      "type": "number",
+      "title": "问句信息量门槛",
+      "description": "这句话太没内容（像「在吗」）就不翻记忆。0 = 关掉这道门",
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "default": 0.8,
+      "group": "检索"
+    },
+    {
+      "key": "repeatWindow",
+      "type": "integer",
+      "title": "同一条记忆几轮内不重复",
+      "description": "刚注入过的记忆，这么多轮内不再注入。0 = 关掉",
+      "unit": "轮",
+      "min": 0,
+      "max": 40,
+      "step": 1,
+      "default": 15,
+      "group": "注入"
+    },
+    {
+      "key": "factCap",
+      "type": "integer",
+      "title": "长期事实每轮最多几条",
+      "description": "身份、称呼、约定这类一轮最多给几条。0 = 一条都不给",
+      "unit": "条",
+      "min": 0,
+      "max": 5,
+      "step": 1,
+      "default": 1,
+      "group": "注入"
+    },
+    {
+      "key": "unknownActivation",
+      "type": "number",
+      "title": "没写时间的算多鲜活",
+      "description": "没时间戳的记忆按几成鲜活度算。只影响排序，不影响谁进得来",
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "default": 0.5,
+      "group": "注入"
+    },
+    {
+      "key": "补上文",
+      "type": "select",
+      "title": "短句补上文",
+      "description": "这一轮的话不到 6 个字时，把前几轮拼起来当检索线索",
+      "options": [
+        { "value": 0, "label": "关（按原话检索）" },
+        { "value": 1, "label": "开（补前几轮）" }
+      ],
+      "default": 0,
+      "group": "注入"
+    },
+    {
+      "key": "没命中沿用上一条",
+      "type": "select",
+      "title": "没命中沿用上一条",
+      "description": "这轮没翻到记忆时不把上一条清空，避免上下文每轮都变",
+      "options": [
+        { "value": 0, "label": "关（没命中就清空）" },
+        { "value": 1, "label": "开（沿用上一条）" }
+      ],
+      "default": 1,
+      "group": "注入"
+    },
+    {
+      "key": "bm25",
+      "type": "select",
+      "title": "BM25 打分",
+      "description": "开 = 同一个词重复出现才更值钱，长记忆按长度打折；关 = 退回旧公式（说几遍都一样、长条目不打折）。改完一般下一轮就生效",
+      "options": [
+        { "value": 1, "label": "开（BM25，推荐）" },
+        { "value": 0, "label": "关（旧公式）" }
+      ],
+      "default": 1,
+      "group": "检索"
+    },
+    {
+      "key": "bm25K1",
+      "type": "number",
+      "title": "BM25 词频饱和点",
+      "description": "越大越「奖励同一个词反复出现」。1.2 是常规默认；0 = 出现几次都只算一次",
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "default": 1.2,
+      "group": "检索"
+    },
+    {
+      "key": "bm25B",
+      "type": "number",
+      "title": "BM25 长度归一",
+      "description": "0 = 不看记忆长短，1 = 长记忆按比例打折。0.75 是常规默认；调小会让长条目占便宜",
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "default": 0.75,
+      "group": "检索"
+    }
+  ]
+}

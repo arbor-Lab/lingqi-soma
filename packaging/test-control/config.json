@@ -1,0 +1,27 @@
+{
+  "panel": {
+    "host": "127.0.0.1",
+    "port": 8124,
+    "version": "1.0.0"
+  },
+  "python": "C:\\Users\\Arbor\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+  "pythonw": "C:\\Users\\Arbor\\AppData\\Local\\Python\\pythoncore-3.14-64\\pythonw.exe",
+  "powershell": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+  "edge": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "root": "D:\\AI_Assistant",
+  "ports": {
+    "breeze": 8080,
+    "speaker": 8090,
+    "pet": 6710,
+    "petGui": 1120,
+    "snowluma": 5099,
+    "onebot": 3000,
+    "stardewMcp": 8096
+  },
+  "gameDir": "E:\\SteamLibrary\\steamapps\\common\\Stardew Valley",
+  "saveName": "Star_455192335",
+  "adoptExisting": false,
+  "adoptGame": false,
+  "stopServicesOnExit": false,
+  "watchdog": false
+}

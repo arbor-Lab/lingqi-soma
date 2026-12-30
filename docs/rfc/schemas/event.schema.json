@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://companionbot.dev/schemas/event.v1.schema.json",
+  "title": "Event Envelope and Channel Message (RFC-0001 v2)",
+  "description": "Unified immutable event envelope (RFC Section 9.1) and normalized channel message payload (RFC Section 9.2). Unknown fields must be ignored by receivers for forward compatibility.",
+  "type": "object",
+  "required": [
+    "eventId",
+    "type",
+    "source",
+    "timestamp",
+    "payload"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "eventId": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Unique event identifier (e.g. evt_01J...)."
+    },
+    "type": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+\\.[a-z0-9-]+\\.[a-z0-9-]+$",
+      "description": "Event type in '<domain>.<object>.<action>' format."
+    },
+    "source": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*\\.[a-z0-9][a-z0-9.-]*$",
+      "description": "Emitting plugin id."
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO-8601 timestamp with timezone offset."
+    },
+    "correlationId": {
+      "type": ["string", "null"],
+      "description": "Optional correlation identifier tying related events/conversations."
+    },
+    "payload": {
+      "type": "object",
+      "description": "Event-type-specific payload."
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "type": { "const": "channel.message.received" }
+        },
+        "required": ["type"]
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/channelMessagePayload"
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "channelMessagePayload": {
+      "type": "object",
+      "required": [
+        "channelId",
+        "conversationId",
+        "sender",
+        "parts"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "channelId": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Channel plugin id."
+        },
+        "conversationId": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Platform-scoped conversation identifier."
+        },
+        "sender": {
+          "type": "object",
+          "required": ["id", "displayName", "isSelf"],
+          "additionalProperties": true,
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "displayName": {
+              "type": "string"
+            },
+            "isSelf": {
+              "type": "boolean"
+            }
+          }
+        },
+        "parts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/messagePart"
+          }
+        },
+        "replyTo": {
+          "type": ["string", "null"],
+          "description": "Optional platform message id being replied to."
+        },
+        "platformMeta": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Opaque platform-specific metadata; core must not branch scheduling logic on it."
+        }
+      }
+    },
+    "messagePart": {
+      "type": "object",
+      "required": ["kind"],
+      "additionalProperties": true,
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "text",
+            "image",
+            "audio",
+            "video",
+            "file",
+            "sticker",
+            "location",
+            "unknown"
+          ]
+        },
+        "text": {
+          "type": "string"
+        },
+        "uri": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mimeType": {
+          "type": "string"
+        },
+        "stickerId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "durationMs": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "filename": {
+          "type": "string"
+        },
+        "latitude": {
+          "type": "number"
+        },
+        "longitude": {
+          "type": "number"
+        },
+        "rawRef": {
+          "type": "string",
+          "description": "Raw reference preserved when kind is 'unknown'."
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": { "kind": { "const": "text" } },
+            "required": ["kind"]
+          },
+          "then": {
+            "required": ["text"]
+          }
+        },
+        {
+          "if": {
+            "properties": { "kind": { "const": "sticker" } },
+            "required": ["kind"]
+          },
+          "then": {
+            "required": ["stickerId"]
+          }
+        }
+      ]
+    }
+  }
+}

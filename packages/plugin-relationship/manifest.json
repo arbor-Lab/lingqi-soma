@@ -1,0 +1,49 @@
+{
+  "id": "official.relationship",
+  "name": "Relationship",
+  "description": "0-100 relationship score (L1-L5), mood, daily decay, turns, shared experiences, and prompt context injection.",
+  "version": "0.1.0",
+  "apiVersion": "1.0",
+  "category": "extension",
+  "entry": {
+    "command": ["node", "src/main.mjs"],
+    "transport": "stdio"
+  },
+  "features": [
+    {
+      "id": "relationship.context",
+      "kind": "context-provider",
+      "priority": 80,
+      "maxChars": 600,
+      "description": "Inject live relationship status (score, level, mood, turns, recent reasons) into the system prompt."
+    },
+    {
+      "id": "relationship.adjust",
+      "kind": "action",
+      "exposeAsTool": true,
+      "description": "Adjust relationship score within +/-5 with a required reason."
+    },
+    {
+      "id": "relationship.experience",
+      "kind": "action",
+      "exposeAsTool": true,
+      "description": "Record a shared experience (+2 score)."
+    },
+    {
+      "id": "relationship.forgive",
+      "kind": "action",
+      "exposeAsTool": true,
+      "description": "Clear sulking mood and add +3 score."
+    },
+    {
+      "id": "relationship.on-turn",
+      "kind": "action",
+      "exposeAsTool": false,
+      "description": "Record an accepted user turn (+1 score every 30 turns)."
+    }
+  ],
+  "permissions": [],
+  "managedProcesses": [],
+  "platforms": ["windows", "macos", "linux"],
+  "license": "MIT"
+}

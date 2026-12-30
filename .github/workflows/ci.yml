@@ -1,0 +1,65 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  node-core-and-plugins:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install TypeScript devDependencies (protocol & core)
+        run: |
+          pnpm --dir packages/protocol install --frozen-lockfile
+          pnpm --dir packages/core install --frozen-lockfile
+
+      - name: Type-check & build protocol and core
+        run: |
+          node packages/protocol/node_modules/typescript/bin/tsc -p packages/protocol/tsconfig.json --noEmit
+          node packages/protocol/node_modules/typescript/bin/tsc -p packages/protocol/tsconfig.json
+          node packages/core/node_modules/typescript/bin/tsc -p packages/core/tsconfig.json --noEmit
+          node packages/core/node_modules/typescript/bin/tsc -p packages/core/tsconfig.json
+
+      - name: Run protocol, core, plugin, and AstrBot compatibility tests
+        run: |
+          node --max-old-space-size=256 --v8-pool-size=1 --test --test-concurrency=1 packages/protocol/dist/tests/*.test.js
+          node --max-old-space-size=256 --v8-pool-size=1 --test --test-concurrency=1 packages/core/dist/tests/*.test.js
+          node --max-old-space-size=256 --v8-pool-size=1 --test --test-concurrency=1 packages/plugin-relationship/tests/*.test.mjs
+          node --max-old-space-size=256 --v8-pool-size=1 --test --test-concurrency=1 packages/plugin-voice/tests/*.test.mjs
+          node --max-old-space-size=256 --v8-pool-size=1 --test --test-concurrency=1 packages/astrbot-wrapper/tests/*.test.mjs
+          node --max-old-space-size=256 --v8-pool-size=1 --test --test-concurrency=1 packages/plugin-channel-qq/tests/*.test.mjs
+          node --max-old-space-size=256 --v8-pool-size=1 --test --test-concurrency=1 packages/plugin-stardew/tests/*.test.mjs
+          PYTHONDONTWRITEBYTECODE=1 node --max-old-space-size=256 --v8-pool-size=1 --test --test-concurrency=1 packages/astrbot-host/tests/*.test.mjs
+
+  python-control:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+
+      - name: Install control test dependency
+        run: python -m pip install psutil
+
+      - name: Run control panel unit tests
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: python -m unittest discover -s control/tests -p "test_*.py"

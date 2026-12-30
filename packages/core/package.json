@@ -1,0 +1,26 @@
+{
+  "name": "@companionbot/core",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "start:shadow": "node --max-old-space-size=256 --v8-pool-size=1 dist/cli.js",
+    "test": "node --test dist/tests/*.test.js"
+  },
+  "dependencies": {
+    "@companionbot/protocol": "link:../protocol"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

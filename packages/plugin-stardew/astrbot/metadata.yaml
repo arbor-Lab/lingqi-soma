@@ -1,0 +1,7 @@
+name: astrbot_plugin_official_stardew
+display_name: Stardew Valley Companion
+author: official
+desc: Read-only Stardew Valley game state summary and sectioned query plugin.
+version: 0.1.0
+repo: ""
+license: MIT

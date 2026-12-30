@@ -1,0 +1,69 @@
+{
+  "id": "my-plugin",
+  "title": "我的插件",
+  "description": "复制成 control/plugin-configs/<插件名>.plugin-config.json，或放进插件包根目录（plugin.config.json），面板的「插件管理」页就会生成配置表单。",
+  "store": {
+    "type": "file",
+    "path": "${data}/plugins/my-plugin.json",
+    "root": "",
+    "mirror": []
+  },
+  "restartHint": "改完重启陪玩核心生效",
+  "fields": [
+    {
+      "key": "enabled",
+      "type": "boolean",
+      "title": "启用",
+      "description": "关掉后插件不工作",
+      "default": true,
+      "group": "开关"
+    },
+    {
+      "key": "limit",
+      "type": "integer",
+      "title": "上限",
+      "description": "一个整数示例",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 10,
+      "group": "参数"
+    },
+    {
+      "key": "ratio",
+      "type": "number",
+      "title": "比例",
+      "description": "0 到 1 的小数示例",
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "default": 0.5,
+      "group": "参数"
+    },
+    {
+      "key": "mode",
+      "type": "select",
+      "title": "模式",
+      "description": "下拉选项示例",
+      "options": ["quiet", "normal", "loud"],
+      "default": "normal",
+      "group": "参数"
+    },
+    {
+      "key": "note",
+      "type": "string",
+      "title": "备注",
+      "description": "一行文本",
+      "default": "",
+      "group": "参数"
+    },
+    {
+      "key": "tags",
+      "type": "stringlist",
+      "title": "标签",
+      "description": "逗号分隔的字符串列表",
+      "default": [],
+      "group": "参数"
+    }
+  ]
+}

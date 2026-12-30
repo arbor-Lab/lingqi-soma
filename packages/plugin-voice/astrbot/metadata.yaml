@@ -1,0 +1,7 @@
+name: astrbot_plugin_official_voice
+display_name: Voice
+author: official
+desc: Text-to-speech synthesis plugin delegating to a user-configured external HTTP/command TTS backend.
+version: 0.1.0
+repo: ""
+license: MIT

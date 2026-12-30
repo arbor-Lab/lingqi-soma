@@ -1,0 +1,44 @@
+{
+  "id": "official.stardew",
+  "name": "Stardew Valley Companion",
+  "description": "Read-only Stardew Valley game state summary and sectioned query plugin.",
+  "version": "0.1.0",
+  "apiVersion": "1.0",
+  "category": "extension",
+  "entry": {
+    "command": ["node", "src/main.mjs"],
+    "transport": "stdio"
+  },
+  "features": [
+    {
+      "id": "stardew.context",
+      "kind": "context-provider",
+      "priority": 60,
+      "maxChars": 600,
+      "description": "Inject read-only Stardew Valley game state summary into system prompt."
+    },
+    {
+      "id": "stardew.state.get",
+      "kind": "action",
+      "exposeAsTool": true,
+      "description": "Read-only query of the current Stardew Valley game state snapshot."
+    }
+  ],
+  "permissions": [
+    {
+      "id": "sense.files",
+      "scope": { "paths": ["${dataDir}"] },
+      "policy": "auto-allow",
+      "reason": "Read user-configured local game state JSON snapshot."
+    },
+    {
+      "id": "network.outbound",
+      "scope": { "allowTargets": ["127.0.0.1", "localhost"] },
+      "policy": "auto-allow",
+      "reason": "Fetch read-only game state from a user-configured local mod HTTP endpoint."
+    }
+  ],
+  "managedProcesses": [],
+  "platforms": ["windows", "macos", "linux"],
+  "license": "MIT"
+}

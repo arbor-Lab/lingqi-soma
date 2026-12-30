@@ -1,0 +1,330 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://companionbot.dev/schemas/manifest.v1.schema.json",
+  "title": "Plugin Manifest (RFC-0001 v2)",
+  "description": "Schema for CompanionBot plugin manifest.json per RFC-0001 v2 Sections 6, 7, 8, 10, 11, and 12.",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "version",
+    "apiVersion",
+    "entry",
+    "features",
+    "permissions",
+    "platforms"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*\\.[a-z0-9][a-z0-9.-]*$",
+      "description": "Globally unique plugin identifier in '<author>.<name>' format (lowercase letters, digits, hyphens, dots)."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Human-readable display name of the plugin."
+    },
+    "description": {
+      "type": "string",
+      "description": "Optional short summary of what the plugin provides."
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-([0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*))?(?:\\+([0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*))?$",
+      "description": "Plugin version in SemVer format."
+    },
+    "apiVersion": {
+      "type": "string",
+      "pattern": "^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)$",
+      "description": "Contract API version (major.minor) that this plugin targets."
+    },
+    "category": {
+      "type": "string",
+      "enum": ["channel", "provider", "extension"],
+      "description": "Optional UI grouping label; does not affect runtime scheduling."
+    },
+    "entry": {
+      "type": "object",
+      "required": ["command", "transport"],
+      "additionalProperties": false,
+      "properties": {
+        "command": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Argument array to launch the plugin process; must not be a shell command string."
+        },
+        "transport": {
+          "const": "stdio",
+          "description": "v1 out-of-process transport; only stdio JSON-RPC 2.0 is allowed."
+        },
+        "cwd": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Optional working directory relative to the plugin root."
+        }
+      }
+    },
+    "features": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/feature"
+      },
+      "description": "List of schedulable features declared by this plugin."
+    },
+    "permissions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/permission"
+      },
+      "description": "Explicit permissions requested by this plugin."
+    },
+    "managedProcesses": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/managedProcess"
+      },
+      "description": "Optional external local services managed by the core on behalf of this plugin."
+    },
+    "configSchema": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Relative path to the plugin's JSON Schema config file (e.g. config.schema.json)."
+    },
+    "secretsDelivery": {
+      "type": "string",
+      "enum": ["rpc", "env"],
+      "description": "How declared secret config fields are delivered to the plugin process (RFC Section 8)."
+    },
+    "customPanel": {
+      "type": "object",
+      "required": ["title", "entry"],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entry": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Relative path or local route for the custom web panel escape hatch (RFC Section 12)."
+        }
+      }
+    },
+    "platforms": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": ["windows", "macos", "linux"]
+      },
+      "description": "Supported operating systems."
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1,
+      "description": "SPDX license identifier (required for open-source distribution)."
+    }
+  },
+  "$defs": {
+    "partKind": {
+      "type": "string",
+      "enum": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "file",
+        "sticker",
+        "location",
+        "unknown"
+      ]
+    },
+    "feature": {
+      "type": "object",
+      "required": ["id", "kind"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._-]*$"
+        },
+        "kind": {
+          "type": "string",
+          "enum": ["event-source", "action", "context-provider", "provider"]
+        },
+        "description": {
+          "type": "string"
+        },
+        "inputSchema": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Relative path to JSON Schema describing action parameters."
+        },
+        "exposeAsTool": {
+          "type": "boolean",
+          "description": "Whether this action is exposed to Brain as an MCP Tool."
+        },
+        "supportedParts": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/partKind"
+          }
+        },
+        "supportsReplyTo": {
+          "type": "boolean"
+        },
+        "priority": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Ordering priority for context-provider assembly (higher or lower defined by core policy)."
+        },
+        "maxChars": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Maximum character budget for a context-provider snippet."
+        },
+        "role": {
+          "type": "string",
+          "enum": ["main", "planner", "vision", "tts", "memory"],
+          "description": "Provider role when kind is 'provider' (RFC Section 12.1)."
+        },
+        "vramMB": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Estimated VRAM footprint in MiB for local compute arbitration."
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "id": { "const": "channel.send" }
+            },
+            "required": ["id"]
+          },
+          "then": {
+            "required": ["supportedParts", "supportsReplyTo"]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": { "const": "context-provider" }
+            },
+            "required": ["kind"]
+          },
+          "then": {
+            "required": ["priority", "maxChars"]
+          }
+        }
+      ]
+    },
+    "permission": {
+      "type": "object",
+      "required": ["id"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "enum": [
+            "sense.screen",
+            "sense.microphone",
+            "sense.camera",
+            "sense.files",
+            "actuator.input",
+            "actuator.shell",
+            "actuator.browser",
+            "identity.send-as-user",
+            "network.outbound",
+            "memory.read",
+            "memory.write",
+            "persona.read"
+          ]
+        },
+        "scope": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Structured resource scope or quota constraints (e.g. paths, allowTargets, dailyQuota)."
+        },
+        "policy": {
+          "type": "string",
+          "enum": ["auto-allow", "ask-on-call", "deny"],
+          "description": "Default runtime approval tier."
+        },
+        "reason": {
+          "type": "string",
+          "description": "Human-readable explanation shown to the user during authorization."
+        }
+      }
+    },
+    "managedProcess": {
+      "type": "object",
+      "required": ["id", "name", "command"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_-]*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "command": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "cwd": {
+          "type": "string"
+        },
+        "ports": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["key", "default"],
+            "additionalProperties": false,
+            "properties": {
+              "key": { "type": "string", "minLength": 1 },
+              "default": { "type": "integer", "minimum": 1024, "maximum": 65535 },
+              "required": { "type": "boolean" }
+            }
+          }
+        },
+        "markers": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "health": {
+          "type": "object",
+          "required": ["kind"],
+          "additionalProperties": false,
+          "properties": {
+            "kind": { "type": "string", "enum": ["http", "port", "none"] },
+            "portKey": { "type": "string" },
+            "path": { "type": "string" },
+            "okWhen": { "type": "string", "enum": ["any", "status-ok"] }
+          }
+        },
+        "readyTimeoutSec": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    }
+  }
+}

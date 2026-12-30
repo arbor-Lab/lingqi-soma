@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2ee6a8"/>
+      <stop offset="0.55" stop-color="#4fd8c4"/>
+      <stop offset="1" stop-color="#7cc7f2"/>
+    </linearGradient>
+    <linearGradient id="star" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8ff5d2"/>
+      <stop offset="1" stop-color="#3fd9b6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="180" fill="#101418"/>
+  <!-- ribbon arch: left sweep -->
+  <path fill="url(#ribbon)" d="M150 560 L470 300 Q560 228 680 262 Q760 285 820 360 Q700 300 600 352 Q540 383 470 448 L300 560 Z"/>
+  <!-- ribbon arch: right sweep -->
+  <path fill="url(#ribbon)" opacity="0.92" d="M560 448 Q640 372 750 400 Q830 420 900 500 L874 560 L700 560 Z"/>
+  <!-- four-point star -->
+  <path fill="url(#star)" d="M512 470 Q528 560 620 576 Q528 592 512 682 Q496 592 404 576 Q496 560 512 470 Z"/>
+</svg>
